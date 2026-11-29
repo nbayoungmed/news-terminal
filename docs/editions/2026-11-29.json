@@ -1,0 +1,1008 @@
+{
+ "date": "2026-11-29",
+ "dateLabel": "Sunday, 29 November 2026",
+ "generatedAt": "2026-11-29T10:42:37.312Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChX5cdQdNFtwK9UPy1QLt\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7297.490234375,
+    "asOf": "2026-11-27",
+    "d1": 1.5970202713969834,
+    "w1": 1.6954157905838965,
+    "m1": -5.76563662638399,
+    "ytd": 6.602735145350961,
+    "spark": [
+     7743.98,
+     7720.3901,
+     7580.0698,
+     7541.3999,
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.630001068115234,
+    "asOf": "2026-11-27",
+    "d1": 1.56162881258738,
+    "w1": 0.9610061946001767,
+    "m1": -9.11661867674747,
+    "ytd": 6.970827089415101,
+    "spark": [
+     60.11,
+     59.77,
+     58.42,
+     57.61,
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24129.5,
+    "asOf": "2026-11-27",
+    "d1": 2.3051971980625923,
+    "w1": 1.0481958752346405,
+    "m1": -9.116246023933604,
+    "ytd": 3.8185618214070556,
+    "spark": [
+     26549.8496,
+     26184.7207,
+     25437,
+     25164.3105,
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50774.94140625,
+    "asOf": "2026-11-27",
+    "d1": 1.179667988263257,
+    "w1": 3.4174813330132827,
+    "m1": -3.2399368569587987,
+    "ytd": 5.641836829401858,
+    "spark": [
+     52475.1016,
+     52342.5586,
+     51770.3086,
+     51983.9805,
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10698.7998046875,
+    "asOf": "2026-11-27",
+    "d1": 0.8435994990023401,
+    "w1": 3.407015132504629,
+    "m1": -0.2173063628986204,
+    "ytd": 7.727001066102483,
+    "spark": [
+     10722.0996,
+     10729.7998,
+     10761.2998,
+     10638.4004,
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6089.2001953125,
+    "asOf": "2026-11-27",
+    "d1": 1.2379580503236354,
+    "w1": 2.4781426158058837,
+    "m1": -1.8989576763958123,
+    "ytd": 5.054673038792539,
+    "spark": [
+     6207.0698,
+     6131.3101,
+     6176.0601,
+     6144.5601,
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9991.13,
+    "asOf": "2026-11-29",
+    "d1": 0.6799917369113135,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3668.5,
+    "asOf": "2026-11-27",
+    "d1": 3.7530388975433135,
+    "w1": -0.46126712793379454,
+    "m1": -9.455525926111608,
+    "ytd": -15.493770761457107,
+    "spark": [
+     4051.6001,
+     4031.3999,
+     3898.8999,
+     3969.6001,
+     3940.3999,
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3668.5
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.70199966430664,
+    "asOf": "2026-11-27",
+    "d1": 9.113157134542375,
+    "w1": -1.389956943277403,
+    "m1": -18.248313475242895,
+    "ytd": -37.68785754286816,
+    "spark": [
+     53.457,
+     52.191,
+     49.097,
+     50.72,
+     49.587,
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.702
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.83999633789062,
+    "asOf": "2026-11-27",
+    "d1": -3.984784111763815,
+    "w1": -1.2394074553564727,
+    "m1": -21.227890584214336,
+    "ytd": 49.28512508759385,
+    "spark": [
+     115.32,
+     114.88,
+     117.64,
+     104.77,
+     103.6,
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     90.84
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 83.08000183105469,
+    "asOf": "2026-11-27",
+    "d1": -0.717015382329035,
+    "w1": -0.15622792314418713,
+    "m1": -19.16715040106654,
+    "ytd": 44.68826973245565,
+    "spark": [
+     102.78,
+     102,
+     104.12,
+     96.46,
+     96.09,
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.600500106811523,
+    "asOf": "2026-11-27",
+    "d1": 5.025787657639056,
+    "w1": -0.4355536566840278,
+    "m1": -15.674168335040298,
+    "ytd": -0.5239788104751042,
+    "spark": [
+     6.6415,
+     6.581,
+     6.4585,
+     6.5435,
+     6.3785,
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.6005
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.490999937057495,
+    "asOf": "2026-11-27",
+    "d1": 6.791063934686877,
+    "w1": 6.823747162486864,
+    "m1": 23.926164209722366,
+    "ytd": -5.290292075687224,
+    "spark": [
+     2.817,
+     2.952,
+     2.898,
+     2.856,
+     2.895,
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3098777532577515,
+    "asOf": "2026-11-29",
+    "d1": -0.06550099392892551,
+    "w1": 0.031434923699529105,
+    "m1": -2.0918721126904134,
+    "ytd": -2.735683410544862,
+    "spark": [
+     1.3379,
+     1.3386,
+     1.341,
+     1.3434,
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3099
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0972130298614502,
+    "asOf": "2026-11-27",
+    "d1": 0.018647362082871224,
+    "w1": 0.021940713128598986,
+    "m1": -1.6458241345365963,
+    "ytd": -6.598643866973171,
+    "spark": [
+     1.1156,
+     1.1183,
+     1.1157,
+     1.1192,
+     1.1207,
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.935999870300293,
+    "asOf": "2026-11-27",
+    "d1": 1.8151778013420488,
+    "w1": -2.2961238009697578,
+    "m1": -2.1605590554068703,
+    "ytd": 18.56833398163942,
+    "spark": [
+     5.045,
+     4.989,
+     4.929,
+     4.894,
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 223.79,
+      "d1": 14.067995310668227,
+      "shariah": true
+     },
+     {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "price": 514.63,
+      "d1": 7.983969113265352,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 509.66,
+      "d1": 7.903372642008774,
+      "shariah": true
+     },
+     {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "price": 646.95,
+      "d1": 7.600831600831609,
+      "shariah": true
+     },
+     {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "price": 219.17,
+      "d1": 7.441541252022146,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "price": 534.57,
+      "d1": -5.238247181450747,
+      "shariah": true
+     },
+     {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
+      "price": 138.9,
+      "d1": -2.6492851135407913,
+      "shariah": true
+     },
+     {
+      "ticker": "SJM",
+      "name": "J.M. Smucker Company (The)",
+      "price": 126.86,
+      "d1": -2.460402890973399,
+      "shariah": false
+     },
+     {
+      "ticker": "DLTR",
+      "name": "Dollar Tree",
+      "price": 148.53,
+      "d1": -2.4177123710662944,
+      "shariah": false
+     },
+     {
+      "ticker": "GDDY",
+      "name": "GoDaddy",
+      "price": 103.07,
+      "d1": -1.9688035000951183,
+      "shariah": true
+     }
+    ],
+    "coverage": 502
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2295,
+      "d1": 4.794520547945205
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2707,
+      "d1": 4.3964519861164675
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 465.85,
+      "d1": 4.27532176832681
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3333,
+      "d1": 3.8317757009345796
+     },
+     {
+      "ticker": "STAN",
+      "name": "Standard Chartered",
+      "price": 1951,
+      "d1": 3.50132625994695
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "KGF",
+      "name": "Kingfisher plc",
+      "price": 375.3,
+      "d1": -1.805337519623228
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 436.6,
+      "d1": -1.7109410175596502
+     },
+     {
+      "ticker": "ABF",
+      "name": "Associated British Foods",
+      "price": 2017,
+      "d1": -1.513671875
+     },
+     {
+      "ticker": "CCH",
+      "name": "Coca-Cola HBC",
+      "price": 4302,
+      "d1": -1.4207149404216315
+     },
+     {
+      "ticker": "JD",
+      "name": "JD Sports",
+      "price": 86.74,
+      "d1": -1.3196814562002397
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Table for one: Why my self-care treat is a fancy meal on my own",
+    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Are these among the UK stocks to buy in December? These analysts think so!",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance UK",
+      "title": "Are these among the UK stocks to buy in December? These analysts think so!",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTzUyMHRPbFNQNUtfSG1qX2gyWmRNeDQ2X0NtV2tmOWRnRVpOa0lHX0wtR1lkbVJqYWFlQndsRzZqQ1VOZ2NQUjdFTXVhWGN0WUcyakgwbEd1c2FLck9iV09aSlQwVE1veGE3UjJndzZwd3o1VU1BcFowTUJiVEZHNFRTMA?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "5 ways states could expand voting access after Democrats' election gains",
+    "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "5 ways states could expand voting access after Democrats' election gains",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Spaniards vote in contentious election that could see far-right gains",
+    "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Beach Boys co-founder Mike Love dies aged 85",
+    "summary": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
+    "summary": "The argument over a shared driveway racked up £135,000 in legal bills.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Harry meets King' and 'Plea to vax kids'",
+    "summary": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "'Harry meets King' and 'Plea to vax kids'",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+    "summary": "From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York’s Thanksgiving Day Parade, FRANCE 24 looks back at some o",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+      "link": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Switzerland votes on easing weapons export rules",
+    "summary": "The referendum is seen as a test of the country's neutrality, with critics fearing the possibility of Swiss-made weapons being sent to conflict zones.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Switzerland votes on easing weapons export rules",
+      "link": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "The unlikely hobby bringing young people back into nature",
+    "summary": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet a young biologist who has made foraging ",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "The unlikely hobby bringing young people back into nature",
+      "link": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Dubai businessman says late payments are leaving SMEs desperate",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Dubai businessman says late payments are leaving SMEs desperate",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/dubai-businessman-says-late-payments-are-leaving-smes-desperate/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Arab News",
+      "title": "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1UzRTJBRmlxOWp6aUVROThmY0xBTWw1dWZOSnM0V3FnUzZ6a1QtRTRRZlVGUVhFOS1UdDB2OHViY0ZpcjB0d181QWlzNW5TTi12WE5nWml5NEFMTzhFUTJMNlpQZ2VScVFBRWx4YlNMejBlYzJPSE1wQWpqV0FDenZtUlY3YnhLUE5HQUMtWVRLOEx0a0dQU0thZ3JlUy1vWjFlNVJzdmYtM25PcDNQcGRPZ2VJVjhmM3FkMEt4MzYtUVpsSGxTZkotUld1NDBrVm00Rg?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Israeli West Bank settler industries are strangling the Palestinian economy",
+    "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+      "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Military.com",
+      "title": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVRZU3ZRYUk2QXRrckxhb2tWOC1CQ0hGWV9RdmYzbFNRT2p6SVo2bnlxc2lOVmdrdnQza256X1NPR0hWa2dDdElZbjJkUGxLdU83dWRQcktlWXlHbDl4RnM5MmVVNmpiZkswZEpQU0RxcFBYeXJ6Q0dvQWZ2cVIwVEduekJqVHZTaVNhdnZmekZPbTYwWVQzMWtMMl96enliUXk0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Commentary: Nuclear power has evolved. So have I.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Times Union",
+      "title": "Commentary: Nuclear power has evolved. So have I.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjdvX1pmOFlWeVJNXzV5eEUwT3lZUzVCSXNEUnc0UUp1Q25vVWlPRVFRNWtpTFVMTmE1T1E2eTZXQ3BRMWhwM19kV3RWMjRDVEhvTUxoX0xRMmMyWDFGMkxWbzVINE91RzJfYWI5YWRpM0J0X29VTVp2dWVoUzBaWXBrT3hjbElEanctNUtHcnpWU0NO?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "National Grid Energy Supply Constraint Throws Lagos Businesses, Households Into Hours Of Outage",
+    "summary": "",
+    "sources": [
+     {
+      "source": "LEADERSHIP Newspapers",
+      "title": "National Grid Energy Supply Constraint Throws Lagos Businesses, Households Into Hours Of Outage",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkxTaGZ0bmkzbFV4bnNfY3FPNlZ2cjI1Zkt1RTE4MzRMay14cDY0R1c2Sm1yc2h6c0pUdGRwbERYY3Y2NGRiZHJoYUJUNnlXYlI3MUJqYkhQLWVmNHg5QWU2V212QTJYSlJUUThlVkxNUGQ2Mk9ET21Ua21lcFY4TVVpYjhMUWlCX1ByWHc0RDdRZGZtZWFxRkhpS2Vud05mYjBCVWNvLW5rS3hxWDdYOE9KMDk4aXZX?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Finextra Research",
+      "title": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmdWYjI3WEtWaDY2VGEwRmxvTTV0Mjd3eXFid1dIa3FaOGhjMUxnWFNrbHM3cDBvY3FOQ1p0WmUzWTdYczZIN2pHVWZuTWlHS2ZXQnhLZUNsNXZvbTlfUzFJMTdGQi0zNUdWZmpMeFB5SWtjUjdlLWNScmZRME9MV0Z4NU1JMEtYTTdBT1ROSzU?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Decoder",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQams4MTJKd3ZjSXZ0Z0EwelN1TFRkNkFqR0VEYktHYm9PVUpnWW5uWDRYaElXSEFpMzhYc3kyOVktZE9IQ1NkTHU5M0l1V2N1em5VOUdsdXZmS3hqa0F4R1FBNE11TjF5Y1duMmRoRXhWM3VGLVRmb1FjeDRoc09zT3d5NklQeWpoQk1wX0ExWDJuUkwzdE9mOFJiTUZTQ2RobUVHNm8tSkJGTXR3NjhF?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BigGo Finance",
+      "title": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LU3NCbFhIa3d2ajBLd0t3aFZZYmYxS0R5bDBRcEdFc0hXbTQ5dDR2alJuWk55ZWlWVnZNTkN3OXNqNGZzNjFwU3RqMUM5ak5tWmotVVF2TlVXVFBBWnhjTVMxS1VhNjV2blY0RnM4RTFOSnBXNHc?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Almost every great Black Friday deal is still available",
+    "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Iran reportedly used Starlink in military operations against U.S.",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and G",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 253,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
