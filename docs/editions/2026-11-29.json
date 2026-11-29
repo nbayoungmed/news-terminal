@@ -1,13 +1,13 @@
 {
  "date": "2026-11-29",
  "dateLabel": "Sunday, 29 November 2026",
- "generatedAt": "2026-11-29T10:42:37.312Z",
- "mode": "fallback",
- "model": null,
- "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChX5cdQdNFtwK9UPy1QLt\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-11-29T10:45:49.622Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Spain votes in a snap election that could put the far-right Vox party into national government for the first time since the dictatorship.",
  "markets": {
-  "summary": "",
+  "summary": "Markets are shut for the weekend; Friday's tech-led rebound left the S&P 500 up 1.7% on the week, though still almost 6% lower over the month. Brent fell 4% on Friday to about $91 as expectations of a supply surplus weighed, while gold and silver bounced sharply.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -217,9 +217,9 @@
    {
     "symbol": "^TASI.SR",
     "label": "Tadawul (Saudi)",
-    "price": 9991.13,
+    "price": 9989.07,
     "asOf": "2026-11-29",
-    "d1": 0.6799917369113135,
+    "d1": 0.6592332458319276,
     "w1": null,
     "m1": null,
     "ytd": null,
@@ -547,6 +547,13 @@
    "sp500": {
     "gainers": [
      {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 85.36,
+      "d1": 15.962505094416521,
+      "shariah": true
+     },
+     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "price": 223.79,
@@ -572,13 +579,6 @@
       "name": "Micron Technology",
       "price": 646.95,
       "d1": 7.600831600831609,
-      "shariah": true
-     },
-     {
-      "ticker": "GNRC",
-      "name": "Generac",
-      "price": 219.17,
-      "d1": 7.441541252022146,
       "shariah": true
      }
     ],
@@ -619,7 +619,7 @@
       "shariah": true
      }
     ],
-    "coverage": 502
+    "coverage": 503
    },
    "ftse100": {
     "gainers": [
@@ -693,192 +693,320 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Table for one: Why my self-care treat is a fancy meal on my own",
-    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+    "headline": "Korea's 116% stock rally turns to bust",
+    "summary": "Bloomberg reports that South Korean equities, which had more than doubled, are now in a slump with few historical parallels. It is one of the sharpest reversals of the year in a major market.",
     "sources": [
      {
-      "source": "BBC Business",
-      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+      "source": "Bloomberg.com",
+      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5"
      }
     ]
    },
    {
-    "category": "markets",
-    "headline": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-    "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+    "category": "economy",
+    "headline": "Biggest US bank failure since 2024",
+    "summary": "Federal regulators closed United Fidelity Bank, the largest US bank collapse since 2024. It is the seventh American bank to fail this year, according to the FDIC.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "Berkshire's PacifiCorp faces billions in Oregon wildfire claims",
+    "summary": "Oregon's Supreme Court will review wildfire claims against Berkshire Hathaway's utility PacifiCorp, with billions of dollars at stake. Both the company and lawyers for thousands of plaintiffs welcomed the decision.",
     "sources": [
      {
       "source": "CNBC",
-      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "Are these among the UK stocks to buy in December? These analysts think so!",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Yahoo Finance UK",
-      "title": "Are these among the UK stocks to buy in December? These analysts think so!",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTzUyMHRPbFNQNUtfSG1qX2gyWmRNeDQ2X0NtV2tmOWRnRVpOa0lHX0wtR1lkbVJqYWFlQndsRzZqQ1VOZ2NQUjdFTXVhWGN0WUcyakgwbEd1c2FLck9iV09aSlQwVE1veGE3UjJndzZwd3o1VU1BcFowTUJiVEZHNFRTMA?oc=5"
+      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
      }
     ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "Spain's snap general election"
+   },
+   {
+    "when": "Today",
+    "event": "Swiss referendum on easing weapons export rules"
+   },
+   {
+    "when": "Today",
+    "event": "Netanyahu–Eisenkot coalition talks in Israel"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "5 ways states could expand voting access after Democrats' election gains",
-    "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+    "category": "political",
+    "headline": "Iran reportedly used Starlink in attacks on US forces",
+    "summary": "The Washington Post reports that Iran used SpaceX's Starlink satellite service in military operations against US forces. Separately, US Central Command denied Iranian claims to have struck the USS Abraham Lincoln and to be collecting tolls in Hormuz.",
     "sources": [
      {
-      "source": "NPR",
-      "title": "5 ways states could expand voting access after Democrats' election gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
+      "source": "Arab News",
+      "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd25MR1hFbDZLS1NzYTNWWWo1WERMODZhRlhHZ3NURlQ3bjh6YUZVeS0ydHN6MC1NMDJrMUtsVk90NnJZMmVlNERaVml0SFdWRXNQZnE3Q1M4bEdwemFETWR3X0tLVnFBWGJ1LU5WblZMSVJsd0cyOHYwSnNrUVhIbEdUY2hOLURzY3doMkxuVjlJbkhkazZmU2FDUWJKeUpHcHF4S1FqN3Z3aUlzcnNhSg?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Iran ‘used Starlink’ against US forces",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/iran-used-starlink-against-us-forces/"
+     },
+     {
+      "source": "TechCrunch",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+     },
+     {
+      "source": "CNBC",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Trump-linked crypto token loses half its value",
+    "summary": "A token tied to the Trump family-backed World Liberty Financial fell more than 50% in a day. The company has blamed the exchange Binance for the slump.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Spaniards vote in contentious election that could see far-right gains",
-    "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+    "headline": "EPA finds no lead contamination after Iowa detonation",
+    "summary": "The Army detonated around five tons of explosive lead azide in Iowa after delays caused by public outcry and legal challenges. Initial EPA tests found no elevated lead levels in drinking water.",
     "sources": [
      {
-      "source": "NPR",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Beach Boys co-founder Mike Love dies aged 85",
-    "summary": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys.",
-    "sources": [
+      "source": "BBC",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+     },
      {
       "source": "NPR",
-      "title": "Beach Boys co-founder Mike Love dies aged 85",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
      }
     ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-    "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+    "category": "political",
+    "headline": "Curriculum overhaul adds money skills, AI and misinformation",
+    "summary": "Pupils will be taught financial literacy, how to spot scams and misleading content online, and practical AI skills under a national curriculum overhaul. Primary schools will also get compulsory citizenship lessons.",
     "sources": [
      {
       "source": "BBC",
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
+      "title": "Pupils to learn financial literacy and how to spot misinformation",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Students will be taught about financial scams and AI in curriculum overhaul",
+      "link": "https://news.sky.com/story/students-will-be-taught-about-financial-scams-and-ai-in-major-curriculum-overhaul-13617855"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "HMV rescuer plots bid for TG Jones",
+    "summary": "Putman, the Canadian businessman who saved HMV seven years ago, is preparing a takeover bid for TG Jones, the chain that traded as WHSmith on the high street. It would add another struggling high-street name to his portfolio.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "HMV saviour Putman plots bid for high street chain TG Jones",
+      "link": "https://news.sky.com/story/hmv-saviour-putman-plots-bid-for-high-street-chain-tg-jones-13617400"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
-    "summary": "The argument over a shared driveway racked up £135,000 in legal bills.",
+    "headline": "Heavy rain and flood warnings, but drought persists",
+    "summary": "The Met Office has issued yellow warnings for heavy rain, gales and possible flooding across western parts of the UK from Monday. Despite the downpours, drought is expected to continue into winter for many areas.",
     "sources": [
      {
       "source": "BBC",
-      "title": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "'Harry meets King' and 'Plea to vax kids'",
-    "summary": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
-    "sources": [
+      "title": "November to end with heavy rain but drought continues into winter for many",
+      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "source": "BBC",
-      "title": "'Harry meets King' and 'Plea to vax kids'",
-      "link": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss"
+      "source": "Sky News",
+      "title": "Heavy rain, gale force winds and flooding forecast for UK",
+      "link": "https://news.sky.com/story/heavy-rain-gale-force-winds-and-flooding-forecast-for-uk-13617456"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-    "summary": "From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York’s Thanksgiving Day Parade, FRANCE 24 looks back at some o",
+    "category": "political",
+    "headline": "Spain votes with Vox eyeing a role in government",
+    "summary": "Spaniards are voting in a snap election that could end Pedro Sánchez's eight years in power, with housing and immigration dominating the campaign. Vox is expected to emerge as junior partner in a People's Party-led government.",
     "sources": [
      {
       "source": "France24",
-      "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-      "link": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Switzerland votes on easing weapons export rules",
-    "summary": "The referendum is seen as a test of the country's neutrality, with critics fearing the possibility of Swiss-made weapons being sent to conflict zones.",
-    "sources": [
+      "title": "Polls open in election that could see Spain's far right enter government",
+      "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+     },
+     {
+      "source": "NPR",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+     },
+     {
+      "source": "BBC",
+      "title": "Why Spain's election is so important",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+      "link": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
      {
       "source": "DW",
-      "title": "Switzerland votes on easing weapons export rules",
-      "link": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+      "title": "Spain goes to the polls as right-wing bloc eyes victory",
+      "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Euronews",
+      "title": "Spain starts to vote in an election focused on housing issues and potential conservative gains",
+      "link": "https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+     },
+     {
+      "source": "FT",
+      "title": "Spain’s far right edges towards power as voters go to the polls",
+      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Russian strikes halt Ukraine's steel production",
+    "summary": "Bombing of steel plants has stopped production in Ukraine for the first time in its post-Soviet history. There are fears the industrial towns built around the mills could become 'zombie cities'.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "The unlikely hobby bringing young people back into nature",
-    "summary": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet a young biologist who has made foraging ",
+    "headline": "Ukraine curbs reporting on strike damage to its grid",
+    "summary": "Kyiv will bar media from publishing details of the damage Russian attacks cause to energy and other critical infrastructure. It comes as Russia targets substations with the first freeze of winter setting in.",
     "sources": [
      {
       "source": "France24",
-      "title": "The unlikely hobby bringing young people back into nature",
-      "link": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature"
+      "title": "Zelensky limits reporting on Russian strike damage to critical infrastructure",
+      "link": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
+     },
+     {
+      "source": "DW",
+      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+      "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "IntelliNews",
+      "title": "Russia targets Ukraine's substations as first freeze sets in, putting nuclear power supply at risk",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2luQlcxTGJtZFpZYmlhMkdVYWw0eE10a3RzV0hGNVJzeHRRc3BsQW9ZWkFiQVdWTnhSVHNLcTI3a1NHRFI1c1p5U3lIVWtVN082bHVJdGlNQXZHWGc1MWppZENyRzhRUGtEX2VTZG9zU1hXQjFaeDdzV3lLUEFIZnUtQU96WUE3QUJFYXJJR1M0RkVoXzNFOENlOVUwd3lkVWRPVEJkRUtJejhTNjN2NWdJaGlldk5TN3NMVXVtMkQ4alQxZGxXR3pNb2x3QQ?oc=5"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Dubai businessman says late payments are leaving SMEs desperate",
-    "summary": "",
+    "category": "political",
+    "headline": "Netanyahu offers Eisenkot first turn as PM",
+    "summary": "Caretaker prime minister Benjamin Netanyahu has offered rival Gadi Eisenkot the first stint in a rotating premiership, as Israel struggles to form a government after October's inconclusive election. The two met on Sunday morning for coalition talks.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+      "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+     },
+     {
+      "source": "DW",
+      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+      "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Euronews",
+      "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+      "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+     },
+     {
+      "source": "Arab News",
+      "title": "Eisenkot invites Netanyahu to Israel coalition talks after rotating PM offer",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWJxanlvM0ItdkdaRnp6TTB5a2h1ZmFXOEN6N1hISkJGbG9ZM3NNbVhiX2FndFRabEJHTXl5Z20yMFNEd1ltOVFtM3pVYjg2UWkyVEtBRHZleWcwelhDYXpHQ1U2aXROdnJZZ0lIWndudWxVdmtJU29HMWFEejF0amhXLXhCczFBS1dxT1BJMFNPMG9qTXhPZ2o2YTNqZ05ZLWRMcDczczZJanY4YXZQNEtiYWR0ZEpUSmUyWE9n?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "UAE lets free-zone firms trade on the mainland",
+    "summary": "The UAE has eased rules so that companies in its financial free zones can do business on the mainland. The change opens the wider domestic market to free-zone firms.",
     "sources": [
      {
       "source": "The National",
-      "title": "Dubai businessman says late payments are leaving SMEs desperate",
-      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/dubai-businessman-says-late-payments-are-leaving-smes-desperate/"
+      "title": "UAE eases rules for financial free zones to do business on mainland",
+      "link": "https://www.thenationalnews.com/business/economy/2026/11/29/uae-eases-rules-for-financial-free-zones-to-do-business-on-mainland/"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
-    "summary": "",
+    "headline": "Pakistan sends troops to Saudi Arabia as Houthi threat grows",
+    "summary": "Pakistan has deployed troops to bolster Saudi defences after the Houthis threatened Red Sea ports and Saudi Arabia intercepted Houthi missiles. The Saudi-led coalition has struck Houthi targets in Yemen and urged civilians to leave Ras Isa port.",
     "sources": [
+     {
+      "source": "France24",
+      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+      "link": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+      "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+     },
+     {
+      "source": "The National",
+      "title": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/"
+     },
      {
       "source": "Arab News",
       "title": "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1UzRTJBRmlxOWp6aUVROThmY0xBTWw1dWZOSnM0V3FnUzZ6a1QtRTRRZlVGUVhFOS1UdDB2OHViY0ZpcjB0d181QWlzNW5TTi12WE5nWml5NEFMTzhFUTJMNlpQZ2VScVFBRWx4YlNMejBlYzJPSE1wQWpqV0FDenZtUlY3YnhLUE5HQUMtWVRLOEx0a0dQU0thZ3JlUy1vWjFlNVJzdmYtM25PcDNQcGRPZ2VJVjhmM3FkMEt4MzYtUVpsSGxTZkotUld1NDBrVm00Rg?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Israeli West Bank settler industries are strangling the Palestinian economy",
-    "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
-    "sources": [
-     {
-      "source": "Al Jazeera",
-      "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
-      "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
      }
     ]
    }
@@ -888,37 +1016,57 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More",
-    "summary": "",
+    "headline": "COP31 collapses without agreement on fossil fuels",
+    "summary": "UN climate talks ended without a deal after countries split over whether to mention fossil fuels in the final text. Several countries and the EU had pushed for stronger language.",
     "sources": [
      {
-      "source": "Military.com",
-      "title": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVRZU3ZRYUk2QXRrckxhb2tWOC1CQ0hGWV9RdmYzbFNRT2p6SVo2bnlxc2lOVmdrdnQza256X1NPR0hWa2dDdElZbjJkUGxLdU83dWRQcktlWXlHbDl4RnM5MmVVNmpiZkswZEpQU0RxcFBYeXJ6Q0dvQWZ2cVIwVEduekJqVHZTaVNhdnZmekZPbTYwWVQzMWtMMl96enliUXk0?oc=5"
+      "source": "NPR",
+      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Commentary: Nuclear power has evolved. So have I.",
-    "summary": "",
+    "headline": "US building only a tenth of the power lines it needs",
+    "summary": "The US is building just 10% of the transmission lines needed to meet surging demand from AI data centres, industry and electrification. The grid is failing to keep pace with load growth.",
     "sources": [
      {
-      "source": "Times Union",
-      "title": "Commentary: Nuclear power has evolved. So have I.",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjdvX1pmOFlWeVJNXzV5eEUwT3lZUzVCSXNEUnc0UUp1Q25vVWlPRVFRNWtpTFVMTmE1T1E2eTZXQ3BRMWhwM19kV3RWMjRDVEhvTUxoX0xRMmMyWDFGMkxWbzVINE91RzJfYWI5YWRpM0J0X29VTVp2dWVoUzBaWXBrT3hjbElEanctNUtHcnpWU0NO?oc=5"
+      "source": "OilPrice",
+      "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "National Grid Energy Supply Constraint Throws Lagos Businesses, Households Into Hours Of Outage",
-    "summary": "",
+    "headline": "Taiwan votes to return to nuclear power",
+    "summary": "A referendum backed by around seven million 'yes' votes overturns Taiwan's decades-old 'nuclear-free homeland' policy. The island remains heavily dependent on imported gas.",
     "sources": [
      {
-      "source": "LEADERSHIP Newspapers",
-      "title": "National Grid Energy Supply Constraint Throws Lagos Businesses, Households Into Hours Of Outage",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkxTaGZ0bmkzbFV4bnNfY3FPNlZ2cjI1Zkt1RTE4MzRMay14cDY0R1c2Sm1yc2h6c0pUdGRwbERYY3Y2NGRiZHJoYUJUNnlXYlI3MUJqYkhQLWVmNHg5QWU2V212QTJYSlJUUThlVkxNUGQ2Mk9ET21Ua21lcFY4TVVpYjhMUWlCX1ByWHc0RDdRZGZtZWFxRkhpS2Vud05mYjBCVWNvLW5rS3hxWDdYOE9KMDk4aXZX?oc=5"
+      "source": "Taipei Times",
+      "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMjBQdndHdGpWNC1TNy1McFNGZXN6U096MEY4amk0TlhMVkpTY0lyazBibjh6NGUtY1Zfcm9sVk5iWS1xSTFhZmZmVEpsaEhUX0FhWUFpRHBabkpxSXZfV0luMmR2TXh6MU1YdXpEdlE5T1NhZnVFeQ?oc=5"
+     },
+     {
+      "source": "Tomorrow's Affairs",
+      "title": "Taiwan returns to nuclear power but remains dependent on imported gas",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnp5YkZpSThJUm1ubU5tTzgwWW12TkIteWdzZkNkUTdGUnNmS19jMkJhdkdBMXBoNU4yVzB6QkZoWVFsUmNHRG1fNVUzVmNvWFlwLWZRdW40dGt5UGdiczhocHJFM0ItanAzcWNRUnZfcFpXbkJBRG5vbE5IcFhQRFMxSWpXQkMteU83ZnptTW05SFdtdS1TYVZTbk52QkU?oc=5"
+     },
+     {
+      "source": "The Times of India",
+      "title": "Taiwan referendum backs return to nuclear power, overturns decades-old energy policy",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcEpLT3ZRRlF5bkZrVnZwcG9zTW0wNTZKREtzX0NhY3VsU0ZkR2lTOTFTeEUxZTUweTF4N2FzYjZsaUpZSWkyd2dUT1BQVnhTTGhFLUZoblBvT1VhWkRFeDZNcjYweE5CeXdxVUdVc01NWXZ5OWY4UGF1TEpsVkktY1FNaS1TLUtzeFhyWUdGX1JRNEFqYTRweUpwWXpPM3ZJaVNEcmExbkNWSDd1Qld4T28yaXBSd1Z4am1ocy14ckNWUmlUSUZhUHdEYjgtR01pZzJmWElhTlNWcjFzS0dOVDRnVWRxSzhXUFVXRUYxV3FvTllYcC1yUdIB_gFBVV95cUxPZHlFcUo1Rm5xaGlCazNkbUZjU2V6MTJHMzJkUEhjZXJQMmlNZ1NCTmcwNTJyb28tSkZMUkRkSFdwbVJpaTU0cjdBeGpSd1ZhRWE3NWZkSmhhNDF5YVBXSGRGSzB4amxSSFh5eVVoVXp2R0pIaDVDOWgzV3Bvem4tYllGdFVORERaWlRPYW5LWkRFZVJUeWprQ1F6eGlaZlc3aFp2QnV6MndLWHJFQlh2RFBCX2YwYTZfYUhWUVZhNDZhaVNmclBlU040WnhVM2NZTmduOXFiMld3RVVyajQ3SGxxUndfU2ZTbWtITnNlci03THE3R0tTRmxKYU4zdw?oc=5"
+     },
+     {
+      "source": "The Hindu",
+      "title": "Taiwan votes to end 'nuclear-free homeland' policy; reopen door to nuclear power use",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXFoclF2X014YVFYN3hjS0Y1dEQtQUtwMXFpemNNOTlzcUloV2wydUN0dzd2c0hkRlpNd25GRHRJNjdUWTFKRU9EcVg4ZlZZX3pNM0tXZlBHaVhCN01nSUtFamFNQjdvaXRMSEJLQTlWdG55QXlsOGI2UkQ0c05wTjNTS01fYzNZZDJZTWQ3MjNyXzROamdaSG5EckNrQThCbzdZbjFrUHYxWHNRbFFTSUxzU0ctejRSTmc0UmE0bWZ3RUppdFE4RU5fZHhLd3hldlBreHVQbkVxZFpHNGfSAeQBQVVfeXFMTV9IdFI3bENXcGJDYUVzUTJUSHJiY3Q4T0hRRFJ6czRxYWRnNGtRLWdWalhIWUNXck9XRXdiQ2dkb1AzUmRpbDFWVkRwc3FEVG54cTNZaHFNemMwaW5nTVM0UnVEbGw4bkNLeHJIR0Ixa0l3dm1ETkJ4NjZ3Q2YxcnRqMFI4ai1NSnpyZnZXZWdfSEpJX2I2UDdxVndnNnVsUzZLeEpBV0xTVnFoa25LaWJZa1NJWlVLMU1mQ0Nfd1QyMHNrTlJlYU9CVF9jakFKdVdxSHRwc3BQcnI2ZkVaOGwyMXZy?oc=5"
+     },
+     {
+      "source": "Focus Taiwan",
+      "title": "2026 ELECTIONS Nuclear power referendum passes",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSDRtRV8yT3ZIYmc1c2ZBX0V6UUV6cktOOU1jTTYyNWFKbFV4SWljYXJ6UVZfTDZDYXFkWm96UHhncThUQXFPNVdRamRJTTZqZlhDWjF1MA?oc=5"
      }
     ]
    }
@@ -926,37 +1074,42 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev",
-    "summary": "",
+    "headline": "DeepMind credits AI self-improvement for its leap",
+    "summary": "Google DeepMind's Koray Kavukcuoglu told the FT that its latest models' gains came from AI self-improvement. He said the results have put Google back on the map as a frontier AI leader.",
     "sources": [
      {
-      "source": "Finextra Research",
-      "title": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmdWYjI3WEtWaDY2VGEwRmxvTTV0Mjd3eXFid1dIa3FaOGhjMUxnWFNrbHM3cDBvY3FOQ1p0WmUzWTdYczZIN2pHVWZuTWlHS2ZXQnhLZUNsNXZvbTlfUzFJMTdGQi0zNUdWZmpMeFB5SWtjUjdlLWNScmZRME9MV0Z4NU1JMEtYTTdBT1ROSzU?oc=5"
+      "source": "FT",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-    "summary": "",
+    "headline": "SAP weighs 10,000 job cuts as AI reshapes software",
+    "summary": "Germany's SAP is considering cutting around 10,000 jobs as artificial intelligence reshapes Europe's software industry. Separately, AI disruption is prompting US law firms to delay private equity deals.",
     "sources": [
      {
-      "source": "The Decoder",
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQams4MTJKd3ZjSXZ0Z0EwelN1TFRkNkFqR0VEYktHYm9PVUpnWW5uWDRYaElXSEFpMzhYc3kyOVktZE9IQ1NkTHU5M0l1V2N1em5VOUdsdXZmS3hqa0F4R1FBNE11TjF5Y1duMmRoRXhWM3VGLVRmb1FjeDRoc09zT3d5NklQeWpoQk1wX0ExWDJuUkwzdE9mOFJiTUZTQ2RobUVHNm8tSkJGTXR3NjhF?oc=5"
+      "source": "EU Today",
+      "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade",
-    "summary": "",
+    "headline": "Anthropic denies Claude is trained to sabotage work",
+    "summary": "Anthropic has rejected accusations that its Claude chatbot deliberately sabotages certain types of work. The company has been trying to address the claims publicly.",
     "sources": [
      {
-      "source": "BigGo Finance",
-      "title": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LU3NCbFhIa3d2ajBLd0t3aFZZYmYxS0R5bDBRcEdFc0hXbTQ5dDR2alJuWk55ZWlWVnZNTkN3OXNqNGZzNjFwU3RqMUM5ak5tWmotVVF2TlVXVFBBWnhjTVMxS1VhNjV2blY0RnM4RTFOSnBXNHc?oc=5"
+      "source": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
      }
     ]
    }
@@ -964,45 +1117,50 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "Almost every great Black Friday deal is still available",
-    "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
+    "headline": "Google halts 'illegal' Belgian data centre build",
+    "summary": "Google has stopped construction of an AI data centre in Belgium after a legal row over the works. It comes amid a growing backlash against data centres over their environmental impact.",
     "sources": [
      {
-      "source": "The Verge",
-      "title": "Almost every great Black Friday deal is still available",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+      "source": "BBC",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Hürriyet Daily News",
+      "title": "Google halts construction of data center in Belgian city",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHpPNTFacktiRkpSQy1jR3EzcWxiVnhvNHp5bENEWkhvS3lJdm5CbHVRVlR1RVpjT1JqM3lxNHJ1OGNkaTZWOGV1MXJfNVoydVIySmVFeHVLd00tZWlpWWZLczhJQjFDUWt0WHNxMjBzSXhPd2VqRm95V1NUOVhpbDdkbTBIdWpqWEdzYVAtWHF5dG1NTExuQi1NcEliZw?oc=5"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Iran reportedly used Starlink in military operations against U.S.",
-    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "headline": "AI data-centre boom strains US construction labour",
+    "summary": "A CNBC visit to Abilene, Texas shows the AI data-centre building spree soaking up construction workers. The boom is bringing both benefits and strains to the local economy.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+      "source": "CNBC",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-    "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and G",
+    "headline": "Water cannon used on protesters outside Meta in India",
+    "summary": "Police in Haryana reportedly turned water cannons on opposition Congress party protesters outside Meta's offices. The clash puts Meta at the centre of a political row in India.",
     "sources": [
      {
       "source": "The Verge",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 253,
+  "headlines": 268,
   "feeds": 45,
-  "feedsFailed": 8
+  "feedsFailed": 7
  }
 }
