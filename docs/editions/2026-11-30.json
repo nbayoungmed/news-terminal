@@ -1,13 +1,13 @@
 {
  "date": "2026-11-30",
  "dateLabel": "Monday, 30 November 2026",
- "generatedAt": "2026-11-30T09:04:36.170Z",
- "mode": "fallback",
- "model": null,
- "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYqwzo9dWCZPSVuSxnb6\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-11-30T09:06:41.724Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Spain's right wins a parliamentary majority, ending Pedro Sánchez's eight years in power and putting far-right Vox within reach of government.",
  "markets": {
-  "summary": "",
+  "summary": "US stocks bounced on Friday, with the S&P 500 up 1.6% and the Nasdaq up 2.3% as chip stocks led a tech rebound that even lifted Nvidia. It still caps a bruising November, with the S&P down nearly 6% on the month and conviction in the AI trade under strain. Asian shares and Nasdaq futures rose again this morning, while Brent crude fell 4% and is heading for a monthly loss of around a fifth.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -110,7 +110,8 @@
      23733.5391,
      23585.8008,
      24129.5
-    ]
+    ],
+    "note": "Chip stocks led Friday's tech rebound"
    },
    {
     "symbol": "^DJI",
@@ -149,12 +150,12 @@
    {
     "symbol": "^FTSE",
     "label": "FTSE 100",
-    "price": 10725.9697265625,
+    "price": 10723.5498046875,
     "asOf": "2026-11-30",
-    "d1": 0.2539529888492348,
-    "w1": 2.339229127965488,
-    "m1": -0.03569570909726353,
-    "ytd": 8.000577005107498,
+    "d1": 0.23133435947793138,
+    "w1": 2.3161400324756793,
+    "m1": -0.058248989857849716,
+    "ytd": 7.976210634003536,
     "spark": [
      10729.7998,
      10761.2998,
@@ -177,18 +178,18 @@
      10426.9004,
      10609.2998,
      10698.7998,
-     10725.9697
+     10723.5498
     ]
    },
    {
     "symbol": "^STOXX50E",
     "label": "Euro Stoxx 50",
-    "price": 6124.81005859375,
+    "price": 6121.0400390625,
     "asOf": "2026-11-30",
-    "d1": 0.5848036218067304,
-    "w1": 0.8287116731099959,
-    "m1": -0.1060132327003996,
-    "ytd": 5.669036571600616,
+    "d1": 0.5228904080787242,
+    "w1": 0.7666483260540259,
+    "m1": -0.1675012262160085,
+    "ytd": 5.603993847350851,
     "spark": [
      6131.3101,
      6176.0601,
@@ -211,15 +212,15 @@
      5894.46,
      6014.7402,
      6089.2002,
-     6124.8101
+     6121.04
     ]
    },
    {
     "symbol": "^TASI.SR",
     "label": "Tadawul (Saudi)",
-    "price": 10105.43,
+    "price": 10098.16,
     "asOf": "2026-11-30",
-    "d1": 0.9612137609124484,
+    "d1": 0.8885807285682652,
     "w1": null,
     "m1": null,
     "ytd": null,
@@ -231,12 +232,12 @@
     "symbol": "GC=F",
     "label": "Gold",
     "unit": "$/oz",
-    "price": 3682.199951171875,
+    "price": 3681,
     "asOf": "2026-11-30",
-    "d1": 1.1704542359765713,
-    "w1": 4.744838523688808,
-    "m1": -8.662002272929046,
-    "ytd": -15.178183678374834,
+    "d1": 1.1374849223245653,
+    "w1": 4.710704393711875,
+    "m1": -8.691767396730766,
+    "ytd": -15.205825316321006,
     "spark": [
      4031.3999,
      3898.8999,
@@ -259,7 +260,7 @@
      3561.8999,
      3535.8,
      3639.6001,
-     3682.2
+     3681
     ]
    },
    {
@@ -301,12 +302,12 @@
     "symbol": "BZ=F",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "price": 91.4000015258789,
+    "price": 91.44000244140625,
     "asOf": "2026-11-30",
-    "d1": -4.233026835898954,
-    "w1": -1.263906419793074,
-    "m1": -20.438715432542782,
-    "ytd": 50.20542944590283,
+    "d1": -4.191114729335565,
+    "w1": -1.220694887267186,
+    "m1": -20.4038956932638,
+    "ytd": 50.27116636707031,
     "spark": [
      114.88,
      117.64,
@@ -329,19 +330,20 @@
      91.4,
      94.61,
      95.44,
-     91.4
-    ]
+     91.44
+    ],
+    "note": "Heading for a monthly loss on glut forecasts despite Gulf tensions"
    },
    {
     "symbol": "CL=F",
     "label": "WTI crude",
     "unit": "$/bbl",
-    "price": 83.58999633789062,
+    "price": 83.5999984741211,
     "asOf": "2026-11-30",
-    "d1": 0.6138595276791452,
-    "w1": -0.4644046242596022,
-    "m1": -18.049023198146447,
-    "ytd": 45.576452461642425,
+    "d1": 0.6258986899444619,
+    "w1": -0.4524944839516083,
+    "m1": -18.03921718223422,
+    "ytd": 45.5938717172144,
     "spark": [
      102,
      104.12,
@@ -364,19 +366,19 @@
      82.05,
      83.68,
      83.08,
-     83.59
+     83.6
     ]
    },
    {
     "symbol": "HG=F",
     "label": "Copper",
     "unit": "$/lb",
-    "price": 5.618000030517578,
+    "price": 5.616000175476074,
     "asOf": "2026-11-30",
-    "d1": 1.8307019851705983,
-    "w1": 2.574398172678599,
-    "m1": -14.633032099669618,
-    "ytd": -0.21314535842654245,
+    "d1": 1.7944530279547395,
+    "w1": 2.537884479869672,
+    "m1": -14.663420415833023,
+    "ytd": -0.24866676163884946,
     "spark": [
      6.581,
      6.4585,
@@ -399,19 +401,19 @@
      5.3625,
      5.3325,
      5.517,
-     5.618
+     5.616
     ]
    },
    {
     "symbol": "NG=F",
     "label": "US natural gas",
     "unit": "$/MMBtu",
-    "price": 3.444000005722046,
+    "price": 3.443000078201294,
     "asOf": "2026-11-30",
-    "d1": -1.3463171636452296,
-    "w1": 0.9674579959377276,
-    "m1": 16.666670704921867,
-    "ytd": -6.5653851291105125,
+    "d1": -1.374960175354785,
+    "w1": 0.9381432050600377,
+    "m1": 16.632797820311374,
+    "ytd": -6.592512841841359,
     "spark": [
      2.952,
      2.898,
@@ -434,7 +436,7 @@
      3.323,
      3.269,
      3.491,
-     3.444
+     3.443
     ]
    }
   ],
@@ -442,12 +444,12 @@
    {
     "symbol": "GBPUSD=X",
     "label": "GBP/USD",
-    "price": 1.3081984519958496,
+    "price": 1.3086607456207275,
     "asOf": "2026-11-30",
-    "d1": -0.1936199194325042,
-    "w1": -0.09680827646127786,
-    "m1": -2.21739317166152,
-    "ytd": -2.8603790847636703,
+    "d1": -0.15835015347077508,
+    "w1": -0.061504299019408806,
+    "m1": -2.1828385704909405,
+    "ytd": -2.8260517031621557,
     "spark": [
      1.3379,
      1.3386,
@@ -470,18 +472,18 @@
      1.3112,
      1.3113,
      1.3107,
-     1.3082
+     1.3087
     ]
    },
    {
     "symbol": "EURUSD=X",
     "label": "EUR/USD",
-    "price": 1.0920606851577759,
+    "price": 1.0924185514450073,
     "asOf": "2026-11-30",
-    "d1": -0.46958471722897105,
-    "w1": -0.46412349100921,
-    "m1": -2.344657187108543,
-    "ytd": -7.037242361058469,
+    "d1": -0.43696878235653935,
+    "w1": -0.43150576650294425,
+    "m1": -2.312655710051694,
+    "ytd": -7.006778635572153,
     "spark": [
      1.1183,
      1.1157,
@@ -504,7 +506,7 @@
      1.0962,
      1.097,
      1.0972,
-     1.0921
+     1.0924
     ]
    },
    {
@@ -547,6 +549,13 @@
    "sp500": {
     "gainers": [
      {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 85.36,
+      "d1": 15.962505094416521,
+      "shariah": true
+     },
+     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "price": 223.79,
@@ -572,14 +581,8 @@
       "name": "Micron Technology",
       "price": 646.95,
       "d1": 7.600831600831609,
-      "shariah": true
-     },
-     {
-      "ticker": "GNRC",
-      "name": "Generac",
-      "price": 219.17,
-      "d1": 7.441541252022146,
-      "shariah": true
+      "shariah": true,
+      "note": "Chip stocks led Friday's rebound"
      }
     ],
     "losers": [
@@ -619,39 +622,39 @@
       "shariah": true
      }
     ],
-    "coverage": 502
+    "coverage": 503
    },
    "ftse100": {
     "gainers": [
      {
       "ticker": "PCT",
       "name": "Polar Capital Technology Trust",
-      "price": 554.5,
-      "d1": 3.6448598130841123
+      "price": 553.5,
+      "d1": 3.4579439252336446
      },
      {
       "ticker": "ANTO",
       "name": "Antofagasta plc",
-      "price": 2796,
-      "d1": 3.28777244181751
+      "price": 2791,
+      "d1": 3.10306612486147
      },
      {
       "ticker": "RIO",
       "name": "Rio Tinto",
-      "price": 5970,
-      "d1": 2.9310344827586206
+      "price": 5961,
+      "d1": 2.775862068965517
+     },
+     {
+      "ticker": "SMT",
+      "name": "Scottish Mortgage Investment Trust",
+      "price": 1493.025,
+      "d1": 2.2619863013698693
      },
      {
       "ticker": "CCC",
       "name": "Computacenter",
-      "price": 4458,
-      "d1": 2.4827586206896552
-     },
-     {
-      "ticker": "AAL",
-      "name": "Anglo American plc",
-      "price": 3414,
-      "d1": 2.43024302430243
+      "price": 4448,
+      "d1": 2.2528735632183907
      }
     ],
     "losers": [
@@ -662,28 +665,28 @@
       "d1": -2.7670527670527743
      },
      {
-      "ticker": "WPP",
-      "name": "WPP",
-      "price": 404.2,
-      "d1": -1.8217148409035706
-     },
-     {
       "ticker": "AUTO",
       "name": "Autotrader Group",
-      "price": 537,
-      "d1": -1.7922457937088434
+      "price": 536,
+      "d1": -1.9751280175566852
      },
      {
-      "ticker": "JD",
-      "name": "JD Sports",
-      "price": 85.62,
-      "d1": -1.2912151256628897
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 403.7,
+      "d1": -1.9431624969638086
      },
      {
-      "ticker": "ABF",
-      "name": "Associated British Foods",
-      "price": 1991.688,
-      "d1": -1.254933068914224
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1309.5,
+      "d1": -1.3559322033898304
+     },
+     {
+      "ticker": "CPG",
+      "name": "Compass Group",
+      "price": 35.82,
+      "d1": -1.295122623312204
      }
     ],
     "coverage": 100
@@ -693,192 +696,359 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Morningstar",
-      "title": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZORGJtbE1TS3NFTTROYlZpdDd4OFloRVRzcUpSWUxFRU9KX2c0b2toQU9xb2cxX0xQR3JmNVFYTW5vVXVnNkJqWS1ialR1bkE4YmExLVhTVVExR1RQSkRoWUV6dGgtbk9LQ2x5WHB3ZW1qd1ByU3pwbVZZSktFZUhGVHRwVDFkRnQ3TjBHYXFRT2p0cElwTEQzT0FSR3UwOUlCV2J1T3h4Rzc0ZUxCaURXWC1zMnR6ZHpvUVdLVE9qb2Z3N3FzcC1vNFRWSGs4ZEhhbHJB?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "Puma names MD of new emerging markets region",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Drapers",
-      "title": "Puma names MD of new emerging markets region",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzV3QVkzR1lyUTBiVlg5T25qVFhGckR0MXdBNEY0YU1Ed2N3eU1kNzlqUURCb2luekJIU1dramZ5NVRPMmtlcG5TNkRnaEVZdmIyUjVySldMdmgyMmdHRF9vVkg0MGNHLU5DdmczMXV3ZERuM1J5aEJXVTFET3dZdVBucHNjdw?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "US stocks set to rise at open as tech rebound continues",
-    "summary": "Bruising November draws to a close with conviction in AI trade under strain",
+    "headline": "Tech rebound carries into a new week",
+    "summary": "Asian stocks and Nasdaq futures rose on Monday as Friday's chip-led rally continued, with US stocks also set to open higher. The bounce comes at the end of a bruising November in which conviction in the AI trade has been under strain.",
     "sources": [
      {
       "source": "FT",
       "title": "US stocks set to rise at open as tech rebound continues",
       "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+     },
+     {
+      "source": "Anadolu Ajansı",
+      "title": "Global markets rally on tech rebound amid chip stock gains",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzB5RkVzRHZvdHJZdUk5V1dWc08yRkYwQnlUeHB3RVJfMnJUc2pJZkxfa01BRmtSdTdHOFN6aG9nUVlodm9raFpLSTBjalJNTGpILUlrWW03b2tqczRFczI0SGN6RnBQZjlBcllZS2FiYUlDeVY3Tk04S253ZFlob3lHN1VOWWZSVzJfZE1YVHh6amU5dzBwWXFqQkNiczlH?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "link": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "economy",
+    "headline": "China's factories shrink for a second month",
+    "summary": "China's factory activity contracted again in November as weak domestic demand and high production costs weighed on manufacturers. It adds to signs that the world's second-largest economy is faltering going into year-end.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "Deutsche Börse's Allfunds takeover approved",
+    "summary": "Deutsche Börse's acquisition of fund distribution platform Allfunds has been approved. The deal extends the German exchange operator further into the fund services business.",
+    "sources": [
+     {
+      "source": "Markets Media",
+      "title": "Deutsche Börse’s Acquisition of Allfunds Approved",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcU9YWEhKUjR1cmltZ0V6XzVMZUdYLThYZkVYUGxibDZCU2ZuNWJ1d1RreE9NLVVranVQeGE2RnVvSWZQVmx4QVdkWHlONk9ZWFIwdnpDeDZzYnJfakNXLUpIMWhLQ3E1SzdpZmJJa3VFU3NQWUZmV0JOdXZqNjByb3ZoZy1temRCb3pKTFFubTVGUi1FYldzOUc0VQ?oc=5"
      }
     ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "German Chancellor Merz meets Pope Leo XIV and Italy's Meloni in Rome"
+   },
+   {
+    "when": "Today",
+    "event": "Estonia closes its border with Russia for at least six months"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-    "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+    "category": "political",
+    "headline": "Nvidia's Huang to face both houses of Congress",
+    "summary": "Jensen Huang, back as Nvidia's chief executive, is scheduled to testify before both the House and Senate this week, with the company's general counsel also facing questions. Lawmakers are expected to press him behind closed doors, as Washington tightens Chinese access to US chips.",
     "sources": [
      {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+     },
+     {
+      "source": "BBC Business",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Thanksgiving box office among weakest on record",
+    "summary": "The holiday weekend brought in an estimated $217 million in ticket sales, one of the lowest Thanksgiving hauls in modern cinema history. It comes as many shoppers turn to second-hand stores to cope with high prices this season.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+     },
+     {
       "source": "NPR",
-      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-      "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+    "headline": "Storms snarl the post-Thanksgiving travel rush",
+    "summary": "Flights were delayed across the US on Sunday as foul weather hit one of the busiest travel days of the year, with the TSA expecting to screen around three million people. Stormy conditions were forecast to keep disrupting journeys home.",
     "sources": [
      {
-      "source": "CNBC Economy",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Aftershocks expected to continue following California's earthquakes, authorities say",
-    "summary": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
-    "sources": [
+      "source": "BBC",
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
+     },
      {
       "source": "NPR",
-      "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
-      "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather"
      }
     ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-    "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+    "category": "political",
+    "headline": "No10 shelves plan to strip Mandelson's peerage",
+    "summary": "Downing Street has dropped immediate plans to remove Lord Mandelson's peerage. That goes back on a pledge made by former prime minister Sir Keir Starmer.",
     "sources": [
      {
       "source": "BBC",
-      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Chancellor urges households to fix energy deals",
+    "summary": "Chancellor John Healey is advising households to fix their energy prices before a substantial rise in the price cap in January, a rare intervention. Charities running warm hubs expect demand to keep growing as bills rise by 26%.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Utility Week",
+      "title": "Weekend Press: Households urged to fix energy bills before prices soar",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV3lmVGEtOFNzSlZhVG5saVVRM2wwVVltbFdjeHhldXp3TS1UU1Z5a2JDU1FoVXF3c3RtRzlUUTNoc1JXdDRvQUJocUpNa3hKSzZoZUcxcTVvcHQwaGFkMzIzc0t0eVk4ZDZXcWJ6ajluV3FRcFdYSFBNYVM0MGRPSzdmNWFfQ2RtaU1HMHJobkFmcGozYTFGNnZMelbSAagBQVVfeXFMTlRjSUx3dGQwLVlPVEVSQ0pRdy1hMjZENjZMaGtSekFvcnVKcHo2WEk4TVZ4Q1Ntc3pMclF5eFhMLXZUMVZtV2pXd3U4QW1Tenl3bzh3LUoyajlvNUtHdGxPdTQxZ3h4amlWY1ZIUVVJMHFyTExRc3Q2VmZ4c0plaDk5SFpFa01MakpGdTF6Uk82VEVqYzAxcjNRZ1lQVUNVNFE1WHY4bExT?oc=5"
+     },
+     {
+      "source": "BBC Business",
+      "title": "Warm hub expecting more users after energy bill rise",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
-    "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+    "headline": "DWP services still down after cyber attack",
+    "summary": "The Department for Work and Pensions is deploying extra staff to its helplines while services remain offline after a cyber attack that locked out millions. Claimants worried about late payments are being told to call the government helpline.",
     "sources": [
      {
       "source": "BBC",
-      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
-      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Reform UK council leader voted out by own party",
-    "summary": "The vote comes two days after Norfolk County Council suspended its £215,000-a-year chief executive.",
-    "sources": [
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "source": "BBC",
-      "title": "Reform UK council leader voted out by own party",
-      "link": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo?at_medium=RSS&at_campaign=rss"
+      "source": "Sky News",
+      "title": "DWP to deploy extra staff to operate helplines after cyber attack locked out millions",
+      "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
-    "summary": "Fourteen French runners have been arrested in northern Chile on suspicion of damaging a protected archaeological site featuring the ancient Giant of Tarapacá geoglyph.",
+    "category": "political",
+    "headline": "Spain swings right as Sánchez concedes",
+    "summary": "Alberto Núñez Feijóo's People's Party and the far-right Vox won a parliamentary majority in Sunday's snap election, with early-evening turnout the highest in 40 years, ending Pedro Sánchez's eight years in power. Vox becomes kingmaker and could enter national government for the first time since Spain's return to democracy, a shift the FT says will embolden nationalists across the EU.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
-      "link": "https://www.euronews.com/video/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "World leaders congratulate Spanish conservatives on victory",
-    "summary": "Italian PM Meloni and French far-right leader Le Pen celebrated the right-wing win in the Spanish snap election, with German Chancellor Friedrich Merz looking forward to 'future cooperation.' DW has the latest.",
-    "sources": [
+      "source": "BBC",
+      "title": "Spain's conservatives and far right head for power, after eight years of Sánchez",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Spain shifts to the right — what does that mean for Europe?",
+      "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "France24",
+      "title": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
+      "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez"
+     },
      {
       "source": "DW",
       "title": "World leaders congratulate Spanish conservatives on victory",
       "link": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss"
+     },
+     {
+      "source": "Arab News",
+      "title": "Spanish right wins majority over Sanchez in key vote: partial results",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXZBQTltdGY5VHFZdjJQVEtwa29wVVUzUExjRVFEV18tY2p6MnJGVWhQSEdnbGlBRHpGaVZ4bjE4TnRhN1dWYkFEY3dTcWNHRm5yZlhwYS05RUdUWVRXbVpTQmtmeHFiRVp1ZHV2aVRzbWw5RXZtdkw3cG1YaEZUd1pFSm1yVWQ0RWZQYWJMY3hzdXlSZ1dEcEtOZ09NYWg4VUVpc1dMZ1NJeEE?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Right-wing parties triumph in Spanish election as Pedro Sanchez defeated",
+      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/"
+     },
+     {
+      "source": "CNBC",
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+     },
+     {
+      "source": "FT",
+      "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1"
+     },
+     {
+      "source": "NPR",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Luxury travel boom: These five destinations are seeing the biggest surge in bookings for 2027",
-    "summary": "New booking data reveals a surge in demand for destinations including Rwanda, Zimbabwe and Argentina, as affluent holidaymakers look beyond traditional luxury hotspots for their next big adventure.",
+    "headline": "Estonia shuts its border with Russia",
+    "summary": "Estonia let the last travellers cross into Russia on Monday before closing the border for at least six months. The move, over an alleged Russian sabotage plot, follows a foiled arson attempt at a drone factory.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "Luxury travel boom: These five destinations are seeing the biggest surge in bookings for 2027",
-      "link": "https://www.euronews.com/2026/11/30/luxury-travel-boom-these-five-destinations-are-seeing-the-biggest-surge-in-bookings-for-20"
+      "source": "France24",
+      "title": "Estonia to shut border with Russia over alleged sabotage plot",
+      "link": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Right-wing parties triumph in Spanish election as Pedro Sanchez defeated",
-    "summary": "",
+    "category": "political",
+    "headline": "Netanyahu–Eisenkot unity talks collapse",
+    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot ended a two-hour meeting on Sunday without agreement, with no further talks planned. Eisenkot is now focusing on forming a government of his own, while leaving the door open for Likud to join.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+     },
+     {
+      "source": "DW",
+      "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+      "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "BBC",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+      "link": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option"
+     },
+     {
+      "source": "Arab News",
+      "title": "Israel leadership rivals meet for coalition talks",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmZHa19LWmU3ZDRyOU8ycHVnX3BmRlFuV2txRVNCODNpczhENHluVnlaZEdPNXpiR2FXcGNYUnEzMGswX0psSkdCQVgweFdyQVJ2RjIwa1Y5VTlYWklUdFlTeHBCREpUSFA0cnRFckp2STlEOUNTaTlqcE5KZEtqallJOHFuaUZpMHVPN0tvTXNDTFFDV1JVelp3?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "UAE cuts petrol prices by over 20%",
+    "summary": "The UAE has cut fuel prices by more than a fifth for December. Saudi Arabia's main index also climbed back above 10,000, led by insurers.",
     "sources": [
      {
       "source": "The National",
-      "title": "Right-wing parties triumph in Spanish election as Pedro Sanchez defeated",
-      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/"
+      "title": "UAE slashes petrol prices by more than 20% for December",
+      "link": "https://www.thenationalnews.com/business/energy/2026/11/30/uae-slashes-petrol-prices-by-more-than-20-for-december/"
+     },
+     {
+      "source": "Arab News",
+      "title": "Closing Bell: Insurance companies lead Saudi market’s return above 10,000",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0Zpd3Q1YTBIZmgwTzdOejlEN0NSUndFZnExU0NBVUZKR3A5OGdxQlNCb25BVTAxTFZuODBiWXpyS1QwZUhJQUVIMjlZYXNYWUloOThZYkttZGlhSnlVenBfSHJ3N2ZGS2lneVEtWXR1LVF4MlFpa0lFeC1jY1dMcEpZVVRWSUh6NVdqd2tJdENfMXE0QnF0T1J1bEFMYzUybzI5QlNBT3JMRURTOVRwVA?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Kidnapping of Syrian Christian gold trader fuels fears for community",
-    "summary": "",
+    "headline": "Houthis strike at Saudi gas sites and Jeddah",
+    "summary": "Yemen's Houthis said they targeted Saudi gas facilities and the port of Jeddah, while the Saudi-led coalition hit the Houthi-held port of Ras Isa after telling civilians to evacuate. The escalation comes as Pakistani troops deploy to the kingdom under a defence pact and several airlines extend flight suspensions to Saudi Arabia.",
     "sources": [
      {
+      "source": "BBC",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
+      "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force"
+     },
+     {
+      "source": "Arab News",
+      "title": "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1UzRTJBRmlxOWp6aUVROThmY0xBTWw1dWZOSnM0V3FnUzZ6a1QtRTRRZlVGUVhFOS1UdDB2OHViY0ZpcjB0d181QWlzNW5TTi12WE5nWml5NEFMTzhFUTJMNlpQZ2VScVFBRWx4YlNMejBlYzJPSE1wQWpqV0FDenZtUlY3YnhLUE5HQUMtWVRLOEx0a0dQU0thZ3JlUy1vWjFlNVJzdmYtM25PcDNQcGRPZ2VJVjhmM3FkMEt4MzYtUVpsSGxTZkotUld1NDBrVm00Rg?oc=5"
+     },
+     {
       "source": "The National",
-      "title": "Kidnapping of Syrian Christian gold trader fuels fears for community",
-      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/kidnapping-of-syrian-christian-gold-trader-fuels-fears-for-community/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-    "summary": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
-    "sources": [
+      "title": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/"
+     },
      {
       "source": "Al Jazeera",
-      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
+      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+     },
+     {
+      "source": "DW",
+      "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+      "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Financial Times",
+      "title": "How Saudi Arabia’s dreams came under attack",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDBkb2J5bzVwYjVKd1BhdDZqVmJNckVpbzM5SGlHVXFHWDV2bk1hX2JBZzZULWcyMDZHYkR1eHlKVlU1TDVTeXlHc25zQ2pySldTdVBlU2JGTHJYVk4xMUc0QVNYdERHY3ZVbzg5UVdXNWJzWUdfQndGc0R3SUN2UUlERm0?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "Saudi Arabia at war",
+      "link": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1"
      }
     ]
    }
@@ -888,37 +1058,97 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "National Grid plans £12bn electricity network investment",
-    "summary": "",
+    "headline": "National Grid sets out £12bn distribution plan",
+    "summary": "National Grid has published its ED3 business plan for up to £12 billion of investment in its electricity distribution networks. The plan sets out the upgrades it wants approved to expand the UK's local power network.",
     "sources": [
      {
-      "source": "AOL.co.uk",
-      "title": "National Grid plans £12bn electricity network investment",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGxyX2RsYzZUcnNYbTBjeGQ2ZEI1VFNSdUVQTVAtYm51MTFVZkNwaUZBR1dRRWMyUk9FcWxYZm42S05NLUJveWlHRDNjNHg2OE9jQXlWRHI3djI3MXBiU1BTb2V5X0Fub2NmYjBqQ0RLVlV2VmMwWVlDTFg5emhnSHhKNVZ0RXYyU2c?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "National Grid reveals $15.7 billion UK energy investment plan",
-    "summary": "",
-    "sources": [
+      "source": "Yahoo Finance UK",
+      "title": "National Grid publishes ED3 plan for up to £12b of grid spending",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYW81cnNjbVRqNGlSTS1CSmVzQWQ0VVY1aEItcVFVNVJCejJoUjNLNmJIMUVrQW4teE5BLTVtMVV1Tkp5QkwtOFI1WjJBM1EwQ3dqc2tIS2JxZks0NWhJaFhEd1ByOHNza0lHYjJQM3Rpakc1YXo1THktczFESWVzX0I1VFRubEMz?oc=5"
+     },
      {
       "source": "Reuters",
       "title": "National Grid reveals $15.7 billion UK energy investment plan",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWh3Q1dPSXBKeWRoSk81MlY5MzN1RzRMRmxSVHZ0alFVVWFTN3A5VzVKa3hzZGtTMU00RE5QNGttWFcwY2NZTXZzMFhpQlowbUhtdWZINVBGakNraTdDMFpmQWh6ZUZiUzU5V1pGUWtEd2Y5ZHVQQWtyUXZSeXQ2Y2ZyaGtDVVlidTZsSEtSYVpkQ2JPeVFiVC1qNFNjN1BrakZibTlpRGVmRVhmbEU4Yw?oc=5"
+     },
+     {
+      "source": "Construction Enquirer",
+      "title": "National Grid plots £7.7bn power network upgrade blitz",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnl2djJEZVBWbmh3M09ZdHpMUWROQzA4Z2VveEJqbEhsdXJmTXVqVWxKYU1nT1o4dk80ZG5KYmJDejlmVTRuQ3Q4X0JpTE82ODVLYVVhbzJtelJ4V2szRUUydFNwM1pvSDR5Q3E4MGhIOW1IeHNGM0l4eEI0anZ4VUFaQV84Zkp2Qm5CNGZxMzVCTTh4NlR2cjBwaEJ2djVMQWFVMw?oc=5"
+     },
+     {
+      "source": "Insider Media Ltd",
+      "title": "National Grid outlines plans for £12bn Electricity Distribution investment",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjNzTjR6NzRtMDlmOC1HQldOVTJJOVRxSWw0UjdHdXhhVzhQUGRGSGpmODVYQlI3QzdiWU81UDF0ZUY3Zzh1TkxiYVNsd3o1MGtVWEVUVHUzVnplc0k4d1dsWU80VEJoWGcxZnJHYjR6dUhZUXNrRERrRmxrRFY0QlR1akF4czdtYV9xZldWNmdPbVRNUkYzTng0UmR3c245U1ZyZUdmOGdKZVFZbjJDTW83TFdyVFk?oc=5"
+     },
+     {
+      "source": "The Armchair Trader",
+      "title": "National Grid in £12bn push to expand UK power network",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFZQSnpUQjVfYVVEV1lhcjFaMnFDWXZEVXhFRjVzU0h1TTRMaWVBc0xSenNielQyWXRFVlZnbU5WOW9kb3FrQTcyam9QWkM4Mmk5Y2FHR1JxWHZFR29nLVd3SHFJaGVzR0VqTVBsNUtEN2NBc291anU4bmtyZm40Ukp0SXBOblZ4N2xfajIwV0lrNWZZU1AwWUdkNzdqV1U?oc=5"
+     },
+     {
+      "source": "AOL.co.uk",
+      "title": "National Grid plans £12bn electricity network investment",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGxyX2RsYzZUcnNYbTBjeGQ2ZEI1VFNSdUVQTVAtYm51MTFVZkNwaUZBR1dRRWMyUk9FcWxYZm42S05NLUJveWlHRDNjNHg2OE9jQXlWRHI3djI3MXBiU1BTb2V5X0Fub2NmYjBqQ0RLVlV2VmMwWVlDTFg5emhnSHhKNVZ0RXYyU2c?oc=5"
+     },
+     {
+      "source": "The Herald",
+      "title": "National Grid pledges £12bn investment in fresh business plan",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazlhSDltMUw1WGtvWnhIeUUzcWdheDZoQUlEUGlKMjZTU0dZekZqS3dZcXRVMVpQb1FLWWJPeS1pVGdwYU9Tc1UxM2F3WHdzdVQ4X0FFVjI5SzAtMXJvcWVMa1lfcmhfOVBfM1llOGRCVUJLdF9LMF9ucXQwSkpGSnVPVW03bkhQekxhaGVhQWVXMmFGS19WbjVKcUs5M0dUNVl0ODA4b3RCSG80RktybE1GcnlLUQ?oc=5"
+     },
+     {
+      "source": "Proactive Investors",
+      "title": "National Grid seeks £12bn for electricity network upgrade",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWxnSHh2TUZQdVFjZVdJQVdPeW0ydzdQS01SaEhBR19IOG1ldDdKZlk0eWJqejdrWnlIYnlzQzVCZnNhOGVOQWhBSm95SEVpcDVHWVo4M3k3bmxTdnRRNFJtU1dlcEVweVhEdDNaQkxLMWVaR1Z0dU55bXo1cWYteHNrX1gwZ3hNNk9SUGVIWlF1MVZlYUFhMXBPTzJLUmxPVnFVcjZn?oc=5"
+     },
+     {
+      "source": "TradingView",
+      "title": "National Grid Publishes ED3 Business Plan With £12 Billion Investment",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXh6X0F5bDlhTUJScHVDdlZhcUxLaEktZHFKMlFBcU1Fak5XN3hsamRSaUdCWk0tdTNIckEyeG1WcUtWb1dBang3c1JWaWhKTTVTVE4wVENqbE1jS3NrNzZEaGtpNnpzWVBGVnZTVmdkODlsWlBSWG02ZGtuTDZVWVlydjdRQlF4aXNFLVR5Qk1uMy1qWHE3aXlRdnpBR1Q5NnJyZ0JSYk5yS3BISlBHUUJrZGhWUWY3YU1Zd2ZWY1kxME1zb0tVSHdNMTF2NENpcGxsWQ?oc=5"
+     },
+     {
+      "source": "marketscreener.com",
+      "title": "UK's National Grid Plans GBP12 Billion Electricity Network Investment",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNjFfckRPak9jaW8xMERtQmQ0czRpdVZIb1VNSWlZa0c0dUN1V1pweU4tdlJfSGlURDN2SnRURjdRbklTNGVtc1Z0clhRV2dJNTBJaDNBYTduNzFKWmZheXBwdV83aHRORWtfZ0czcTV6RGludWFuV3Z1OFcwek9ya3FfV09UU2pHajdRSTdRYnRDcFo5UDVmNW9RbW9nZlJUUDFqX0ExREVmTGY2RFlGYjJiZDNPSmVmZGlmT1pFTQ?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "US renewable power generation rises 10.8%",
-    "summary": "",
+    "headline": "Third tanker hits a mine in Hormuz",
+    "summary": "Iran's navy says three oil tankers have now struck mines in the Strait of Hormuz, while the US says it destroyed an Iranian sea drone trying to lay more. Tehran's foreign minister says a 'two-day proposal' to reopen the strait is on the table, with shipping still below pre-war levels.",
     "sources": [
      {
-      "source": "reNEWS",
-      "title": "US renewable power generation rises 10.8%",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjdsaE5SNmJ1ZkhKVkF2Q3l6bFd5OG8ydVR3ODNoWVZ2Ums2RFFJbE82ZlR0Q1c1RzBIVWRIY18wb3l4WklkOHdNLVNhYm1vQW52SlB2SUtNV3d4SE01aFpDb0tLS3R5QVE5NWJoaFNac1BYR2pIS090a1pibG55Yw?oc=5"
+      "source": "Al Jazeera",
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+     },
+     {
+      "source": "Arab News",
+      "title": "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNUlYaU5iOFJuQXY1UGF5S2RJdmlYdDJISWsxdzFqMUtvbmU4NHBGZWNqbkRwc3RXVWJUOEdrbGppMWcyUVUxdGpUWkU1cEdWSUNkMkk4dzA4cHdNQ1hEQjVOLVY4ODhtM0ZKa1NVQmJWeDFGRW9QZ2pRTE5wcEY4ODBsMkl3eEJiOUN1dXo4bEhyRVZtVXlNU0xBYS1WdXg1V0l6eDRSWVJKT2MwMEZ1V21tOU9LTjllQ0FacU0yWW9VYXV1WWc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "OPEC+ holds output as Iraq pushes for more",
+    "summary": "OPEC+ kept its production target for the first quarter unchanged on Sunday but failed to agree longer-term quotas as Iraq demanded a bigger share. Oil is still heading for a monthly loss on glut forecasts despite Middle East tensions.",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+      "link": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+     },
+     {
+      "source": "Anadolu Ajansı",
+      "title": "Oil prices rise as OPEC+ postpones production decision amid supply concerns",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9EbGRFTWNkc3ZYWnpPQm1aTGVsT3c0VWxuR2ozZnQteUxET1d4Q25UZlBsZ1ZLYTRwQk5kN1Znb21RNjVSUjBzZkJpUjNKZ29WcW56aVJ6S1lpY0NTb0JQcnhMWkxGbXQ1OUtTNG9aS1VVQk5HNVRJTzhPRms2eGw4UVRjMUotRmxJUmh3ZkhBdG9oem5BdS03RUhNYmw3eVhiVHpBaVhOVzBHR2pYTDU2enJVTmc?oc=5"
      }
     ]
    }
@@ -926,8 +1156,42 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
-    "summary": "",
+    "headline": "US chip curbs could widen AI lead over China",
+    "summary": "Washington's tighter restrictions on chip access, along with efforts to curb model distillation, could widen the gap between leading US and Chinese AI models through 2027. It sets the backdrop for Jensen Huang's testimony to Congress this week.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic nears Korean mega data-centre deal",
+    "summary": "Anthropic is close to a deal to anchor what would be Asia's largest AI data centre, in South Korea. It follows the company's record-breaking stock market listing.",
+    "sources": [
+     {
+      "source": "Dealroom",
+      "title": "Anthropic nears deal to anchor Asia's largest AI data center in Korea",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNYTG1hUk5sSGxmeWQwc1B3NTRpNVJsbmVDMWpIaFZXWFB3YVctN1FXbTk0QWNZeXdYeDJUNmkyb2FxYk9lV19DSG5mM0wtR1NJMDJfVWtLTE5ZblhQb3V2TXJZdUdWbWt1T25HVmhYWTZxRXlkOThsc0dsUWNpS24zT0owMVpfRkxGc0RvVnFDd0d1QzJabWgwZzA4S1dnNVpJdVl3?oc=5"
+     },
+     {
+      "source": "KED Global",
+      "title": "Anthropic zeroes in on Asia’s largest AI data center in South Korea",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5"
+     },
+     {
+      "source": "Forbes",
+      "title": "Anthropic's IPO Broke Records, But Should You Buy ANT Here?",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI says Indian copyright can't reach overseas training",
+    "summary": "OpenAI has asked an Indian court to rule that the country's copyright law does not cover AI training carried out abroad. The outcome could shape how far national copyright rules can reach AI developers.",
     "sources": [
      {
       "source": "Reuters",
@@ -935,37 +1199,25 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5"
      }
     ]
-   },
-   {
-    "category": "ai",
-    "headline": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break",
-    "summary": "",
-    "sources": [
-     {
-      "source": "BigGo Finance",
-      "title": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTmx0Y1N6NGgwdXRra3RXT1YtTlNocmNzT0lBNnZsdlFhZE9wNndMV3ZDMkt2M0RBOFZqSnRSS1hxUDZZQUZOSjlzZHVMLWFTYloxZ2swTFV0RTBSaldUNkdUSVJFeEZEUS12akc5NWdpMy1SNUE?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "Anthropic: High-Value AI Demands Organisational Change",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Artificial Lawyer",
-      "title": "Anthropic: High-Value AI Demands Organisational Change",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTM5c3hoOWk2c0ZSU2tnRXhWTFJkQlZhbHNDUmg4cVc2T1lTczNPNnl4eVJwQlJ1WWdXQ1k5RXA2bGNfV05Td0JmVUdUNlVpTmNCdWZMNGRQZGZSSkRxNHpYTEY1U3RXbDI4MFBBS04weXB4Q3VjNFV1UnpPd3BlZ0hZaUx0UDNSVGFfS3FWcWZGUjQ0NVA5SGc3LWhwWVk?oc=5"
-     }
-    ]
    }
   ],
   "tech": [
    {
     "category": "tech",
-    "headline": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "headline": "RuneScape hit by data breach",
+    "summary": "Jagex took RuneScape and Old School RuneScape offline on Saturday after detecting unauthorised access, and later confirmed a breach. Players are being told to change their passwords as soon as possible.",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "link": "https://www.theverge.com/tech/1045947/runescape-breach"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "India's Astrobase raises $75m for reusable rockets",
+    "summary": "Bengaluru-based Astrobase has raised $75 million to build reusable rockets, using the same engine combustion cycle as SpaceX's Raptor. It is targeting a first orbital launch in 2029.",
     "sources": [
      {
       "source": "TechCrunch",
@@ -976,33 +1228,21 @@
    },
    {
     "category": "tech",
-    "headline": "The best Cyber Monday deals you can already shop",
-    "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and th",
+    "headline": "Indian coding startup Rocket shuts down",
+    "summary": "Rocket, an Indian rival to Lovable and Replit backed by Accel and Salesforce Ventures, is closing after investors cancelled a planned funding round. It was left with only months of runway.",
     "sources": [
      {
-      "source": "The Verge",
-      "title": "The best Cyber Monday deals you can already shop",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-    "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, ",
-    "sources": [
-     {
-      "source": "The Verge",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 298,
+  "headlines": 284,
   "feeds": 45,
-  "feedsFailed": 7
+  "feedsFailed": 8
  }
 }
