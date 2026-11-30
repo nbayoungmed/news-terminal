@@ -1,0 +1,1008 @@
+{
+ "date": "2026-11-30",
+ "dateLabel": "Monday, 30 November 2026",
+ "generatedAt": "2026-11-30T09:04:36.170Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYqwzo9dWCZPSVuSxnb6\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7297.490234375,
+    "asOf": "2026-11-27",
+    "d1": 1.5970202713969834,
+    "w1": 1.6954157905838965,
+    "m1": -5.76563662638399,
+    "ytd": 6.602735145350961,
+    "spark": [
+     7743.98,
+     7720.3901,
+     7580.0698,
+     7541.3999,
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.630001068115234,
+    "asOf": "2026-11-27",
+    "d1": 1.56162881258738,
+    "w1": 0.9610061946001767,
+    "m1": -9.11661867674747,
+    "ytd": 6.970827089415101,
+    "spark": [
+     60.11,
+     59.77,
+     58.42,
+     57.61,
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24129.5,
+    "asOf": "2026-11-27",
+    "d1": 2.3051971980625923,
+    "w1": 1.0481958752346405,
+    "m1": -9.116246023933604,
+    "ytd": 3.8185618214070556,
+    "spark": [
+     26549.8496,
+     26184.7207,
+     25437,
+     25164.3105,
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50774.94140625,
+    "asOf": "2026-11-27",
+    "d1": 1.179667988263257,
+    "w1": 3.4174813330132827,
+    "m1": -3.2399368569587987,
+    "ytd": 5.641836829401858,
+    "spark": [
+     52475.1016,
+     52342.5586,
+     51770.3086,
+     51983.9805,
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10725.9697265625,
+    "asOf": "2026-11-30",
+    "d1": 0.2539529888492348,
+    "w1": 2.339229127965488,
+    "m1": -0.03569570909726353,
+    "ytd": 8.000577005107498,
+    "spark": [
+     10729.7998,
+     10761.2998,
+     10638.4004,
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10725.9697
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6124.81005859375,
+    "asOf": "2026-11-30",
+    "d1": 0.5848036218067304,
+    "w1": 0.8287116731099959,
+    "m1": -0.1060132327003996,
+    "ytd": 5.669036571600616,
+    "spark": [
+     6131.3101,
+     6176.0601,
+     6144.5601,
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6124.8101
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10105.43,
+    "asOf": "2026-11-30",
+    "d1": 0.9612137609124484,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3682.199951171875,
+    "asOf": "2026-11-30",
+    "d1": 1.1704542359765713,
+    "w1": 4.744838523688808,
+    "m1": -8.662002272929046,
+    "ytd": -15.178183678374834,
+    "spark": [
+     4031.3999,
+     3898.8999,
+     3969.6001,
+     3940.3999,
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3682.2
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 44.20000076293945,
+    "asOf": "2026-11-30",
+    "d1": 2.393033915784506,
+    "w1": 7.712930248071991,
+    "m1": -15.311070566670843,
+    "ytd": -36.97778670766194,
+    "spark": [
+     52.191,
+     49.097,
+     50.72,
+     49.587,
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     44.2
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 91.4000015258789,
+    "asOf": "2026-11-30",
+    "d1": -4.233026835898954,
+    "w1": -1.263906419793074,
+    "m1": -20.438715432542782,
+    "ytd": 50.20542944590283,
+    "spark": [
+     114.88,
+     117.64,
+     104.77,
+     103.6,
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     91.4
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 83.58999633789062,
+    "asOf": "2026-11-30",
+    "d1": 0.6138595276791452,
+    "w1": -0.4644046242596022,
+    "m1": -18.049023198146447,
+    "ytd": 45.576452461642425,
+    "spark": [
+     102,
+     104.12,
+     96.46,
+     96.09,
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     83.59
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.618000030517578,
+    "asOf": "2026-11-30",
+    "d1": 1.8307019851705983,
+    "w1": 2.574398172678599,
+    "m1": -14.633032099669618,
+    "ytd": -0.21314535842654245,
+    "spark": [
+     6.581,
+     6.4585,
+     6.5435,
+     6.3785,
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.618
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.444000005722046,
+    "asOf": "2026-11-30",
+    "d1": -1.3463171636452296,
+    "w1": 0.9674579959377276,
+    "m1": 16.666670704921867,
+    "ytd": -6.5653851291105125,
+    "spark": [
+     2.952,
+     2.898,
+     2.856,
+     2.895,
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.444
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3081984519958496,
+    "asOf": "2026-11-30",
+    "d1": -0.1936199194325042,
+    "w1": -0.09680827646127786,
+    "m1": -2.21739317166152,
+    "ytd": -2.8603790847636703,
+    "spark": [
+     1.3379,
+     1.3386,
+     1.341,
+     1.3434,
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3082
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0920606851577759,
+    "asOf": "2026-11-30",
+    "d1": -0.46958471722897105,
+    "w1": -0.46412349100921,
+    "m1": -2.344657187108543,
+    "ytd": -7.037242361058469,
+    "spark": [
+     1.1183,
+     1.1157,
+     1.1192,
+     1.1207,
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0921
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.935999870300293,
+    "asOf": "2026-11-27",
+    "d1": 1.8151778013420488,
+    "w1": -2.2961238009697578,
+    "m1": -2.1605590554068703,
+    "ytd": 18.56833398163942,
+    "spark": [
+     5.045,
+     4.989,
+     4.929,
+     4.894,
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 223.79,
+      "d1": 14.067995310668227,
+      "shariah": true
+     },
+     {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "price": 514.63,
+      "d1": 7.983969113265352,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 509.66,
+      "d1": 7.903372642008774,
+      "shariah": true
+     },
+     {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "price": 646.95,
+      "d1": 7.600831600831609,
+      "shariah": true
+     },
+     {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "price": 219.17,
+      "d1": 7.441541252022146,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "price": 534.57,
+      "d1": -5.238247181450747,
+      "shariah": true
+     },
+     {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
+      "price": 138.9,
+      "d1": -2.6492851135407913,
+      "shariah": true
+     },
+     {
+      "ticker": "SJM",
+      "name": "J.M. Smucker Company (The)",
+      "price": 126.86,
+      "d1": -2.460402890973399,
+      "shariah": false
+     },
+     {
+      "ticker": "DLTR",
+      "name": "Dollar Tree",
+      "price": 148.53,
+      "d1": -2.4177123710662944,
+      "shariah": false
+     },
+     {
+      "ticker": "GDDY",
+      "name": "GoDaddy",
+      "price": 103.07,
+      "d1": -1.9688035000951183,
+      "shariah": true
+     }
+    ],
+    "coverage": 502
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 554.5,
+      "d1": 3.6448598130841123
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2796,
+      "d1": 3.28777244181751
+     },
+     {
+      "ticker": "RIO",
+      "name": "Rio Tinto",
+      "price": 5970,
+      "d1": 2.9310344827586206
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4458,
+      "d1": 2.4827586206896552
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3414,
+      "d1": 2.43024302430243
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 302.2,
+      "d1": -2.7670527670527743
+     },
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 404.2,
+      "d1": -1.8217148409035706
+     },
+     {
+      "ticker": "AUTO",
+      "name": "Autotrader Group",
+      "price": 537,
+      "d1": -1.7922457937088434
+     },
+     {
+      "ticker": "JD",
+      "name": "JD Sports",
+      "price": 85.62,
+      "d1": -1.2912151256628897
+     },
+     {
+      "ticker": "ABF",
+      "name": "Associated British Foods",
+      "price": 1991.688,
+      "d1": -1.254933068914224
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Morningstar",
+      "title": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZORGJtbE1TS3NFTTROYlZpdDd4OFloRVRzcUpSWUxFRU9KX2c0b2toQU9xb2cxX0xQR3JmNVFYTW5vVXVnNkJqWS1ialR1bkE4YmExLVhTVVExR1RQSkRoWUV6dGgtbk9LQ2x5WHB3ZW1qd1ByU3pwbVZZSktFZUhGVHRwVDFkRnQ3TjBHYXFRT2p0cElwTEQzT0FSR3UwOUlCV2J1T3h4Rzc0ZUxCaURXWC1zMnR6ZHpvUVdLVE9qb2Z3N3FzcC1vNFRWSGs4ZEhhbHJB?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Puma names MD of new emerging markets region",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Drapers",
+      "title": "Puma names MD of new emerging markets region",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzV3QVkzR1lyUTBiVlg5T25qVFhGckR0MXdBNEY0YU1Ed2N3eU1kNzlqUURCb2luekJIU1dramZ5NVRPMmtlcG5TNkRnaEVZdmIyUjVySldMdmgyMmdHRF9vVkg0MGNHLU5DdmczMXV3ZERuM1J5aEJXVTFET3dZdVBucHNjdw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "US stocks set to rise at open as tech rebound continues",
+    "summary": "Bruising November draws to a close with conviction in AI trade under strain",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "US stocks set to rise at open as tech rebound continues",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+    "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+    "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Aftershocks expected to continue following California's earthquakes, authorities say",
+    "summary": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+    "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+    "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Reform UK council leader voted out by own party",
+    "summary": "The vote comes two days after Norfolk County Council suspended its £215,000-a-year chief executive.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Reform UK council leader voted out by own party",
+      "link": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
+    "summary": "Fourteen French runners have been arrested in northern Chile on suspicion of damaging a protected archaeological site featuring the ancient Giant of Tarapacá geoglyph.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
+      "link": "https://www.euronews.com/video/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "World leaders congratulate Spanish conservatives on victory",
+    "summary": "Italian PM Meloni and French far-right leader Le Pen celebrated the right-wing win in the Spanish snap election, with German Chancellor Friedrich Merz looking forward to 'future cooperation.' DW has the latest.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "World leaders congratulate Spanish conservatives on victory",
+      "link": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Luxury travel boom: These five destinations are seeing the biggest surge in bookings for 2027",
+    "summary": "New booking data reveals a surge in demand for destinations including Rwanda, Zimbabwe and Argentina, as affluent holidaymakers look beyond traditional luxury hotspots for their next big adventure.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Luxury travel boom: These five destinations are seeing the biggest surge in bookings for 2027",
+      "link": "https://www.euronews.com/2026/11/30/luxury-travel-boom-these-five-destinations-are-seeing-the-biggest-surge-in-bookings-for-20"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Right-wing parties triumph in Spanish election as Pedro Sanchez defeated",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Right-wing parties triumph in Spanish election as Pedro Sanchez defeated",
+      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Kidnapping of Syrian Christian gold trader fuels fears for community",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Kidnapping of Syrian Christian gold trader fuels fears for community",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/kidnapping-of-syrian-christian-gold-trader-fuels-fears-for-community/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+    "summary": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "National Grid plans £12bn electricity network investment",
+    "summary": "",
+    "sources": [
+     {
+      "source": "AOL.co.uk",
+      "title": "National Grid plans £12bn electricity network investment",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGxyX2RsYzZUcnNYbTBjeGQ2ZEI1VFNSdUVQTVAtYm51MTFVZkNwaUZBR1dRRWMyUk9FcWxYZm42S05NLUJveWlHRDNjNHg2OE9jQXlWRHI3djI3MXBiU1BTb2V5X0Fub2NmYjBqQ0RLVlV2VmMwWVlDTFg5emhnSHhKNVZ0RXYyU2c?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "National Grid reveals $15.7 billion UK energy investment plan",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "National Grid reveals $15.7 billion UK energy investment plan",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWh3Q1dPSXBKeWRoSk81MlY5MzN1RzRMRmxSVHZ0alFVVWFTN3A5VzVKa3hzZGtTMU00RE5QNGttWFcwY2NZTXZzMFhpQlowbUhtdWZINVBGakNraTdDMFpmQWh6ZUZiUzU5V1pGUWtEd2Y5ZHVQQWtyUXZSeXQ2Y2ZyaGtDVVlidTZsSEtSYVpkQ2JPeVFiVC1qNFNjN1BrakZibTlpRGVmRVhmbEU4Yw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "US renewable power generation rises 10.8%",
+    "summary": "",
+    "sources": [
+     {
+      "source": "reNEWS",
+      "title": "US renewable power generation rises 10.8%",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjdsaE5SNmJ1ZkhKVkF2Q3l6bFd5OG8ydVR3ODNoWVZ2Ums2RFFJbE82ZlR0Q1c1RzBIVWRIY18wb3l4WklkOHdNLVNhYm1vQW52SlB2SUtNV3d4SE01aFpDb0tLS3R5QVE5NWJoaFNac1BYR2pIS090a1pibG55Yw?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BigGo Finance",
+      "title": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTmx0Y1N6NGgwdXRra3RXT1YtTlNocmNzT0lBNnZsdlFhZE9wNndMV3ZDMkt2M0RBOFZqSnRSS1hxUDZZQUZOSjlzZHVMLWFTYloxZ2swTFV0RTBSaldUNkdUSVJFeEZEUS12akc5NWdpMy1SNUE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic: High-Value AI Demands Organisational Change",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Artificial Lawyer",
+      "title": "Anthropic: High-Value AI Demands Organisational Change",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTM5c3hoOWk2c0ZSU2tnRXhWTFJkQlZhbHNDUmg4cVc2T1lTczNPNnl4eVJwQlJ1WWdXQ1k5RXA2bGNfV05Td0JmVUdUNlVpTmNCdWZMNGRQZGZSSkRxNHpYTEY1U3RXbDI4MFBBS04weXB4Q3VjNFV1UnpPd3BlZ0hZaUx0UDNSVGFfS3FWcWZGUjQ0NVA5SGc3LWhwWVk?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The best Cyber Monday deals you can already shop",
+    "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and th",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The best Cyber Monday deals you can already shop",
+      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+    "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 298,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
