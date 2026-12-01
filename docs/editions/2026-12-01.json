@@ -1,0 +1,1282 @@
+{
+ "date": "2026-12-01",
+ "dateLabel": "Tuesday, 1 December 2026",
+ "generatedAt": "2026-12-01T06:43:04.199Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Anthropic says its AI found a theoretical crack in post-quantum encryption, alarming cryptographers though experts see no immediate threat.",
+ "markets": {
+  "summary": "Wall Street closed a bruising November higher on Monday, with AI stocks led by Alphabet rebounding and the Nasdaq up 1.45% against a 0.65% gain for the S&P 500. Cybersecurity names rallied on the encryption news, while the FTSE 100 ended flat as miners led its gainers.",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7344.72998046875,
+    "asOf": "2026-11-30",
+    "d1": 0.6473423680819202,
+    "w1": 6.2853158093363,
+    "m1": -4.865818301892961,
+    "ytd": 7.292819815480973,
+    "spark": [
+     7720.3901,
+     7580.0698,
+     7541.3999,
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.0099983215332,
+    "asOf": "2026-11-30",
+    "d1": 0.6955834632772027,
+    "w1": 6.567220960468665,
+    "m1": -7.963864982055862,
+    "ytd": 7.714898473179923,
+    "spark": [
+     59.77,
+     58.42,
+     57.61,
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24479.2109375,
+    "asOf": "2026-11-30",
+    "d1": 1.4493086781740194,
+    "w1": 8.230182384222555,
+    "m1": -6.513377724977823,
+    "ytd": 5.323213247440167,
+    "spark": [
+     26184.7207,
+     25437,
+     25164.3105,
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109
+    ],
+    "note": "AI stocks rebounded, led by Alphabet"
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50823.73046875,
+    "asOf": "2026-11-30",
+    "d1": 0.09608886026994892,
+    "w1": 5.558776463777034,
+    "m1": -2.9017078373798806,
+    "ytd": 5.743346866379469,
+    "spark": [
+     52342.5586,
+     51770.3086,
+     51983.9805,
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10695.2001953125,
+    "asOf": "2026-11-30",
+    "d1": -0.03364498299540937,
+    "w1": 2.0456491357568933,
+    "m1": -0.3224627672911899,
+    "ytd": 7.690756334912329,
+    "spark": [
+     10729.7998,
+     10761.2998,
+     10638.4004,
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6092.08984375,
+    "asOf": "2026-11-30",
+    "d1": 0.047455303567198646,
+    "w1": 0.2900603391419085,
+    "m1": -0.6396710404292517,
+    "ytd": 5.104527052794626,
+    "spark": [
+     6131.3101,
+     6176.0601,
+     6144.5601,
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10121.91,
+    "asOf": "2026-11-30",
+    "d1": 1.1258619552772395,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3662.300048828125,
+    "asOf": "2026-12-01",
+    "d1": -0.09547711150036327,
+    "w1": 0.2985196575532153,
+    "m1": -6.068374655461082,
+    "ytd": -15.636590577457717,
+    "spark": [
+     3898.8999,
+     3969.6001,
+     3940.3999,
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3662.3
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.709999084472656,
+    "asOf": "2026-12-01",
+    "d1": 1.8453791658756042,
+    "w1": 1.3048409708765847,
+    "m1": -10.972159244360974,
+    "ytd": -37.67645163437911,
+    "spark": [
+     49.097,
+     50.72,
+     49.587,
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     43.71
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.05999755859375,
+    "asOf": "2026-12-01",
+    "d1": -5.854072641786622,
+    "w1": 0.7720653360258599,
+    "m1": -23.44440834252635,
+    "ytd": 48.003286469917306,
+    "spark": [
+     117.64,
+     104.77,
+     103.6,
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     90.06
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 84.2699966430664,
+    "asOf": "2026-12-01",
+    "d1": 2.269411507959986,
+    "w1": 5.1141306820052685,
+    "m1": -19.06454627342703,
+    "ytd": 46.76070938755704,
+    "spark": [
+     104.12,
+     96.46,
+     96.09,
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     84.27
+    ],
+    "note": "Iran stepped up tanker attacks in Hormuz"
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.5894999504089355,
+    "asOf": "2026-12-01",
+    "d1": 2.3343108698969606,
+    "w1": -0.6664280362291171,
+    "m1": -13.45513618265658,
+    "ytd": -0.7193634672954932,
+    "spark": [
+     6.4585,
+     6.5435,
+     6.3785,
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.5895
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.428999900817871,
+    "asOf": "2026-12-01",
+    "d1": 1.359740030008464,
+    "w1": 7.694719986964854,
+    "m1": 18.322977866150428,
+    "ytd": -6.972333161170891,
+    "spark": [
+     2.898,
+     2.856,
+     2.895,
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.429
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3051422834396362,
+    "asOf": "2026-12-01",
+    "d1": -0.3441700805141898,
+    "w1": 0.127908943026379,
+    "m1": -2.4967322508252754,
+    "ytd": -3.087313350394933,
+    "spark": [
+     1.3386,
+     1.341,
+     1.3434,
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3051
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.089561939239502,
+    "asOf": "2026-12-01",
+    "d1": -0.34430625527858844,
+    "w1": -0.1144105865802032,
+    "m1": -2.341477466511551,
+    "ytd": -7.249950605535043,
+    "spark": [
+     1.1157,
+     1.1192,
+     1.1207,
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0896
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.922999858856201,
+    "asOf": "2026-11-30",
+    "d1": -0.2633713894992649,
+    "w1": 0.22393483639933207,
+    "m1": -1.3229101385102553,
+    "ytd": 18.256058912925848,
+    "spark": [
+     4.989,
+     4.929,
+     4.894,
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 192.42,
+      "d1": 18.034596981965386,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 563.59,
+      "d1": 10.581564180041598,
+      "shariah": true
+     },
+     {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "price": 403.96,
+      "d1": 10.142872723306793,
+      "shariah": true,
+      "note": "Cybersecurity rally on AI encryption news"
+     },
+     {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "price": 321.63,
+      "d1": 10.105782068398884,
+      "shariah": false
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 242.64,
+      "d1": 8.423075204432724,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "price": 101.06,
+      "d1": -6.43458938987131,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 38.77,
+      "d1": -5.783718104495737,
+      "shariah": false
+     },
+     {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "price": 170.07,
+      "d1": -5.041876046901173,
+      "shariah": false
+     },
+     {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "price": 170.73,
+      "d1": -4.76376415462711,
+      "shariah": true
+     },
+     {
+      "ticker": "FISV",
+      "name": "Fiserv",
+      "price": 58.59,
+      "d1": -4.716214018539597,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2295,
+      "d1": 4.794520547945205
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2707,
+      "d1": 4.3964519861164675
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 465.85,
+      "d1": 4.27532176832681
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3333,
+      "d1": 3.8317757009345796
+     },
+     {
+      "ticker": "STAN",
+      "name": "Standard Chartered",
+      "price": 1951,
+      "d1": 3.50132625994695
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "KGF",
+      "name": "Kingfisher plc",
+      "price": 375.3,
+      "d1": -1.805337519623228
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 436.6,
+      "d1": -1.7109410175596502
+     },
+     {
+      "ticker": "ABF",
+      "name": "Associated British Foods",
+      "price": 2017,
+      "d1": -1.513671875
+     },
+     {
+      "ticker": "CCH",
+      "name": "Coca-Cola HBC",
+      "price": 4302,
+      "d1": -1.4207149404216315
+     },
+     {
+      "ticker": "JD",
+      "name": "JD Sports",
+      "price": 86.74,
+      "d1": -1.3196814562002397
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Tech ends worst November in years on a high",
+    "summary": "US stocks rose on the month's final session as Alphabet and other AI names rebounded, though tech still suffered its worst November in 18 years. Cybersecurity shares also jumped, although analysts caution that talk of an AI encryption breakthrough may be overdone.",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
+     },
+     {
+      "source": "Financial Times",
+      "title": "US tech stocks rise at end of bruising month",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVRUS0MwcmJKd0xZazRESzBDNW8xX1dtX1FoRjdjQXE3VVlTbll5MUhTZkd2XzAtVnpnb01sV1lKN3MzOUhiMzh5OGhzMUFLUTBYT2hTdUJBYVVCR0dmV1dxQkpYOExrYlo3V0RBN3czamFRd1dRNDhUWlUxVHdYWlh4OXk?oc=5"
+     },
+     {
+      "source": "The Telegraph",
+      "title": "Wall Street tech stocks suffer worst November in 18 years",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDI5TzVkbXlPQkRua0xJajg4aFY3cFhWUTBQTkR2NDh2UFZJZUtLd0Q5Z21vN3hSRjQwc1B6UTZkbmpQcTJrUnBGbVEzMWNraXdUeWVyRndqbzl1VER2U0ZjQUhxa2d0TkFiVDU3dTRvXzdFbDVHcE0tUTdQbkRFMC14ZGVJVHhQbU1oVUVQUlM3Y3A1cEhTNURlczNsaC1zbFQtOHI3OGlwUQ?oc=5"
+     },
+     {
+      "source": "Google News (Markets)",
+      "title": "Stocks end rough November on a positive note - Euronext Markets: Real-time Stock Market Data | live",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlE4eFdRaHFtN1c0VzhndHg0bDdybkFBbDhpTFJoMlVzMFJWdFN5bnFIOXdscXVqQVlEQmZrYlNPa0o3c3pIMU8tWDhOSW5EaUM3djhtQkJCajA4T2xMVHZVZDRPTFozWldyQ21GYk1KSzVOVkNZb3ZoWjdKOVBJaXlPX05XRVFFdjNN?oc=5"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+      "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "economy",
+    "headline": "India grows 7.9%, opening door to a rate hike",
+    "summary": "India's economy expanded 7.9%, a print that gives its central bank room to raise rates to curb rising inflation. Elsewhere, the Bank of Japan flagged core inflation could top 3% in 2027, lifting expectations of further Japanese hikes.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+     },
+     {
+      "source": "The National",
+      "title": "India’s 7.9% growth wins praise from vocal critic Trump",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/01/indias-79-growth-wins-praise-from-vocal-critic-trump/"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "OpenAI struggles to close $20bn funding round",
+    "summary": "OpenAI has had trouble completing its fundraise even after scaling back its valuation and target, as investor doubts grow over its cash needs. The difficulties come as Anthropic shares climbed above $100 for the first time since listing.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "OpenAI investor doubts grow over valuation and cash needs",
+      "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"
+     },
+     {
+      "source": "Reuters",
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5"
+     },
+     {
+      "source": "Dealroom",
+      "title": "OpenAI struggles to close its $20B round at $1.25T as Anthropic's IPO sours investors, and pushes its listing to 2027",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1J5dE5Fb2VJVTV6Mm1raGpsOHlRUjFDQVBGUjBLay03Zk9VSUU2bEFFMmJvOExGbFF2NjBQVFlSY0daaEJkOHgzSUgxZVExM2hpTklpc3RLU0pfNGNUcEptb3dtQUFBY3lQd2xFcERJZGUyNnE2VEtKeVZnTUk4Y0ZoNHZWbHNPR05SMm1UcDR3dDB3WEVJWE1pM3ZZY3VKaUtoSkFDdC1BUE4ycGktbkItWEtOTTlQMHV6RTliRFRmQlgxLTc3M2NUWkdRTWRTVzRXS01qcVg5d1hYbmU2Smhn?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+     }
+    ]
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "Nvidia's Jensen Huang begins closed-door testimony to US congressional panels"
+   },
+   {
+    "when": "Today",
+    "event": "Kim Jong Un expected in Beijing for state visit"
+   },
+   {
+    "when": "Today",
+    "event": "Major storm reaches Los Angeles; flash flood warnings in place"
+   }
+  ]
+ },
+ "world": {
+  "us": [
+   {
+    "category": "political",
+    "headline": "Congress back with two weeks to avert a shutdown",
+    "summary": "Lawmakers return with less than two weeks to fund the government and avoid another shutdown. Democrats, who take control of Congress in January, warn a shutdown would distract from their cost-of-living agenda.",
+    "sources": [
+     {
+      "source": "NPR Politics",
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Washington warns firms China has got riskier",
+    "summary": "The US issued a rare warning that Beijing's new rules on supply chains and foreign-law compliance have 'fundamentally altered the landscape' for American businesses. It comes as Trump tries to preserve a fragile trade truce with Xi Jinping.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "US issues rare warning over risks of doing business in China",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "FT",
+      "title": "US warns American companies of ‘heightened’ business risks in China",
+      "link": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Trump administration warns US companies that China has gotten riskier",
+      "link": "https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "CNBC",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Los Angeles braces for flash floods after quake",
+    "summary": "A powerful winter storm is forecast to bring life-threatening flooding and mudslides, with some residents already evacuating. It follows Saturday's earthquake, which has produced more than 100 aftershocks.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "DW",
+      "title": "California braced for 'life-threatening' flooding as storm approaches",
+      "link": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "political",
+    "headline": "Burnham says DWP hack was likely AI-enabled",
+    "summary": "The prime minister told MPs AI tools were probably used in the cyber attack on the Department for Work and Pensions, warning AI is reaching a 'tipping point' and calling for new safeguards. Benefit and pension systems remain offline, with 600 extra staff deployed.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "BBC Tech",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "TechCrunch",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+     },
+     {
+      "source": "BBC Politics",
+      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Thames Water creditors raise offer past £1bn",
+    "summary": "Creditors have increased a funding package addressing the utility's past failings to more than £1bn. They hope it will finally secure government backing for their rescue plan.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Thames Water creditors hike 'superfine' in bid for government backing",
+      "link": "https://news.sky.com/story/thames-water-creditors-hike-superfine-in-bid-for-government-backing-13618555"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Horizon police probe narrows to 15 suspects",
+    "summary": "Police say the criminal investigation into the Post Office scandal is now focused on 15 suspects. More than 900 sub-postmasters were wrongly prosecuted on faulty Horizon data.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+      "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Post Office Horizon investigation now focusing on 15 suspects",
+      "link": "https://news.sky.com/story/more-suspects-in-post-office-horizon-scandal-police-investigation-13618542"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "political",
+    "headline": "Spain's PP turns to Vox as Sánchez quits party role",
+    "summary": "Feijóo's People's Party is preparing coalition talks with the far-right Vox, with immigration and Vox's deportation demands expected to dominate. Pedro Sánchez has stepped down as Socialist leader, while Meloni and other right-wing leaders hailed the result.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "BBC Politics",
+      "title": "'A new beginning': Sánchez resigns as Socialist Party leader",
+      "link": "https://www.bbc.co.uk/news/videos/cqdj1rz8pr2mo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says"
+     },
+     {
+      "source": "DW",
+      "title": "Spain's new PM Feijoo: A steady hand with a balancing act",
+      "link": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "The Economist",
+      "title": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2ZMb0JFQ0FiQ01VWkpnZjBIVDVVakpIZlNIZHdIQmd1eWR1dFRKTFBmTFJrZ09ZaFFDT1RFa1NnLUN1TkRxZGhQMHBxc29MZy1Kb3RlR0d2c3BqVzNuVGtNaWVQcVJVOF9wUFhCSmZEeUc1OWFMVnEwd3JJTlJsSXVYbFFLV1ZCQ0pNRFNaX084bFRvWW1z?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Sarkozy loses appeal over Libyan funding",
+    "summary": "A French appeals court upheld the former president's five-year sentence for conspiracy over funding for his 2007 campaign. The case centred on attempts to secure money from Libya.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+      "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "BBC",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Court rejects Sarkozy appeal in Libya financing case",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "political",
+    "headline": "Israel clears foreign peacekeepers for Gaza",
+    "summary": "Israel has approved a limited multinational force, which sources say could enter Gaza as early as January. The Board of Peace briefed Trump in Washington, having earlier threatened to quit over Israeli delays.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+      "link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
+     },
+     {
+      "source": "Arab News",
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHg3MlNoSVBweXF2R2tMNmtBQkNkLU1GN0ZsX0VPWFVyTjl1MS0wRXJqUFdFRGVkUjlHcDI3VUhPNC1fTE9wcGNzOEhUZHJLbW1qblExd1ctdEh2dUVnTHppRmx2STNHZ2FuZ2RLUFFMUTFhV3hKY2ZKTUVKM2FWUERDcHBIMUVvTFlFWk8taWFrZkNRTnN1WWdiV2RiS0hlRm9wYmcwYXRXZ0piUzB5YjJQOUcxblhlcDdB?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Iraq denies OPEC exit as Riyadh insists group holds",
+    "summary": "Iraq has denied planning to suspend its OPEC membership after reports of a quota dispute with Saudi Arabia. The Saudi energy minister said OPEC is not breaking up, following the UAE's exit in May.",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Houthis fire cruise missiles towards Riyadh",
+    "summary": "The Saudi-led coalition says the Houthis launched cruise missiles at the capital, after a drone strike on a gas station in Khamis Mushait. The group has also sent a new peace proposal to Riyadh through Oman.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
+      "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "DNOs unveil £47bn of ED3 spending plans",
+    "summary": "Britain's electricity distribution networks have set out £47bn of investment plans for the ED3 price control. Separately, SSEN has unlocked £459m of extra funding to boost distribution capacity.",
+    "sources": [
+     {
+      "source": "Utility Week",
+      "title": "Electricity networks unveil £47bn spending plans for ED3",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSnF4OGI5RVR1TTZLTnJxcHBwLTVJVlVLelBCWHhjaWhkNUljcktkZVVVMjJ1bTk1MUxoa0FPclNxVGFnUUl2SXd4VTZQUmplRzlkZDFHdVU3bFQ3MDZsOC1jVmcxWG1UYWFSOTVmS0tyb2pVTW05MlIxbEhIWkRKTi1DYkNwa2xjaUHSAZYBQVVfeXFMTmY0enI0LVVuUG5UclBKbFFjU0lrTm1SWVRoc0RiOEtpZlQ4VWgwT0dFQ3RXU09TaXAwT29nZnJFcnEyNFhLVkh1MXE0czJRVzdOc3Uwb1dmbXJZS3ExSFNFblBLYjNpblZ5X2xMV1JjR0VPV3NwNTNZT09CUWFyWVdleWxEV2hMU0FJU092ZVluX3gzWTZ3?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Poland's first offshore-wind grid line goes live",
+    "summary": "PSE has completed the 400 kV Choczewo–Żarnowiec line, the country's first link built to carry offshore wind power. It is now fully operational.",
+    "sources": [
+     {
+      "source": "energynews.pro",
+      "title": "PSE completes 400 kV Choczewo–Żarnowiec line serving Polish offshore wind",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHMzaHR5MkRrVHFyVDJwUDhTdXRXclNFM3NKV0dFOGxFNTExU2R6bTlpaHhOWkt2czRBYncwMjBadUhKaHZmZUdfOWRXY1cyUTBtSUdPbXRnekUwdUJ0MURWbUd2Wi1jbk5sc0NJbkJKeGhwR1UwZ3R2SHB2Mmc3TTB0Z0hlNlNmVi12dmJMeUlwbWJ0QUtOV2RSVElEWkk?oc=5"
+     },
+     {
+      "source": "Renewables Now",
+      "title": "Poland's first line to carry offshore wind power now fully operational",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVjdLaTJnNlVnWGNLWVdSLTUzSkpqQXVhUlVGeS1vOUF4ZllMSE1GV3lEUDBCajRHdGZHaWV0T3loSUNUTFpMU2hQME9DeDhDXzVqSk9XVG81ZGpKQ2U1MmMzOEVoQ2JxeE1VNVdOT2VKdVlDVk5UdWxuZkFkcFAta2lVVnhob1RnQlpxWHJZdWlibWMyVURDWWRyMkh4azE4MTBCWWlmVUppTWozM2c?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Taiwan votes to bring back nuclear power",
+    "summary": "62% of voters backed a referendum ending the island's 'nuclear-free homeland' policy. The shift has implications for power supply to Taiwan's AI and chip industry.",
+    "sources": [
+     {
+      "source": "energynews.pro",
+      "title": "Taiwanese voters approve return to nuclear power with 62% in referendum",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEtnb2VEU0RjZTN5Q3dvamFFU0pQWWw0LXRnNHBpWF92dG9PRFgzOURPRldrU0Z6Z2VVMDNsX0xya2FxUERGeVVFQ1ZEb0pVNm5qcHFUZXZwUU9BUm9BM2hpUC1QSzFHVzAxNTVoZ1ExSEUwVUhpS19aRDZwczZ0QWNUd2pSX3R5Y2JJdUlWSHEzQ3FQamRzTWlEblg?oc=5"
+     },
+     {
+      "source": "NucNet",
+      "title": "Taiwan Reopens Door To Nuclear With Vote To End ‘Nuclear-Free Homeland’",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHpiakRZd1lNdGhoX0ludkgxWHh1akZVRlZLOWVZOS14b0tCWWx1TnlwNXlHczdfYTJQUkQyZXNGQW9qcnBpRW5NU3lkTlZ0RzM1emVtYUc2RFBnRFpEUVNNTzBoWS1CXzRQeC02aDhFTnlWeHZJT0F2SGhIblRscUF4WnEwU0NVWFpOVDBDOURqMGlFZDV0S0lMUC16N2ExOHAwd3JQY0IzVDA?oc=5"
+     },
+     {
+      "source": "World Nuclear News",
+      "title": "Taiwan votes in favour of return to nuclear energy",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1FLeHlPMm9JQk9QYTdrV09ZWmpjM25rOVV2LWUtOU9pT3ZEUUQ1WmhGcVhtOEl2S0FKNHVENHlWRndUQjh5X0xsRVAxU2o4SHlhM3MzNjFZWnl6VnVDQ0pERGRUdUc5MkFfVWg4d0xiY1dmaUE5REZ6OTNickV3a2lWdmZRdEJJRHAzcjB1R2stb2V1THppclJB?oc=5"
+     },
+     {
+      "source": "天下雜誌",
+      "title": "Can Taiwan Bring Back Nuclear Power? What It Means for the AI Industry｜Industry｜2026-12-01｜web only",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5URGVoRFQtRmtEZjJmMlBBUnlhcTVpekRNbzlfWWh0RVZUc2xQNXc4QXRnTTFQeVdSTThXU2F6bUxzdjczLTRTQlA5Rm5CRVg4TXZQdnRJSmUtSXpzUnVWZFpkcmVxanM?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic finds crack in post-quantum encryption maths",
+    "summary": "Anthropic says its AI discovered a theoretical attack on the maths behind quantum-safe encryption standards, prompting cryptographers to form a review group. The company and outside experts say current encryption remains safe for now.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+      "link": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "FT",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1"
+     },
+     {
+      "source": "WSJ",
+      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+     },
+     {
+      "source": "WIRED",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV25ROElZLVdnZVJLbEtzal9yRlgyYUNnSGJnajJTV2pndGxiUzE1cGtRdG5UTFYwYUlQdGxqOFNJd21DWkgxYnY1NUtQckxEckc5VHVDUUlENERVeGMtcGplenB5eTdRR1JGeE05SjAyQkZiam0xVzZrNmUyZmFCdHZEX3FnZw?oc=5"
+     },
+     {
+      "source": "MIT Tech Review",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+     },
+     {
+      "source": "NPR",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+     },
+     {
+      "source": "DW",
+      "title": "Anthropic's models uncover potential cybersecurity weakness",
+      "link": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+     },
+     {
+      "source": "The Independent",
+      "title": "Leading cryptographers launch group amid rumours that AI is about to break encryption",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNkRFZDg5cGgxR2VMWkxJUGozQkUzUUV4dlB6TlV0VEUxdWdVdlYxUXVGNHRmV3FuNDVQUWxiaWpMZjd5NlM3T2UzckFKSm5QNWU4bEdUNnU5cTNON2xCR2FKQUFpazhLZWRWZmV0eUVWNERaWGRFaWJ5dno1aG9tcG5nNUhsSkdMQ01VMGdBb1RSdWhrbzZHd243MG11eUdJYWpsX3kzakFHdjFn?oc=5"
+     },
+     {
+      "source": "Scientific American",
+      "title": "Anthropic AI challenges the math behind quantum-safe encryption",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVBLYzV3VHhxcUJqMTVVUHNqenRQQWttc2VJeXFTNUZXRjNCNTU3X0duc25DY0J1ZkQzMjFJalJuektFT190MnRGSzlOQV9Rc0Fja3lGVW82WkFjTF9DQV9jOHh0VklSS1VRakZfZ3ZzTDZmOFBOc0UyY1lMRHFDMEN0U1dmU1ZHcWJrTS11Y1BMeERiMGZaQnplTkZ3Slg5TU9ZWTc4eFd6NTg?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic delays next model as Amodei urges AI curbs",
+    "summary": "Anthropic has pushed back pretraining of its next model by at least six weeks and introduced a waiting period to limit AI 'self-improvement'. Amodei proposed principles for AI legislation, and OpenAI followed with calls for limits on superintelligence, though with fewer details.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Anthropic delays release of its next models by at least 6 weeks",
+      "link": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+     },
+     {
+      "source": "Yahoo Finance",
+      "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVQRjNfN3k5bFJTY05heVFOb3ZvVk93RTNOc2taQmlWQzZKOTRrT3U2VTZyVFMzUENzLUJtdVI5UjloLUpBaEQ2TlZSTS1qZHB3WVRVcUJncnVMLXgxZUdvZmlFaEczM3VKTnBsZDBXVVFoTWd4VDRzQ0FPNEtnY2xyeG9VNE9zbnlVOEl2RUI1Q0NhblNabTNSbk5vZGRhQ0hZU1VYUzBrZkMzMzVJRnJjR2NTZkF5d0ozTlVWM0xaTFpZaTFmUGpab3RqclJqY1E4?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Nvidia tightens export compliance before Huang testifies",
+    "summary": "Nvidia has created three senior roles, including a compliance chief reporting to Huang, and added chip tracking requirements to stop diversion to China. The moves come as lawmakers prepare to question him over suspected smuggling.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Nvidia launches new measures to better comply with US export controls",
+      "link": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1"
+     },
+     {
+      "source": "CNBC",
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Amazon launches AI-native office suite",
+    "summary": "AWS has released documents, spreadsheets and slides apps with built-in AI agents that can edit and comment. It is Amazon's latest attempt to challenge Microsoft 365 and Google Workspace.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "China curbs exports of humanoid robots",
+    "summary": "Beijing has imposed export controls on its most powerful humanoid robots and their underlying technology. US firms such as Tesla still rely heavily on China's robotics supply chain.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Valve cancels Steam Next Fest amid AI 'slop'",
+    "summary": "February's Steam Next Fest has been cancelled because Valve's review process cannot keep up with a surge in game submissions. Valve attributed the increase to AI-generated games.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 351,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
