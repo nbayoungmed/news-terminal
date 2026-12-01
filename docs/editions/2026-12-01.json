@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-01",
+ "dateLabel": "Tuesday, 1 December 2026",
+ "generatedAt": "2026-12-01T06:41:47.044Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChaYsKLzzcvPv8JsgmGHo\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7344.72998046875,
+    "asOf": "2026-11-30",
+    "d1": 0.6473423680819202,
+    "w1": 6.2853158093363,
+    "m1": -4.865818301892961,
+    "ytd": 7.292819815480973,
+    "spark": [
+     7720.3901,
+     7580.0698,
+     7541.3999,
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.0099983215332,
+    "asOf": "2026-11-30",
+    "d1": 0.6955834632772027,
+    "w1": 6.567220960468665,
+    "m1": -7.963864982055862,
+    "ytd": 7.714898473179923,
+    "spark": [
+     59.77,
+     58.42,
+     57.61,
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24479.2109375,
+    "asOf": "2026-11-30",
+    "d1": 1.4493086781740194,
+    "w1": 8.230182384222555,
+    "m1": -6.513377724977823,
+    "ytd": 5.323213247440167,
+    "spark": [
+     26184.7207,
+     25437,
+     25164.3105,
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50823.73046875,
+    "asOf": "2026-11-30",
+    "d1": 0.09608886026994892,
+    "w1": 5.558776463777034,
+    "m1": -2.9017078373798806,
+    "ytd": 5.743346866379469,
+    "spark": [
+     52342.5586,
+     51770.3086,
+     51983.9805,
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10695.2001953125,
+    "asOf": "2026-11-30",
+    "d1": -0.03364498299540937,
+    "w1": 2.0456491357568933,
+    "m1": -0.3224627672911899,
+    "ytd": 7.690756334912329,
+    "spark": [
+     10729.7998,
+     10761.2998,
+     10638.4004,
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6092.08984375,
+    "asOf": "2026-11-30",
+    "d1": 0.047455303567198646,
+    "w1": 0.2900603391419085,
+    "m1": -0.6396710404292517,
+    "ytd": 5.104527052794626,
+    "spark": [
+     6131.3101,
+     6176.0601,
+     6144.5601,
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10121.91,
+    "asOf": "2026-11-30",
+    "d1": 1.1258619552772395,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3661.699951171875,
+    "asOf": "2026-12-01",
+    "d1": -0.11184728031090267,
+    "w1": 0.28208492916685557,
+    "m1": -6.083766116418807,
+    "ytd": -15.650414208398042,
+    "spark": [
+     3898.8999,
+     3969.6001,
+     3940.3999,
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3661.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.650001525878906,
+    "asOf": "2026-12-01",
+    "d1": 1.7055833701310568,
+    "w1": 1.1657871328695317,
+    "m1": -11.09436133093363,
+    "ytd": -37.76199866762454,
+    "spark": [
+     49.097,
+     50.72,
+     49.587,
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     43.65
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.05000305175781,
+    "asOf": "2026-12-01",
+    "d1": -5.864520589155765,
+    "w1": 0.7608820457396572,
+    "m1": -23.452904183131412,
+    "ytd": 47.98686164315221,
+    "spark": [
+     117.64,
+     104.77,
+     103.6,
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     90.05
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 84.38999938964844,
+    "asOf": "2026-12-01",
+    "d1": 2.415045906454921,
+    "w1": 5.263816037278877,
+    "m1": -18.94929200583533,
+    "ytd": 46.969700593423944,
+    "spark": [
+     104.12,
+     96.46,
+     96.09,
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     84.39
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.5894999504089355,
+    "asOf": "2026-12-01",
+    "d1": 2.3343108698969606,
+    "w1": -0.6664280362291171,
+    "m1": -13.45513618265658,
+    "ytd": -0.7193634672954932,
+    "spark": [
+     6.4585,
+     6.5435,
+     6.3785,
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.5895
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.427999973297119,
+    "asOf": "2026-12-01",
+    "d1": 1.3301826090449653,
+    "w1": 7.663315228297769,
+    "m1": 18.2884738109367,
+    "ytd": -6.999460873901736,
+    "spark": [
+     2.898,
+     2.856,
+     2.895,
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.428
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3052273988723755,
+    "asOf": "2026-12-01",
+    "d1": -0.3376709813767131,
+    "w1": 0.13443882900670465,
+    "m1": -2.4903735319842224,
+    "ytd": -3.080993146562163,
+    "spark": [
+     1.3386,
+     1.341,
+     1.3434,
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3052
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.089561939239502,
+    "asOf": "2026-12-01",
+    "d1": -0.34430625527858844,
+    "w1": -0.1144105865802032,
+    "m1": -2.341477466511551,
+    "ytd": -7.249950605535043,
+    "spark": [
+     1.1157,
+     1.1192,
+     1.1207,
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0896
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.922999858856201,
+    "asOf": "2026-11-30",
+    "d1": -0.2633713894992649,
+    "w1": 0.22393483639933207,
+    "m1": -1.3229101385102553,
+    "ytd": 18.256058912925848,
+    "spark": [
+     4.989,
+     4.929,
+     4.894,
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 192.42,
+      "d1": 18.034596981965386,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 563.59,
+      "d1": 10.581564180041598,
+      "shariah": true
+     },
+     {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "price": 403.96,
+      "d1": 10.142872723306793,
+      "shariah": true
+     },
+     {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "price": 321.63,
+      "d1": 10.105782068398884,
+      "shariah": false
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 242.64,
+      "d1": 8.423075204432724,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "price": 101.06,
+      "d1": -6.43458938987131,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 38.77,
+      "d1": -5.783718104495737,
+      "shariah": false
+     },
+     {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "price": 170.07,
+      "d1": -5.041876046901173,
+      "shariah": false
+     },
+     {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "price": 170.73,
+      "d1": -4.76376415462711,
+      "shariah": true
+     },
+     {
+      "ticker": "FISV",
+      "name": "Fiserv",
+      "price": 58.59,
+      "d1": -4.716214018539597,
+      "shariah": false
+     }
+    ],
+    "coverage": 502
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2295,
+      "d1": 4.794520547945205
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2707,
+      "d1": 4.3964519861164675
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 465.85,
+      "d1": 4.27532176832681
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3333,
+      "d1": 3.8317757009345796
+     },
+     {
+      "ticker": "STAN",
+      "name": "Standard Chartered",
+      "price": 1951,
+      "d1": 3.50132625994695
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "KGF",
+      "name": "Kingfisher plc",
+      "price": 375.3,
+      "d1": -1.805337519623228
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 436.6,
+      "d1": -1.7109410175596502
+     },
+     {
+      "ticker": "ABF",
+      "name": "Associated British Foods",
+      "price": 2017,
+      "d1": -1.513671875
+     },
+     {
+      "ticker": "CCH",
+      "name": "Coca-Cola HBC",
+      "price": 4302,
+      "d1": -1.4207149404216315
+     },
+     {
+      "ticker": "JD",
+      "name": "JD Sports",
+      "price": 86.74,
+      "d1": -1.3196814562002397
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Are Renewable Energy Stocks Poised for a Comeback?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Morningstar",
+      "title": "Are Renewable Energy Stocks Poised for a Comeback?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZndKbjVFRGZOa2ZPcVgwelpteTJVanEtMUJRUXpfS3U4VnR5cjBGd1kycTR5cWhwWGJuV24xT3B2U1ZkRTgtTFRpR0NnMWt2YjcwM241cGFPeU9WcTd6VFdVdmJrMWhmR1o1c3NtVDBwNXlZck9jb2NVWWxoVFg4YjVQRnRpd0pKRWVDd0syaUc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "More islanders struggling financially, report says",
+    "summary": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "More islanders struggling financially, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "'I should've been grieving - I was left homeless'",
+    "summary": "Jane Louvet was told she had no right to live in her home after her partner of 11 years died.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "'I should've been grieving - I was left homeless'",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx144grx4ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+    "summary": "The Ravens announced Ngata's death Monday night. The defensive tackle who made two All-Pro teams and helped the 2012 Ravens to a Super Bowl title was 42. No cause of death was revealed.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Canadian government detects suspected AI-assisted cyberattack",
+    "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+    "summary": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+      "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Labour accused of 'educational vandalism' amid exams overhaul",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Labour accused of 'educational vandalism' amid exams overhaul",
+      "link": "https://news.sky.com/story/labour-accused-of-educational-vandalism-amid-exams-overhaul-13618601"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Why Last Christmas by Wham! could help save a life",
+    "summary": "Last Christmas by Wham! could save a life, health experts say.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Why Last Christmas by Wham! could help save a life",
+      "link": "https://news.sky.com/story/why-last-christmas-by-wham-could-help-save-a-life-13618600"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+    "summary": "Discoveries made by Anthropic’s AI could foreshadow future vulnerabilities in post-quantum encryption standards, but don’t have real-world consequences today.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+      "link": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Anthropic delays release of its next models by at least 6 weeks",
+    "summary": "Anthropic CEO Dario Amodei announced the move in a blog post as researchers sound the alarm on AI’s ability to autonomously create future models.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Anthropic delays release of its next models by at least 6 weeks",
+      "link": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Concrete' security guarantees for Ukraine discussed with top NATO commander, Zelenskyy says",
+    "summary": "According to Zelenskyy, the talks in Kyiv marked the first visit to Ukraine by the commander of US armed forces in Europe, General Alexus Grynkewich, whose predecessor visited the capital in 2023.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "'Concrete' security guarantees for Ukraine discussed with top NATO commander, Zelenskyy says",
+      "link": "https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "UAE-based payment platform Ziina secures $52m in Series B funding",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Electronic Payments International",
+      "title": "UAE-based payment platform Ziina secures $52m in Series B funding",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXNyd2J1RnRiYlpYTDBNZnhvWU85N0FrUTlqV01nT2VFVU1ad0ZPRk15c1RWLU5JOW9tQTFqd0M4OWxnZlNLTU9teU9NbkF2MG04TFVXaEhzR3BXYzhIeFh4WVdMSjJIdndVdEpUYlJzM0dLdGR4c2hNWXlCZW0zNUxTdWhwd3BuV0tOUXM3aWVwVGxEVVRwcXVVMUVlS1ZBM1FrVXdxLU95T2t2bm1RdE9EUnc1eFVYU0E?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "New Zealand-India series drawn as rain washes out second Test",
+    "summary": "India needed 303 runs and New Zealand were hunting for 9 wickets to win the second Test and the series in Christchurch.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "New Zealand-India series drawn as rain washes out second Test",
+      "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Tata Group shares surge as parent Tata Sons board pushes ahead with IPO plans",
+    "summary": "(Bloomberg) -- Shares of several Tata Group stocks rose on Tuesday after the board of Tata Sons Pvt. approved the plan for listing the company despite objections from its majority shareholder who has escalated this power",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Tata Group shares surge as parent Tata Sons board pushes ahead with IPO plans",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/01/tata-group-shares-surge-as-parent-tata-sons-board-pushes-ahead-with-ipo-plans/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Ferret",
+      "title": "This Highland nuclear plant was told to repeat a 'botched' emergency exercise",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakg4MW12Z3lfWUZrVDJZbURhaldKcnR6bGpoWWlNY2REY3l0QmZqLWpIano0SWZXRWs4NHZubzVZanE3ZFZmUGM1eDFoR3dqd2ZBNXM4ZHA0ZEVWQ3BDNnpQLXlpLUpBdUNhQ19QSE5zcnctYmM0OGxBRVlHRkF3Z3NyYUtWSkg2T3ZMVXpkaU55NDRTNS1R?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Scotland must capture more of the offshore wind opportunity",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Holyrood Website",
+      "title": "Scotland must capture more of the offshore wind opportunity",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnZMNWRnS0cybDlXQmhyZkdlak9uUWQ0MUdCa1l3TVZ5UjlTZTRzc0F0enREZFI1Vkk4NHRHSjg3NVlob3lHMWdyWG5XOHF6eWpQbjVVUUtJRUdvdjliQ1JoNUx4NHM4UDZOUnFZR2FXaGtFT0I4T1lNS2RtSkkyTXVzQVB3TmpldWZjdzgyRWNTZW05MXFhVnln?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+    "summary": "Crude oil prices moved higher today as Iran stepped up attacks on tankers in the Strait of Hormuz, deepening fears of an extended export disruption. At the time of writing, Brent crude was trading at $91.91 per barrel, a",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Forbes",
+      "title": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Economist",
+      "title": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2ZMb0JFQ0FiQ01VWkpnZjBIVDVVakpIZlNIZHdIQmd1eWR1dFRKTFBmTFJrZ09ZaFFDT1RFa1NnLUN1TkRxZGhQMHBxc29MZy1Kb3RlR0d2c3BqVzNuVGtNaWVQcVJVOF9wUFhCSmZEeUc1OWFMVnEwd3JJTlJsSXVYbFFLV1ZCQ0pNRFNaX084bFRvWW1z?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+    "summary": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II OLED for over 30 percent off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The best last-minute deals to grab for Cyber Monday",
+    "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The best last-minute deals to grab for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+    "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 366,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
