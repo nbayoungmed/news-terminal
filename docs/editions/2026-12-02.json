@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-02",
+ "dateLabel": "Wednesday, 2 December 2026",
+ "generatedAt": "2026-12-02T02:14:55.227Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc6KrEi7kNjEMwFpbVNf\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7404.2001953125,
+    "asOf": "2026-12-01",
+    "d1": 0.8096991312396011,
+    "w1": 2.307950141292605,
+    "m1": -2.320158428413636,
+    "ytd": 8.161568845409393,
+    "spark": [
+     7580.0698,
+     7541.3999,
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.0099983215332,
+    "asOf": "2026-11-30",
+    "d1": 0.6955834632772027,
+    "w1": 6.567220960468665,
+    "m1": -7.963864982055862,
+    "ytd": 7.714898473179923,
+    "spark": [
+     59.77,
+     58.42,
+     57.61,
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24800.046875,
+    "asOf": "2026-12-01",
+    "d1": 1.3106465658519555,
+    "w1": 2.9493536286911106,
+    "m1": -2.5040418484884226,
+    "ytd": 6.703628324912674,
+    "spark": [
+     25437,
+     25164.3105,
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0469
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50935.328125,
+    "asOf": "2026-12-01",
+    "d1": 0.21957785314208308,
+    "w1": 2.7019078401679093,
+    "m1": -1.6128558848320318,
+    "ytd": 5.975535837269252,
+    "spark": [
+     51770.3086,
+     51983.9805,
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10695.2001953125,
+    "asOf": "2026-11-30",
+    "d1": -0.03364498299540937,
+    "w1": 2.0456491357568933,
+    "m1": -0.3224627672911899,
+    "ytd": 7.690756334912329,
+    "spark": [
+     10729.7998,
+     10761.2998,
+     10638.4004,
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6092.08984375,
+    "asOf": "2026-11-30",
+    "d1": 0.047455303567198646,
+    "w1": 0.2900603391419085,
+    "m1": -0.6396710404292517,
+    "ytd": 5.104527052794626,
+    "spark": [
+     6131.3101,
+     6176.0601,
+     6144.5601,
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10156.42,
+    "asOf": "2026-12-01",
+    "d1": 0.34094355709545154,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3610.39990234375,
+    "asOf": "2026-12-02",
+    "d1": -0.47688753372605897,
+    "w1": 1.3616328737392853,
+    "m1": -9.048775354590017,
+    "ytd": -16.832143440023493,
+    "spark": [
+     3969.6001,
+     3940.3999,
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3610.3999
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.845001220703125,
+    "asOf": "2026-12-02",
+    "d1": -0.1700872550462656,
+    "w1": -0.6999284838189447,
+    "m1": -12.733973329985105,
+    "ytd": -38.90980183634583,
+    "spark": [
+     49.097,
+     50.72,
+     49.587,
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.845
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 92.31999969482422,
+    "asOf": "2026-12-02",
+    "d1": -3.4915365245884065,
+    "w1": 3.3008804493463115,
+    "m1": -21.52329124973815,
+    "ytd": 51.7173410186477,
+    "spark": [
+     117.64,
+     104.77,
+     103.6,
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     92.32
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 86.51000213623047,
+    "asOf": "2026-12-02",
+    "d1": 0.115725575608259,
+    "w1": 5.435708614976226,
+    "m1": -10.315153475720752,
+    "ytd": 50.66179884174573,
+    "spark": [
+     96.46,
+     96.09,
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.51
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.561500072479248,
+    "asOf": "2026-12-02",
+    "d1": 1.0446926527314824,
+    "w1": 3.7109533737305904,
+    "m1": -15.007257310762286,
+    "ytd": -1.2166969905731921,
+    "spark": [
+     6.5435,
+     6.3785,
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.5615
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.5369999408721924,
+    "asOf": "2026-12-02",
+    "d1": 4.552174063186916,
+    "w1": 11.086681027691899,
+    "m1": 22.04968732036851,
+    "ytd": -4.042326734994782,
+    "spark": [
+     2.898,
+     2.856,
+     2.895,
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.537
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3016934394836426,
+    "asOf": "2026-12-02",
+    "d1": -0.18614667963465378,
+    "w1": -0.7237475476181883,
+    "m1": -2.930116930341839,
+    "ytd": -3.343405531187462,
+    "spark": [
+     1.341,
+     1.3434,
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3017
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.085894227027893,
+    "asOf": "2026-12-02",
+    "d1": -0.22044488571151283,
+    "w1": -0.94255899176767,
+    "m1": -2.9764332989014535,
+    "ytd": -7.562168274434937,
+    "spark": [
+     1.1192,
+     1.1207,
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0859
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.053999900817871,
+    "asOf": "2026-12-01",
+    "d1": 2.6609800064488764,
+    "w1": 2.765345129057261,
+    "m1": 2.536011412360927,
+    "ytd": 21.40282899701321,
+    "spark": [
+     4.929,
+     4.894,
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 192.42,
+      "d1": 18.034596981965386,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 563.59,
+      "d1": 10.581564180041598,
+      "shariah": true
+     },
+     {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "price": 403.96,
+      "d1": 10.142872723306793,
+      "shariah": true
+     },
+     {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "price": 321.63,
+      "d1": 10.105782068398884,
+      "shariah": false
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 242.64,
+      "d1": 8.423075204432724,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "price": 101.06,
+      "d1": -6.43458938987131,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 38.77,
+      "d1": -5.783718104495737,
+      "shariah": false
+     },
+     {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "price": 170.07,
+      "d1": -5.041876046901173,
+      "shariah": false
+     },
+     {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "price": 170.73,
+      "d1": -4.76376415462711,
+      "shariah": true
+     },
+     {
+      "ticker": "FISV",
+      "name": "Fiserv",
+      "price": 58.59,
+      "d1": -4.716214018539597,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "HLMA",
+      "name": "Halma plc",
+      "price": 3588,
+      "d1": 4.181184668989547
+     },
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 556.5,
+      "d1": 4.018691588785047
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2784,
+      "d1": 2.8444772811230146
+     },
+     {
+      "ticker": "DPLM",
+      "name": "Diploma",
+      "price": 6835,
+      "d1": 2.47376311844078
+     },
+     {
+      "ticker": "SMT",
+      "name": "Scottish Mortgage Investment Trust",
+      "price": 1492,
+      "d1": 2.191780821917808
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 293.8,
+      "d1": -5.469755469755469
+     },
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 397.4,
+      "d1": -3.473402963322811
+     },
+     {
+      "ticker": "ABF",
+      "name": "Associated British Foods",
+      "price": 1955.5,
+      "d1": -3.0490827962320277
+     },
+     {
+      "ticker": "AUTO",
+      "name": "Autotrader Group",
+      "price": 530.4,
+      "d1": -2.999268471104605
+     },
+     {
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1286.5,
+      "d1": -2.758881330309902
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
+    "summary": "",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
+      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Warren Buffett in his own words",
+    "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Warren Buffett in his own words",
+      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Changing GEAR: A New Absolute Return Engine for Uncertain Markets",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Hubbis",
+      "title": "Changing GEAR: A New Absolute Return Engine for Uncertain Markets",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3VETzBmZ21HZERVTklOQVIwMTBIRzMtUUpyRTlyUGNPczZGcFNWMVhuVUdtQnlYSTFUekc5NUducHd1YUppMTUxYVRkUlpzR3lFOXVnMldnVnp0bzVqZjQ5MkRKR1Fza2VxbzdkTWw4Z0VmSmtvUzdRZjg1TkF3RkhTZkl3UWdLSkhSbkx2S0tjNjQ5aG9ENnRhNA?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "FAA head details causes behind November national ground stop",
+    "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "FAA head details causes behind November national ground stop",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+    "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+    "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+      "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Homes flooded and trains cancelled as heavy rain hits Wales",
+    "summary": "An amber weather alert has been issued by the Met Office until lunchtime on Wednesday.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Discount retailer Poundstretcher up for sale, boss tells staff",
+    "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
+    "summary": "POLITICO a traduit l'interview d'Emmanuel Macron par Alex Burns, directeur de la rédaction, à l'occasion du sommet DECODED organisé à San Francisco ce 1er décembre. Le chef de l'Etat y parle IA, souveraineté européenne m",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
+      "link": "https://www.politico.eu/article/document-transcription-integrale-de-linterview-demmanuel-macron-a-politico/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Warren Buffett: Oracle of Omaha dies",
+    "summary": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Legendary investor Warren Buffett dead at 96",
+    "summary": "Warren Buffett, the US investing titan who appealed to the masses, has passed away at the age of 96. Buffett retired as Berkshire Hathaway CEO at the end of 2025, after six decades at the helm.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Legendary investor Warren Buffett dead at 96",
+      "link": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Dubai Police's supercar fleet: From its first Lamborghini to its latest luxury additions",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Dubai Police's supercar fleet: From its first Lamborghini to its latest luxury additions",
+      "link": "https://www.thenationalnews.com/lifestyle/motoring/2026/12/02/dubai-polices-supercar-fleet-from-its-first-lamborghini-to-its-latest-luxury-additions/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'This is home': How family with roots in centuries-old spice trade built lives in the UAE",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "'This is home': How family with roots in centuries-old spice trade built lives in the UAE",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/02/indian-familys-journey-pearl-trade-modern-dubai-national-day/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UAE at 55: The landmark moments and projects that helped shape the nation",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "UAE at 55: The landmark moments and projects that helped shape the nation",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/02/uae-at-55-the-landmark-moments-and-projects-that-helped-shape-the-nation/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Opinion | Taiwan joins the global nuclear power revival",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Washington Post",
+      "title": "Opinion | Taiwan joins the global nuclear power revival",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEQ3YVdpQlltM0QxT0JNVmtMbDhNaUJJOUs0NkdCSlZoZmRGTkFrck1VRFU4OS1GX0NLZlJzVkNZR05tck1scldsR3Vkem9jMWpWUi16eVVUTW5ubm1lOU9ELVVSb0JtdVdtZlpYZ1pjUDRZYU1kMl83Q2VCMlRMaXBXWHhTRVdicUVPVVByeVhqN0tXdTFFYVBLVW5SQ2l2MUZ2SWZPNGgzUkRsUzhHRmZaNTdlQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+    "summary": "Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a continuin",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Jake Jurewicz ’14, SM ’15: Slashing the cost of nuclear power",
+    "summary": "",
+    "sources": [
+     {
+      "source": "MIT Energy Initiative",
+      "title": "Jake Jurewicz ’14, SM ’15: Slashing the cost of nuclear power",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk9Pb2MxMXVJRmxwVlNiYmFTTUMxZEo0OUNWb0NLS21XTTJJcC1zanhxSkNjclAtTlFMRW0zWFo5UnNMZ0N3MThDakN4c015cVJSZnIwLTFfMGJGWjdTeF8yZ0NsSmJvQjRSLWdKRWFVdW80RC02cEJNNFJZOFdpX19zNGNNSl95M2tmazIzdjJpcTdy?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Ex-Anthropic researcher says safety-first race risks losing control of AI",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Dealroom",
+      "title": "Ex-Anthropic researcher says safety-first race risks losing control of AI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlJ3S1RoeDFvNWhJNl9JeFBXUGE4VGpPNWxjaHdPeERUdVh6LURzak5EWTE4TVpuQjc5dW03TDQ5MDBpb25DSFZ1bzhGTGtBRHgwaW56Qmlpek80ZHktS0pWMm5XMHRycVA3ZkNKZFFtTlRmcDRLVWlLVFNib21pZGFidVcwZk9WYUJwYXRkNUhONTIta3lLV0F3WEtxb1FsOFplblFqa0ZLNGs?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Mashable",
+      "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Tariffs and taxes push battery prices up, but maybe not for long",
+    "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Congress passed a giant infrastructure bill",
+    "summary": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November 30th, 2026. | Photo: An",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Congress passed a giant infrastructure bill",
+      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Jensen Huang’s congressional gauntlet is just getting started",
+    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arriv",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 382,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
