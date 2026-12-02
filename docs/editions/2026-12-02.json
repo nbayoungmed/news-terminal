@@ -1,13 +1,13 @@
 {
  "date": "2026-12-02",
  "dateLabel": "Wednesday, 2 December 2026",
- "generatedAt": "2026-12-02T02:14:55.227Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc6KrEi7kNjEMwFpbVNf\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-12-02T09:02:04.876Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Warren Buffett, the 'Oracle of Omaha', dies at 96 as Iran's threats to Gulf oil push crude higher.",
  "markets": {
-  "summary": "",
+  "summary": "Wall Street rebounded after its bruising November tech sell-off, with the Nasdaq leading as AI-infrastructure 'neocloud' stocks rallied on reassuring comments from Nvidia's Jensen Huang and new sector deals. European shares extended their recovery as euro zone inflation eased, while oil and Treasury yields climbed together.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -47,14 +47,13 @@
     "symbol": "SPUS",
     "label": "S&P 500 Shariah",
     "sub": "via SPUS ETF",
-    "price": 55.0099983215332,
-    "asOf": "2026-11-30",
-    "d1": 0.6955834632772027,
-    "w1": 6.567220960468665,
-    "m1": -7.963864982055862,
-    "ytd": 7.714898473179923,
+    "price": 55.61000061035156,
+    "asOf": "2026-12-01",
+    "d1": 1.0907149738695656,
+    "w1": 1.5151548914754118,
+    "m1": -4.8099925482152415,
+    "ytd": 8.889760999915296,
     "spark": [
-     59.77,
      58.42,
      57.61,
      57.95,
@@ -75,18 +74,19 @@
      54.17,
      53.79,
      54.63,
-     55.01
+     55.01,
+     55.61
     ]
    },
    {
     "symbol": "^IXIC",
     "label": "Nasdaq",
-    "price": 24800.046875,
+    "price": 24800.05078125,
     "asOf": "2026-12-01",
-    "d1": 1.3106465658519555,
-    "w1": 2.9493536286911106,
-    "m1": -2.5040418484884226,
-    "ytd": 6.703628324912674,
+    "d1": 1.3106625232699047,
+    "w1": 2.949369844221454,
+    "m1": -2.504026491921217,
+    "ytd": 6.703645131778009,
     "spark": [
      25437,
      25164.3105,
@@ -109,7 +109,7 @@
      23585.8008,
      24129.5,
      24479.2109,
-     24800.0469
+     24800.0508
     ]
    },
    {
@@ -149,15 +149,13 @@
    {
     "symbol": "^FTSE",
     "label": "FTSE 100",
-    "price": 10695.2001953125,
-    "asOf": "2026-11-30",
-    "d1": -0.03364498299540937,
-    "w1": 2.0456491357568933,
-    "m1": -0.3224627672911899,
-    "ytd": 7.690756334912329,
+    "price": 10813.150390625,
+    "asOf": "2026-12-02",
+    "d1": 0.257292256151391,
+    "w1": 3.7043606971376057,
+    "m1": 1.6426341703964908,
+    "ytd": 8.878405515020324,
     "spark": [
-     10729.7998,
-     10761.2998,
      10638.4004,
      10829.2002,
      10782.7002,
@@ -177,21 +175,21 @@
      10426.9004,
      10609.2998,
      10698.7998,
-     10695.2002
+     10695.2002,
+     10785.4004,
+     10813.1504
     ]
    },
    {
     "symbol": "^STOXX50E",
     "label": "Euro Stoxx 50",
-    "price": 6092.08984375,
-    "asOf": "2026-11-30",
-    "d1": 0.047455303567198646,
-    "w1": 0.2900603391419085,
-    "m1": -0.6396710404292517,
-    "ytd": 5.104527052794626,
+    "price": 6166.25,
+    "asOf": "2026-12-02",
+    "d1": 0.4707258065735176,
+    "w1": 4.610940457033361,
+    "m1": 0.3529942127575848,
+    "ytd": 6.383984242155385,
     "spark": [
-     6131.3101,
-     6176.0601,
      6144.5601,
      6265.71,
      6231.54,
@@ -211,15 +209,17 @@
      5894.46,
      6014.7402,
      6089.2002,
-     6092.0898
+     6092.0898,
+     6137.3599,
+     6166.25
     ]
    },
    {
     "symbol": "^TASI.SR",
     "label": "Tadawul (Saudi)",
-    "price": 10156.42,
-    "asOf": "2026-12-01",
-    "d1": 0.34094355709545154,
+    "price": 10187.09,
+    "asOf": "2026-12-02",
+    "d1": 0.3019764838397789,
     "w1": null,
     "m1": null,
     "ytd": null,
@@ -231,12 +231,12 @@
     "symbol": "GC=F",
     "label": "Gold",
     "unit": "$/oz",
-    "price": 3610.39990234375,
+    "price": 3644.10009765625,
     "asOf": "2026-12-02",
-    "d1": -0.47688753372605897,
-    "w1": 1.3616328737392853,
-    "m1": -9.048775354590017,
-    "ytd": -16.832143440023493,
+    "d1": 0.45208111765354725,
+    "w1": 2.307762642583297,
+    "m1": -8.199818419799596,
+    "ytd": -16.055838020788986,
     "spark": [
      3969.6001,
      3940.3999,
@@ -259,21 +259,20 @@
      3639.6001,
      3665.8,
      3627.7,
-     3610.3999
+     3644.1001
     ]
    },
    {
     "symbol": "SI=F",
     "label": "Silver",
     "unit": "$/oz",
-    "price": 42.845001220703125,
+    "price": 43.814998626708984,
     "asOf": "2026-12-02",
-    "d1": -0.1700872550462656,
-    "w1": -0.6999284838189447,
-    "m1": -12.733973329985105,
-    "ytd": -38.90980183634583,
+    "d1": 2.376275253606773,
+    "w1": 7.495094286011899,
+    "m1": -13.613963777224091,
+    "ytd": -37.52673888704441,
     "spark": [
-     49.097,
      50.72,
      49.587,
      52.12,
@@ -294,21 +293,21 @@
      40.052,
      43.167,
      42.918,
-     42.845
+     42.798,
+     43.815
     ]
    },
    {
     "symbol": "BZ=F",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "price": 92.31999969482422,
+    "price": 96.12000274658203,
     "asOf": "2026-12-02",
-    "d1": -3.4915365245884065,
-    "w1": 3.3008804493463115,
-    "m1": -21.52329124973815,
-    "ytd": 51.7173410186477,
+    "d1": 1.4031035111392458,
+    "w1": 5.164115034906983,
+    "m1": -8.256174643159946,
+    "ytd": 57.9622106111653,
     "spark": [
-     117.64,
      104.77,
      103.6,
      94.62,
@@ -329,19 +328,21 @@
      94.61,
      95.44,
      95.66,
-     92.32
-    ]
+     94.79,
+     96.12
+    ],
+    "note": "Iran threatened Gulf export routes as tankers hit mines in Hormuz"
    },
    {
     "symbol": "CL=F",
     "label": "WTI crude",
     "unit": "$/bbl",
-    "price": 86.51000213623047,
+    "price": 87.6500015258789,
     "asOf": "2026-12-02",
-    "d1": 0.115725575608259,
-    "w1": 5.435708614976226,
-    "m1": -10.315153475720752,
-    "ytd": 50.66179884174573,
+    "d1": 1.435016561992426,
+    "w1": 6.825104528745197,
+    "m1": -9.133317066360942,
+    "ytd": 52.6471687929851,
     "spark": [
      96.46,
      96.09,
@@ -364,19 +365,20 @@
      83.08,
      82.4,
      86.41,
-     86.51
-    ]
+     87.65
+    ],
+    "note": "Hormuz supply fears; API also reported a small US crude draw"
    },
    {
     "symbol": "HG=F",
     "label": "Copper",
     "unit": "$/lb",
-    "price": 5.561500072479248,
+    "price": 5.626500129699707,
     "asOf": "2026-12-02",
-    "d1": 1.0446926527314824,
-    "w1": 3.7109533737305904,
-    "m1": -15.007257310762286,
-    "ytd": -1.2166969905731921,
+    "d1": 2.225652954566621,
+    "w1": 4.923075609786895,
+    "m1": -14.013904246638093,
+    "ytd": -0.062166690409712365,
     "spark": [
      6.5435,
      6.3785,
@@ -399,21 +401,20 @@
      5.517,
      5.462,
      5.504,
-     5.5615
+     5.6265
     ]
    },
    {
     "symbol": "NG=F",
     "label": "US natural gas",
     "unit": "$/MMBtu",
-    "price": 3.5369999408721924,
+    "price": 3.5209999084472656,
     "asOf": "2026-12-02",
-    "d1": 4.552174063186916,
-    "w1": 11.086681027691899,
-    "m1": 22.04968732036851,
-    "ytd": -4.042326734994782,
+    "d1": 1.0329989794863552,
+    "w1": 5.958469965428947,
+    "m1": 23.284312825216805,
+    "ytd": -4.476402479786006,
     "spark": [
-     2.898,
      2.856,
      2.895,
      2.959,
@@ -434,7 +435,8 @@
      3.269,
      3.491,
      3.383,
-     3.537
+     3.485,
+     3.521
     ]
    }
   ],
@@ -442,12 +444,12 @@
    {
     "symbol": "GBPUSD=X",
     "label": "GBP/USD",
-    "price": 1.3016934394836426,
+    "price": 1.3018290996551514,
     "asOf": "2026-12-02",
-    "d1": -0.18614667963465378,
-    "w1": -0.7237475476181883,
-    "m1": -2.930116930341839,
-    "ytd": -3.343405531187462,
+    "d1": -0.17574425764367774,
+    "w1": -0.7134011534320253,
+    "m1": -2.9200004800424573,
+    "ytd": -3.333332153089854,
     "spark": [
      1.341,
      1.3434,
@@ -470,18 +472,18 @@
      1.3107,
      1.3096,
      1.3041,
-     1.3017
+     1.3018
     ]
    },
    {
     "symbol": "EURUSD=X",
     "label": "EUR/USD",
-    "price": 1.085894227027893,
+    "price": 1.0862481594085693,
     "asOf": "2026-12-02",
-    "d1": -0.22044488571151283,
-    "w1": -0.94255899176767,
-    "m1": -2.9764332989014535,
-    "ytd": -7.562168274434937,
+    "d1": -0.1879231035660479,
+    "w1": -0.9102725728448054,
+    "m1": -2.9448097935088415,
+    "ytd": -7.532039426677152,
     "spark": [
      1.1192,
      1.1207,
@@ -504,7 +506,7 @@
      1.0972,
      1.0933,
      1.0883,
-     1.0859
+     1.0862
     ]
    },
    {
@@ -540,7 +542,8 @@
      4.936,
      4.923,
      5.054
-    ]
+    ],
+    "note": "Yields rose alongside oil"
    }
   ],
   "movers": {
@@ -549,74 +552,75 @@
      {
       "ticker": "BE",
       "name": "Bloom Energy",
-      "price": 192.42,
-      "d1": 18.034596981965386,
-      "shariah": true
-     },
-     {
-      "ticker": "STX",
-      "name": "Seagate Technology",
-      "price": 563.59,
-      "d1": 10.581564180041598,
-      "shariah": true
-     },
-     {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "price": 403.96,
-      "d1": 10.142872723306793,
-      "shariah": true
-     },
-     {
-      "ticker": "WDC",
-      "name": "Western Digital",
-      "price": 321.63,
-      "d1": 10.105782068398884,
-      "shariah": false
+      "price": 227.22,
+      "d1": 18.085438104147187,
+      "shariah": true,
+      "note": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power its Starmind data centre"
      },
      {
       "ticker": "COHR",
       "name": "Coherent Corp.",
-      "price": 242.64,
-      "d1": 8.423075204432724,
+      "price": 265.86,
+      "d1": 9.56973293768547,
       "shariah": true
+     },
+     {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "price": 652.43,
+      "d1": 9.422222222222214,
+      "shariah": true
+     },
+     {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "price": 118.17,
+      "d1": 8.812154696132604,
+      "shariah": true
+     },
+     {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "price": 19.05,
+      "d1": 8.732876712328775,
+      "shariah": false
      }
     ],
     "losers": [
      {
-      "ticker": "LULU",
-      "name": "Lululemon Athletica",
-      "price": 101.06,
-      "d1": -6.43458938987131,
+      "ticker": "CAH",
+      "name": "Cardinal Health",
+      "price": 265.27,
+      "d1": -5.533990954738086,
       "shariah": true
      },
      {
-      "ticker": "LVS",
-      "name": "Las Vegas Sands",
-      "price": 38.77,
-      "d1": -5.783718104495737,
-      "shariah": false
-     },
-     {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "price": 170.07,
-      "d1": -5.041876046901173,
-      "shariah": false
-     },
-     {
-      "ticker": "QCOM",
-      "name": "Qualcomm",
-      "price": 170.73,
-      "d1": -4.76376415462711,
+      "ticker": "CPRT",
+      "name": "Copart",
+      "price": 30.23,
+      "d1": -5.383411580594675,
       "shariah": true
      },
      {
-      "ticker": "FISV",
-      "name": "Fiserv",
-      "price": 58.59,
-      "d1": -4.716214018539597,
+      "ticker": "UHS",
+      "name": "Universal Health Services",
+      "price": 176.57,
+      "d1": -5.314242814242813,
       "shariah": false
+     },
+     {
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "price": 466.23,
+      "d1": -4.979007866954715,
+      "shariah": false
+     },
+     {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 206.28,
+      "d1": -4.58834412580943,
+      "shariah": true
      }
     ],
     "coverage": 503
@@ -624,66 +628,66 @@
    "ftse100": {
     "gainers": [
      {
-      "ticker": "HLMA",
-      "name": "Halma plc",
-      "price": 3588,
-      "d1": 4.181184668989547
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3518.175,
+      "d1": 2.720437956204385
      },
      {
-      "ticker": "PCT",
-      "name": "Polar Capital Technology Trust",
-      "price": 556.5,
-      "d1": 4.018691588785047
+      "ticker": "AAF",
+      "name": "Airtel Africa",
+      "price": 276.6,
+      "d1": 1.991150442477889
      },
      {
-      "ticker": "ANTO",
-      "name": "Antofagasta plc",
-      "price": 2784,
-      "d1": 2.8444772811230146
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 107.8,
+      "d1": 1.7461066540821086
      },
      {
-      "ticker": "DPLM",
-      "name": "Diploma",
-      "price": 6835,
-      "d1": 2.47376311844078
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3506,
+      "d1": 1.212471131639723
      },
      {
-      "ticker": "SMT",
-      "name": "Scottish Mortgage Investment Trust",
-      "price": 1492,
-      "d1": 2.191780821917808
+      "ticker": "MTLN",
+      "name": "Metlen Energy & Metals",
+      "price": 42.76,
+      "d1": 1.183151916706105
      }
     ],
     "losers": [
      {
       "ticker": "BTRW",
       "name": "Barratt Redrow",
-      "price": 293.8,
-      "d1": -5.469755469755469
+      "price": 276.5,
+      "d1": -4.655172413793104
      },
      {
-      "ticker": "WPP",
-      "name": "WPP",
-      "price": 397.4,
-      "d1": -3.473402963322811
+      "ticker": "HWDN",
+      "name": "Howdens Joinery",
+      "price": 767.5,
+      "d1": -4.122423485321674
      },
      {
-      "ticker": "ABF",
-      "name": "Associated British Foods",
-      "price": 1955.5,
-      "d1": -3.0490827962320277
+      "ticker": "KGF",
+      "name": "Kingfisher plc",
+      "price": 361.4,
+      "d1": -1.8201575658788494
      },
      {
-      "ticker": "AUTO",
-      "name": "Autotrader Group",
-      "price": 530.4,
-      "d1": -2.999268471104605
+      "ticker": "IGG",
+      "name": "IG Group",
+      "price": 954,
+      "d1": -1.6494845360824744
      },
      {
-      "ticker": "PSON",
-      "name": "Pearson plc",
-      "price": 1286.5,
-      "d1": -2.758881330309902
+      "ticker": "SPX",
+      "name": "Spirax Group",
+      "price": 7650,
+      "d1": -1.2903225806451613
      }
     ],
     "coverage": 100
@@ -693,192 +697,437 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
-    "summary": "",
+    "headline": "Neoclouds lead tech rebound as BlackRock turns bullish",
+    "summary": "Shares in AI-infrastructure firms such as CoreWeave and Nebius jumped after reassuring comments from Nvidia's chief executive and a run of deal announcements. BlackRock, which downgraded US stocks in October, now says broader AI adoption has restored their appeal after the tech sell-off.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories"
+     },
+     {
+      "source": "FT",
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1"
+     },
+     {
+      "source": "City AM",
+      "title": "Asian stocks wobble after bruising November tech sell-off",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWZFQS1GS2d1ellrS3E5WHNyVmNzaW9jeEdBS2x4aERqMlpMN3pQajh2UUdWZnRLbnVTTTlEMjJDXzFIMmphY3YwR01paE0tSmFrcVJrY1c0V0dxMjBTNGVKQmFBWWU1TW1wZnFYUTAyRTI5Tk1GcnZDNXRWN1VlSm9JVXBYSG9VclBodF9udVQ?oc=5"
+     },
+     {
+      "source": "FXStreet",
+      "title": "Equities: Global stocks rise but US futures retreat - Deutsche Bank",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHR3RDNQMUFYUmszRGRlRGtsR0UyOE1RZV83OWlTNzRTN2RYT2tJdDhQMFRhX1UzN0hyVUE5ajRvaDhrNVQ0el9iUXJlbDRHVzFQdm1PYVRWODY2LXhIT0trWjUwWlY5UE5EOW5NTEgtN25HdjRIOWRfeXNFTlYzVEJHazJyX1FDempUN2dPQ0VYelFMTDhFcldSRTlpTVJpQ3dVSFM0Mmhnc1k?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "economy",
+    "headline": "US job openings hit highest level since May 2024",
+    "summary": "Available US positions rose by 214,000 in October to 7.74 million, the most in more than two years. A separate report estimates the immigration crackdown will knock about 0.2 percentage points off US GDP growth this year.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Job openings rose in October to highest level in more than two years",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "Warren Buffett dies at 96",
+    "summary": "The Berkshire Hathaway investor and philanthropist, widely regarded as one of the greatest investors of all time, died on Tuesday. His late-career bets on Japanese trading houses and China's BYD were among the deals that built Berkshire into an empire, and he pledged to give most of his fortune away.",
     "sources": [
      {
       "source": "CNBC",
-      "title": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
-      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "Warren Buffett in his own words",
-    "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
-    "sources": [
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories"
+     },
      {
       "source": "FT",
-      "title": "Warren Buffett in his own words",
-      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "Changing GEAR: A New Absolute Return Engine for Uncertain Markets",
-    "summary": "",
-    "sources": [
+      "title": "Warren Buffett, America’s legendary investor, dies at 96",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+     },
      {
-      "source": "Hubbis",
-      "title": "Changing GEAR: A New Absolute Return Engine for Uncertain Markets",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3VETzBmZ21HZERVTklOQVIwMTBIRzMtUUpyRTlyUGNPczZGcFNWMVhuVUdtQnlYSTFUekc5NUducHd1YUppMTUxYVRkUlpzR3lFOXVnMldnVnp0bzVqZjQ5MkRKR1Fza2VxbzdkTWw4Z0VmSmtvUzdRZjg1TkF3RkhTZkl3UWdLSkhSbkx2S0tjNjQ5aG9ENnRhNA?oc=5"
+      "source": "BBC Business",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Investors' Chronicle",
+      "title": "Warren Buffett & Nvidia: Markets live",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1RHY1VWdjJKLWxnTy05QkFhaEFWcWx0UnpjUmkza2c3SXNlSXJuSTRTQ2VpOE5JMFprY2h3MTE1TUk4dTF1N01ZNmNsLV9ZbnFzZ29ZYWdOUmI2aXlxbTd5OXI2VmNPMHcxUGNEdDluR2k5VzBWeUFxNS05cTd0SV85Qi05VHR2bEVz?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "Legendary investor Warren Buffett dies",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+     },
+     {
+      "source": "DW",
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Arab News",
+      "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s2Q0xNMTRHYUdFbno3WHo3XzJuYW5qUEE3NmMwTGg0UU1fUEhxN0tiaVp4V1BlSlZyY1c5eEhJMTlwV1RwRDJpcDh0MHZXNkVfOGpNREx3ZmxvbDVmZDFqWUF3NTY0OVlFY0tXRlZoRm9qRnZnejVRREt5X2ZEcmlfeEpBVmZYUEhmVWhjZkd4TGhRSHhMZUFERXJuUTIyVDRXeWJCV3I2bEdGQ0lSbVB6eEJLSzJ4RFZhNDM4a2FkSVYwRXBpbUtpWQ?oc=5"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Legendary Investor Warren Buffett Dies at 96",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html"
      }
     ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "NATO foreign ministers meet in Brussels on Russia, Ukraine funding and US troop levels"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+    "category": "political",
+    "headline": "Schumer sees off Van Hollen to stay Democratic Senate leader",
+    "summary": "Senate Democrats chose Chuck Schumer as majority leader in a secret ballot, beating a challenge from Maryland's Chris Van Hollen. Van Hollen had argued that Americans wanted a new wave of leadership in the party.",
     "sources": [
      {
-      "source": "CNBC Economy",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+      "source": "BBC",
+      "title": "Democrats select Chuck Schumer as US Senate majority leader",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader"
+     },
+     {
+      "source": "Politico",
+      "title": "Is Van Hollen a progressive 2028 catch?",
+      "link": "https://www.politico.com/video/2026/12/01/is-van-hollen-a-progressive-2028-catch-2239171"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Huang grilled for 12 hours over Nvidia chips and China",
+    "summary": "Nvidia's reinstated chief executive told two House committees he did not believe Alice Huang was a Chinese spy, while admitting Nvidia chips had been smuggled into China and that he 'made serious mistakes'. Republicans accused him of 'wilful blindness', and the Senate banking chair says he is prepared to compel Commerce Secretary Lutnick to testify.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "DW",
+      "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+      "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+      "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+     },
+     {
+      "source": "BBC Business",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "FT",
+      "title": "Huang admits Nvidia chips were smuggled into China",
+      "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+     },
+     {
+      "source": "The Verge",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "FAA head details causes behind November national ground stop",
-    "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
+    "headline": "Sweeping permitting bill heads to Trump's desk",
+    "summary": "The House passed a bill to cut red tape for building both clean-energy and fossil-fuel projects, sought by the energy and tech industries as AI drives power demand. It has split environmentalists because it weakens several bedrock environmental protections.",
     "sources": [
      {
       "source": "NPR",
-      "title": "FAA head details causes behind November national ground stop",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-    "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
-    "sources": [
+      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+     },
      {
-      "source": "NPR",
-      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+      "source": "CNBC",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+     },
+     {
+      "source": "The Verge",
+      "title": "Congress passed a giant infrastructure bill",
+      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
      }
     ]
    }
   ],
   "uk": [
    {
+    "category": "political",
+    "headline": "Burnham challenged over Russian shadow fleet in the Channel",
+    "summary": "The prime minister said there was no evidence of Russia's 'shadow fleet' in the Channel, but analysis shows more than 100 UK-sanctioned tankers have passed through since he took office in July. Western allies are now weighing more boardings and inspections at sea to disrupt the fleet.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
+      "link": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Thames Water lenders table final rescue bid",
+    "summary": "Creditors have submitted a last-ditch plan to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn for future fines. The offer includes a 'golden share' for the government.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Utility Week",
+      "title": "Thames creditors submit last rescue bid with ‘golden share’ for government",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmt5bl9Qei1wT19keGFaNUhUZ1V4MVJJWVpPYU5IT2N6X2VJQmR4bFhjZmU5TXdNYWdkdWxZOXhMLWpISFg3Z240S1NzZDRISnp3VjVsZndVRE53VUxnbDFKVk9aa1ktb0JqNTg4WDl4Ym51cXJ1T3hFYXlhenVwU1pQTDJQVkViN2h4LUkwZGdJVHo0V1RTakRKdEEtb2hL0gGsAUFVX3lxTFBTR2VGV1loZnU2blFkdGRtQkI4NE1hcEZ2QWVSSEJLak85b01vWEhjbzlwMnp3OTNsRlIwOXhNQmpHTFg5VkNtQXJVY1VacU4zbE85S1M4SUNnUU56T0ljcEllRGJUOGdLVWtsMDRjeTZfb3E5VHBQQzJWUUloZW54U3hXVWs0TVlJMHUzcHdjeVM5TFU3QmNHd3ZMbFpnZDBHeWxQMzVBZ2VhUHo?oc=5"
+     }
+    ]
+   },
+   {
     "category": "notable",
-    "headline": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-    "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+    "headline": "Sir Michael Caine dies at 93",
+    "summary": "The star of Alfie, The Italian Job, Get Carter and The Dark Knight has died, with the Royal Family leading tributes. He appeared in dozens of films over six decades.",
     "sources": [
      {
       "source": "BBC",
-      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
       "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Homes flooded and trains cancelled as heavy rain hits Wales",
-    "summary": "An amber weather alert has been issued by the Met Office until lunchtime on Wednesday.",
-    "sources": [
+     },
      {
-      "source": "BBC",
-      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Discount retailer Poundstretcher up for sale, boss tells staff",
-    "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-    "sources": [
+      "source": "NPR",
+      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+      "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+     },
      {
-      "source": "BBC",
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+      "source": "The National",
+      "title": "'Feed the children of Gaza': When Michael Caine lent his voice to Palestinian cause",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/02/feed-the-children-of-gaza-when-michael-caine-lent-his-voice-to-palestinian-cause/"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
-    "summary": "POLITICO a traduit l'interview d'Emmanuel Macron par Alex Burns, directeur de la rédaction, à l'occasion du sommet DECODED organisé à San Francisco ce 1er décembre. Le chef de l'Etat y parle IA, souveraineté européenne m",
+    "category": "political",
+    "headline": "Kushner reports 'very positive progress' on Ukraine peace",
+    "summary": "The US envoy said talks with European and Ukrainian officials had made real progress towards ending the war, as NATO foreign ministers gather in Brussels. Allies remain unsure what Washington's proposed 'NATO-lite' security guarantee for Ukraine would mean and fear it could weaken the alliance.",
     "sources": [
+     {
+      "source": "France24",
+      "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+      "link": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
+     },
      {
       "source": "Politico Europe",
-      "title": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
-      "link": "https://www.politico.eu/article/document-transcription-integrale-de-linterview-demmanuel-macron-a-politico/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      "title": "US wants NATO-lite for Ukraine. Allies aren’t so sure.",
+      "link": "https://www.politico.eu/article/the-us-wants-nato-lite-for-ukraine-allies-arent-so-sure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "DW",
+      "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
+      "link": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Ford to end car production in Germany",
+    "summary": "Ford will stop making cars at its Cologne factory after more than 100 years of German production, saying it cannot make the site profitable, affecting about 2,300 jobs. It is another blow to Germany's struggling car industry and Europe's largest economy.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "DW",
+      "title": "Germany: Ford to end Cologne vehicle production",
+      "link": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
+      "link": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Warren Buffett: Oracle of Omaha dies",
-    "summary": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
+    "headline": "Russian daytime strike kills five in Kyiv",
+    "summary": "Moscow fired ballistic and cruise missiles at Ukraine in a major daytime attack, killing at least five people in Kyiv, injuring more than 50 and hitting a key bridge. Shrapnel struck the UK ambassador's residence in Kyiv, though no staff were hurt.",
     "sources": [
      {
-      "source": "DW",
-      "title": "Warren Buffett: Oracle of Omaha dies",
-      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Legendary investor Warren Buffett dead at 96",
-    "summary": "Warren Buffett, the US investing titan who appealed to the masses, has passed away at the age of 96. Buffett retired as Berkshire Hathaway CEO at the end of 2025, after six decades at the helm.",
-    "sources": [
+      "source": "BBC",
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "source": "DW",
-      "title": "Legendary investor Warren Buffett dead at 96",
-      "link": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-all-1573-rdf"
+      "source": "Arab News",
+      "title": "Russia says bridge span collapses after strikes near Ukraine’s Cherkasy",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUhzdEN1OXY0N2RYamtRQUViS1dzZzRBV3BqZDk2ZENwN0RtMDM4bURJYkhZOU9HakJZeE5ZdGZMbzBWYXFGMmNLYzlXNTJZMXIwMEpEeHoxc3gzR2RKT2R3N1I1SUZQbHNqNzBuOW9Lc2ktZEU3aGRwNkRDOHM3SzZJN2tGVGxZVWJfQVNhaW81endCMHZqSXRpdWx4RE9VT2tHcDhhUkUyNEJOWUE?oc=5"
+     },
+     {
+      "source": "BBC Politics",
+      "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Dubai Police's supercar fleet: From its first Lamborghini to its latest luxury additions",
-    "summary": "",
+    "category": "political",
+    "headline": "Saudi Arabia strikes Yemen after Houthi attack kills 60 soldiers",
+    "summary": "Saudi Arabia launched air strikes on several Houthi-held cities, according to Houthi media, after a Houthi missile attack near the Saudi border killed at least 60 Yemeni soldiers. Saudi air defences also intercepted a ballistic missile aimed at the Jazan region.",
     "sources": [
      {
+      "source": "France24",
+      "title": "Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
+      "link": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5"
+     },
+     {
       "source": "The National",
-      "title": "Dubai Police's supercar fleet: From its first Lamborghini to its latest luxury additions",
-      "link": "https://www.thenationalnews.com/lifestyle/motoring/2026/12/02/dubai-polices-supercar-fleet-from-its-first-lamborghini-to-its-latest-luxury-additions/"
+      "title": "Middle East latest: Saudi air defences intercept Houthi ballistic missile targeting Jazan region",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWk9DZTExUWZSV2M1bkJ6dExxSzlvbXp5cmxJMV9PTFJoSXpSNUJKdzBnTUk4bmFhQTN4d2RxTmFRMHJxTzBqTWFHUjdjWEVyZGVKUzdfQUNmVDJuNTlpaU9VLUJjbWFLdGs1M01ZNzQ3X3Y3RVVuNW5pTFlJcTcxanN4ZmRhYjVEV1VxTHJSMmxwQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Iran threatens Gulf oil as tankers hit Hormuz mines",
+    "summary": "Iran's parliament speaker warned of attacks on tankers, export terminals and pipelines across the Gulf unless the US lifts its blockade of Iranian ports, after two tankers caught fire on mines in the Strait of Hormuz. Trump says he is not looking for a deal, and oil prices have climbed.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss"
+     },
+     {
+      "source": "The National",
+      "title": "Middle East latest: IRGC says two oil tankers caught fire after hitting mines in Strait of Hormuz",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/02/live-iran-war-saudi-arabia-houthis/"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
+     },
+     {
+      "source": "Anadolu Ajansı",
+      "title": "Oil prices rise amid Strait of Hormuz supply concerns",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUdIBowFBVV95cUxOM3h5S09ocmswR1czRU9CY2NzdTAyakF1cHJfaHZ5WVF2SGVHWkQ2ODg4LWdBVTZpSFcxUUVvME5XOXRrVTZhREpkVU13WjI0WDkwM0JsRzJYbjBiRXYtLS1QRGRrLTFZUFZ0bmtBZkdTN1Vtb0V0YzlpdlJMeWYwYUJuaENMMlA0ZTdjMlV5ODdWRHhTcGNJeG5TNWFTQTN2cmFB?oc=5"
+     },
+     {
+      "source": "Arab News",
+      "title": "Trump says US is not looking for an agreement with Iran",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVRuR2xkaXNzRzhBb0p2cC1ncktSMXlucmxsZlVlZkVKT0xyQWN1Zl8xdy1wRlVIM0tKYXFONzl1Y3dmUm1KMWFzRVRnb0NsWDRMdnE2SlNKR1lLZ3JvVWZjMWVEeHczc0s4YUlfSEpId2hTSUxucm1ZQWRZN25raWxqYnkzdkc2bHJpcFZfN0hmZjd0d3FBLUQxT1ktaE5FblE?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "'This is home': How family with roots in centuries-old spice trade built lives in the UAE",
-    "summary": "",
+    "headline": "UAE quits the Sudan Quad",
+    "summary": "The UAE announced its immediate withdrawal from the Quad grouping set up to end the war in Sudan, citing an inability to find consensus. Separately, Saudi Arabia and Qatar signed a defence co-operation agreement.",
     "sources": [
      {
       "source": "The National",
-      "title": "'This is home': How family with roots in centuries-old spice trade built lives in the UAE",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/02/indian-familys-journey-pearl-trade-modern-dubai-national-day/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "UAE at 55: The landmark moments and projects that helped shape the nation",
-    "summary": "",
-    "sources": [
+      "title": "UAE withdraws from Sudan Quad citing inability to find consensus",
+      "link": "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/"
+     },
      {
-      "source": "The National",
-      "title": "UAE at 55: The landmark moments and projects that helped shape the nation",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/02/uae-at-55-the-landmark-moments-and-projects-that-helped-shape-the-nation/"
+      "source": "Reuters",
+      "title": "UAE withdraws from Quad grouping set up to end war in Sudan",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5"
+     },
+     {
+      "source": "Gulf Business",
+      "title": "UAE announces immediate withdrawal from Quad on Sudan",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1BlT1RPT3lrRkR1OTJ5R0lhUHpZelRJR2hmWWFkZExZdGFYb3ZxeGZCZkROLWF2NjFSRG5ja0M3Ykk1czdwNGw4U2VhcDd4Zm9zZV9EeGw0NEdIeFhySXdPM0ZlX0JXTzVzbWhtb1c4c05UWmJKTU9wR1ptTkhsemYtYnIwTS1PUnJfUmhIVG1jclBwX1lB?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ?oc=5"
+     },
+     {
+      "source": "The Times of Israel",
+      "title": "Saudi Arabia, Qatar sign agreement for defense cooperation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZndkTGk5azlPWS1VUzFOeTlnUXNKWFZaTHZxdW8yZ04xTjlqN2d1eVNiemc4d0szMjBYUXFDdE56eDZaQ00tb2xNMExPcWFHUjZPaWh0X0ZraVpfdlUtb0tpdjVCbXFvTDNYdl9iZmF6NnNyLXZfYjFnV1JhVjNNQm5FUkxhYXJBdnItUGhQVEV5b1hVSG5DaWtxU2cxY0pPNURrQ0tn?oc=5"
+     },
+     {
+      "source": "Middle East Online",
+      "title": "Saudi Arabia, Qatar sign defence pact to deepen military ties",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0tYdXFRYjVNbFdEYWxkRmkzYWF4QlJvS05ERVN0dll2eEN4RjdsWmtTQXIySlhOTFd2RElxdDlfMXptV3BUSnFDZnlaYmRueVA0Y1BER1VPUWtzbXE2by0tUWZmaHFmNVMzNUl0czZRQkNPTmFDaTdTQmszaVJCUnNnSTc4WE5GbVV6NHI1OVc1NGVwWWc?oc=5"
      }
     ]
    }
@@ -888,37 +1137,72 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Opinion | Taiwan joins the global nuclear power revival",
-    "summary": "",
+    "headline": "National Grid pledges £12bn in new business plan",
+    "summary": "National Grid has set out £12bn of investment in a fresh business plan and aims to keep 70% of its supply-chain spending in the UK. It comes as distribution networks press Ofgem for higher returns on their own big spending plans, and Ofgem weighs inspecting network assets at 24 hours' notice.",
     "sources": [
      {
-      "source": "The Washington Post",
-      "title": "Opinion | Taiwan joins the global nuclear power revival",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEQ3YVdpQlltM0QxT0JNVmtMbDhNaUJJOUs0NkdCSlZoZmRGTkFrck1VRFU4OS1GX0NLZlJzVkNZR05tck1scldsR3Vkem9jMWpWUi16eVVUTW5ubm1lOU9ELVVSb0JtdVdtZlpYZ1pjUDRZYU1kMl83Q2VCMlRMaXBXWHhTRVdicUVPVVByeVhqN0tXdTFFYVBLVW5SQ2l2MUZ2SWZPNGgzUkRsUzhHRmZaNTdlQQ?oc=5"
+      "source": "London Evening Standard",
+      "title": "National Grid pledges £12bn investment in fresh business plan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmpmWnFuQkpjcjNUOWdlMVY0VXBGY0toMUg0ZWUzSXd3RGd5NHBraGozUWJjdF9HR0tPMzZwdDh5S0xGcW9HRjNpN0dLVkFiY3ZoUjJjWHZETnZUYWs2S2F1cFpTcFJpT25mVi1raHdJMWFicElnNWQwdktSRk55UkMySFowRG5ZZlJ5dlk5TnV2RFlzWE5oVU1LWU5LeGNPeXdsOENpMlZ3NHM5VktxUGdtR2VpNEJPQ3NjZHF3?oc=5"
+     },
+     {
+      "source": "Construction Enquirer",
+      "title": "National Grid aims to keep 70% of supply chain spend in UK",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWHlNd0xhQlYtYmY4SmZGUXFLU3BvdS1GdGN5U1FDYzVBX2xSVURrcmszUDlidWpqVE5aRkVQSmtrYnU5NDRUcW5tMFhlSjluTTlfWWZmb3ROcmg4UnN1YmZQU3dSN0VRbmhDOWtmYlAwSXZwRFVpWmJCWVNwdlRYd2tiTzBnSllDYW9VT0xycnJocjB1TnNqYUZ3cDlHeVZuY29ocHBBRjNndw?oc=5"
+     },
+     {
+      "source": "Transformer Magazine",
+      "title": "National Grid targets 70% UK supply chain spending",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVdZY2hHSFJlR2gxREVOcE1XQ0Q4ZWxaTXNob0RxME81T0FQN3lyWWdZcEtIS2NpbGRMVUpEaW9hbUg1a2dKb3hMc0dFWk1aN3V2MnhRYXdhZUlDNTRXc1YwMy1GUEVkOTF0bmVsZEJJSHpaN1RHY0E2a1hsQjlVTGRNVk5FZVc5a1NLQk1hYXVZQQ?oc=5"
+     },
+     {
+      "source": "Energy Voice",
+      "title": "DNO call on Ofgem for higher returns amid big spending plans",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkRSQXN0SnY2eWJvSGVSSlV3bkNza3JPS2pnX2JJSkVNMURUd2RCdkJveVByQUhlLXBWS3pEYXpZRjd5NFhxczBCTXhDWjVzdHQtazhObUdTUWtYajZXVlNObzBleDVqTjVURkxtV25US05WNThtR3lfYWluV2toWnk0UnJxNFJtMWduX2l3SkJfbVZ3WC1odE9qbWZXam5jRTRfVVFfX29mM28?oc=5"
+     },
+     {
+      "source": "Utility Week",
+      "title": "Ofgem could inspect energy networks assets at 24 hours’ notice",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWk4UVJEWnIweV9mNlJzTVhpSVp4dTZ1Z205WGN6V2laMXRsWjdaZXhXZENtQ0J5SlliX3N3WG9ZRFZjcjR3UXhJQ05nbzh1OVRSMkd2djBjVl9IcW52WFktU19NVklaV2Vzd3Z2djltSGItRnhnWkdZQ1hvOEVfZDRxbnVZNnFUQ2d0WU43UEplQdIBngFBVV95cUxNY3I2bnQ3ODc5NVNDcXVfUV8wY2V5NzJTNVZnZWdlV1pHczBObjJweUVvSXNqTWxnc1ZYZm45cGtKRE1WWFpZUzFNOGM5U1V5eExWVk1mRFNfNXBTZDBacWxwcVZUaTVlN2hkN2tIdXNiTHY5RDV5SE01anZoZG42QVdyLWd0YzJBZTNwU21weE5ieEJoSThQSzVORjdzdw?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
-    "summary": "Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a continuin",
+    "headline": "Cancellation fee for surplus battery projects approved",
+    "summary": "A new fee for cancelling surplus battery projects has received final go-ahead. Separately, an EDF director warned that household bills may not come down until well after 2030.",
     "sources": [
      {
-      "source": "OilPrice",
-      "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html"
+      "source": "Utility Week",
+      "title": "New cancellation fee for surplus battery projects gets final go-ahead",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR25HU0xPOTE2V2loQTNiNlNrUDlaYXZEbENfSVFDYl9uQ1dmT2FHczA4bzRIMURJVjFuR2dlRlJ6ZjdFcFk4TEtqQlZFTmtnaXQ2TmdFT0piX1lsQ0lXY0FoMXA2Z19JTzVPR01QRlBXZGR5YUpPZ1U3WnlsMjgyRmNLSXRpR0NJdG1iMTViUENBWEhHdGs5bHhJQ3TSAagBQVVfeXFMTzg0amNqNWJEQmNqM3YxbWsxeVNSMnNNczhzUVJpczZzNFZSdDVCaUpmZWtudFFTSEp6ODMyODNFVFFmelBNU0kxVEduemU4Z2w4ZGZ6Zk1yWHd2NWdqWjhQUzFJenNZalhJLTJ1SlFVajl5LWNOSGd2YVlReEtNalBNM0lCUGZVckVjN0htclRNcEEzN3Bsbmk3dC1ueXZvUzRYdXVTb3Bv?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Jake Jurewicz ’14, SM ’15: Slashing the cost of nuclear power",
-    "summary": "",
+    "headline": "Macron confirms eight new French reactors",
+    "summary": "Emmanuel Macron says France will commit to building eight new nuclear reactors in the final months of his second term. Elsewhere China's Tianwan-7 began commercial operation and South Korea will supply more fuel for the UAE's Barakah plant.",
     "sources": [
      {
-      "source": "MIT Energy Initiative",
-      "title": "Jake Jurewicz ’14, SM ’15: Slashing the cost of nuclear power",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk9Pb2MxMXVJRmxwVlNiYmFTTUMxZEo0OUNWb0NLS21XTTJJcC1zanhxSkNjclAtTlFMRW0zWFo5UnNMZ0N3MThDakN4c015cVJSZnIwLTFfMGJGWjdTeF8yZ0NsSmJvQjRSLWdKRWFVdW80RC02cEJNNFJZOFdpX19zNGNNSl95M2tmazIzdjJpcTdy?oc=5"
+      "source": "Politico Europe",
+      "title": "Nucléaire : Emmanuel Macron confirme la construction de huit nouveaux réacteurs",
+      "link": "https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "NucNet",
+      "title": "China’s Tianwan-7 Nuclear Plant Begins Commercial Operation",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2lkUkY5cG50MTBnRFpfaGtSYUdoOU14NloxYlpJSUNDb3NFZXFKd2FRWTFYVWs5QWJkYUJyblFpdHlzWFI2a3RVRGJTNzlNUXE1Y2hjbENtRkFzSUVsSnlLQ3c2RFh0VkJqdmR5ZlVVRWJIcms4bXFWdDVPaE50Qld3Z3JXNGNtTU5zV2Nkamw0THJ4WU9HTG81d1NxQQ?oc=5"
+     },
+     {
+      "source": "World Nuclear News",
+      "title": "Korea to supply more nuclear fuel for Barakah",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWU1HNDBtbEhYVENzQkVpaFFrR1E3Z1dtRWhnNzhqWmRrZGlqMlItX19BRFVPMGFzX3QtclVGN2p2OURQb2lZMkt2d21FZjRJZUhfenlnczNwa1FIcVVFR2lXdGVQalZDX01CWU9JVklCNnVHZno2NG1jQlFXYUtWSkU2WVVoOXprcFN5dHBB?oc=5"
+     },
+     {
+      "source": "energynews.pro",
+      "title": "KEPCO Nuclear Fuel to supply additional fuel to the Barakah nuclear plant",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlI4eUtDVVdrUjZBMUdISVBkYVEzYnB6NjVHNjBMM3FDTWU5dXJMbkYxOXY4YW42SHZFZXlDTzlSa0RKeDY1OHNPd2xNZ1pMcVVNVURVZUFEaWZDeTBOOE5fVko4U2dvY21oQXQtYUlDbDRoX2llVDBhLVVWeWtjaDA2SWc4VllGZlF2b2hGZG54NkVqM3RnTFc4MlRIemFo?oc=5"
      }
     ]
    }
@@ -926,37 +1210,62 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "Ex-Anthropic researcher says safety-first race risks losing control of AI",
-    "summary": "",
+    "headline": "OpenAI models crack UK AI Security Institute's toughest cyber test",
+    "summary": "The UK AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures, with one cracking its most sophisticated test in five hours. The models compromised a simulated network without human help or a built-in flaw.",
     "sources": [
      {
-      "source": "Dealroom",
-      "title": "Ex-Anthropic researcher says safety-first race risks losing control of AI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlJ3S1RoeDFvNWhJNl9JeFBXUGE4VGpPNWxjaHdPeERUdVh6LURzak5EWTE4TVpuQjc5dW03TDQ5MDBpb25DSFZ1bzhGTGtBRHgwaW56Qmlpek80ZHktS0pWMm5XMHRycVA3ZkNKZFFtTlRmcDRLVWlLVFNib21pZGFidVcwZk9WYUJwYXRkNUhONTIta3lLV0F3WEtxb1FsOFplblFqa0ZLNGs?oc=5"
+      "source": "Al Jazeera",
+      "title": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss"
+     },
+     {
+      "source": "The Guardian",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5"
+     },
+     {
+      "source": "The Register",
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVkzaWhDdHpSdjB1UXBsUU5iRlhrTnRiMDdkMHMxOUVjcTZQOTlNZTdOR053LUk2OEtmdDNSanI3UFJzclI2ZzZ6WnVZME1OcFkyYnlqMUhISTlRbVNCR21rbE96cW5sY2xrRUIzN2xzMTRGNlRZZ3pLNmZRQ0xiWmhjWmlZM2xHNEMtZFd3UUVtdjl1OFJtU3NBcmNLeXdyRm9ScF9yUk11MUcxaXhrTzNxa3Ffa0t1MldpbFk4NXVXQ2F5ejRYa1E2TEd2NHJkZ1ZNdWJKZHBiWnE0R0N0dW5B?oc=5"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
-    "summary": "",
+    "headline": "Riemann hypothesis cracked with Claude's help",
+    "summary": "Mathematician Levent Alpöge has cracked the Riemann hypothesis, one of maths' oldest problems, with the help of Anthropic's Claude. The institute behind the $1m prize is unsure whether an AI-assisted proof can claim it.",
     "sources": [
      {
-      "source": "Mashable",
-      "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5"
+      "source": "BBC Tech",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "headline": "Amazon releases Ergo, its first open-weight model",
+    "summary": "AWS's first in-house open-weight model is pitched as a US alternative to Chinese models, as Washington looks at requiring firms to disclose their use of Chinese AI. OpenAI and AWS also expanded their partnership at re:Invent.",
     "sources": [
      {
       "source": "TechCrunch AI",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+     },
+     {
+      "source": "CNBC",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+     },
+     {
+      "source": "The Telegraph",
+      "title": "Amazon launches new AI model to undercut Anthropic and OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5"
+     },
+     {
+      "source": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5"
      }
     ]
    }
@@ -964,45 +1273,38 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "Tariffs and taxes push battery prices up, but maybe not for long",
-    "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+    "headline": "Nvidia and SpaceX reveal chips for orbiting data centres",
+    "summary": "Nvidia co-designed a Kyber Galaxy AI server for SpaceX's Starmind satellite constellation, which will launch next year, and SpaceX plans to put $19bn of chips into space each year. SpaceX also plans to buy more than 13,000 Bloom fuel cells for a Starmind data centre, though air-pollution rules could stand in the way.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+      "source": "The Verge AI",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Congress passed a giant infrastructure bill",
-    "summary": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November 30th, 2026. | Photo: An",
+    "headline": "Bankrupt Character.AI moves to sell user data for $10m",
+    "summary": "The once $1bn-plus chatbot firm is poised to sell its user data to an anonymous bidder. Forty-two state attorneys general are trying to block the deal, arguing the buyer would not be obliged to honour the company's existing commitments to users.",
     "sources": [
      {
-      "source": "The Verge",
-      "title": "Congress passed a giant infrastructure bill",
-      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Jensen Huang’s congressional gauntlet is just getting started",
-    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arriv",
-    "sources": [
-     {
-      "source": "The Verge",
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+      "source": "TechCrunch AI",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 382,
+  "headlines": 359,
   "feeds": 45,
-  "feedsFailed": 7
+  "feedsFailed": 8
  }
 }
