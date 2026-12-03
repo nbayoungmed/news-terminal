@@ -1,1008 +1,1304 @@
 {
- "date": "2026-12-03",
- "dateLabel": "Thursday, 3 December 2026",
- "generatedAt": "2026-12-03T03:55:13.019Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Che7nPE8bLvaGjK2gW1b5\"}",
- "headlineOfDay": "",
- "markets": {
-  "summary": "",
-  "indices": [
-   {
-    "symbol": "^GSPC",
-    "label": "S&P 500",
-    "price": 7401.259765625,
-    "asOf": "2026-12-02",
-    "d1": -0.039712995461164684,
-    "w1": 2.7797170458681655,
-    "m1": -1.8582774887086497,
-    "ytd": 8.118614646483092,
-    "spark": [
-     7541.3999,
-     7568.9199,
-     7688.6201,
-     7353.73,
-     7376.8599,
-     7549.9399,
-     7520.9302,
-     7619.3799,
-     7592.3999,
-     7561.6699,
-     7416.5898,
-     7340.5298,
-     7323.6299,
-     7175.8301,
-     6910.3901,
-     7237.1699,
-     7201.0898,
-     7182.7798,
-     7297.4902,
-     7344.73,
-     7404.2002,
-     7401.2598
-    ]
-   },
-   {
-    "symbol": "SPUS",
-    "label": "S&P 500 Shariah",
-    "sub": "via SPUS ETF",
-    "price": 55.400001525878906,
-    "asOf": "2026-12-02",
-    "d1": -0.3776282721952818,
-    "w1": 2.2706357735096483,
-    "m1": -3.8361379292809037,
-    "ytd": 8.478562476853742,
-    "spark": [
-     57.61,
-     57.95,
-     58.66,
-     55.41,
-     55.72,
-     57.19,
-     56.69,
-     57.74,
-     57.6,
-     57.04,
-     55.78,
-     55.32,
-     55.27,
-     54.11,
-     51.62,
-     54.78,
-     54.17,
-     53.79,
-     54.63,
-     55.01,
-     55.61,
-     55.4
-    ]
-   },
-   {
-    "symbol": "^IXIC",
-    "label": "Nasdaq",
-    "price": 24689.01171875,
-    "asOf": "2026-12-02",
-    "d1": -0.4477372384412645,
-    "w1": 4.025833036252429,
-    "m1": -1.8887814440202273,
-    "ytd": 6.225893177748819,
-    "spark": [
-     25164.3105,
-     25372.0098,
-     25736.5098,
-     24315,
-     24579.4297,
-     25253.1406,
-     25065.8691,
-     25466.1895,
-     25366.0898,
-     25136.2695,
-     24509.7598,
-     24328.3809,
-     24429.8809,
-     23879.1992,
-     22617.7305,
-     24089.5605,
-     23733.5391,
-     23585.8008,
-     24129.5,
-     24479.2109,
-     24800.0508,
-     24689.0117
-    ]
-   },
-   {
-    "symbol": "^DJI",
-    "label": "Dow Jones",
-    "price": 51257.3203125,
-    "asOf": "2026-12-02",
-    "d1": 0.6321588558530563,
-    "w1": 2.4763160839770313,
-    "m1": -1.397854011365731,
-    "ytd": 6.645469572102279,
-    "spark": [
-     51983.9805,
-     51786.7188,
-     53356.1211,
-     51523.0586,
-     51285.7305,
-     52389.75,
-     52231.8906,
-     52486.4883,
-     52297.0898,
-     52347.5508,
-     51608.1719,
-     50759.4219,
-     50198.1719,
-     49097.0586,
-     48147.3281,
-     49595.3086,
-     50018.6992,
-     50182.9492,
-     50774.9414,
-     50823.7305,
-     50935.3281,
-     51257.3203
-    ]
-   },
-   {
-    "symbol": "^FTSE",
-    "label": "FTSE 100",
-    "price": 10924.099609375,
-    "asOf": "2026-12-02",
-    "d1": 1.2859904475179393,
-    "w1": 4.768427817695853,
-    "m1": 2.6855467763910257,
-    "ytd": 9.995561347894945,
-    "spark": [
-     10638.4004,
-     10829.2002,
-     10782.7002,
-     10673.9004,
-     10782.9004,
-     10751.5996,
-     10835.5,
-     10863.0996,
-     10902.5996,
-     10881.5996,
-     10689.9004,
-     10551.2002,
-     10452.7002,
-     10346.2998,
-     10480.7998,
-     10467.0996,
-     10426.9004,
-     10609.2998,
-     10698.7998,
-     10695.2002,
-     10785.4004,
-     10924.0996
-    ]
-   },
-   {
-    "symbol": "^STOXX50E",
-    "label": "Euro Stoxx 50",
-    "price": 6210.58984375,
-    "asOf": "2026-12-02",
-    "d1": 1.1931837483878394,
-    "w1": 5.363169567822805,
-    "m1": 1.0746055783749902,
-    "ytd": 7.148962833487173,
-    "spark": [
-     6144.5601,
-     6265.71,
-     6231.54,
-     6170.4902,
-     6290.4502,
-     6327.8701,
-     6393.3901,
-     6398.98,
-     6386.8599,
-     6348.3501,
-     6212.1099,
-     6154.3901,
-     6113.8599,
-     5941.9502,
-     6074.4702,
-     6003.7598,
-     5894.46,
-     6014.7402,
-     6089.2002,
-     6092.0898,
-     6137.3599,
-     6210.5898
-    ]
-   },
-   {
-    "symbol": "^TASI.SR",
-    "label": "Tadawul (Saudi)",
-    "price": 10208.54,
-    "asOf": "2026-12-02",
-    "d1": 0.5131729487358814,
-    "w1": null,
-    "m1": null,
-    "ytd": null,
-    "spark": []
-   }
-  ],
-  "commodities": [
-   {
-    "symbol": "GC=F",
-    "label": "Gold",
-    "unit": "$/oz",
-    "price": 3693.800048828125,
-    "asOf": "2026-12-03",
-    "d1": 0.3886410878685963,
-    "w1": 4.468578477800693,
-    "m1": -6.258244331214895,
-    "ytd": -14.910968055714743,
-    "spark": [
-     3940.3999,
-     4073,
-     4113.5,
-     4074.8999,
-     4114.5,
-     4030.2,
-     4000.5,
-     3885.3,
-     3886.3,
-     3853,
-     3864.2,
-     3741.8999,
-     3685.5,
-     3515.3999,
-     3651.3999,
-     3561.8999,
-     3535.8,
-     3639.6001,
-     3665.8,
-     3627.7,
-     3679.5,
-     3693.8
-    ]
-   },
-   {
-    "symbol": "SI=F",
-    "label": "Silver",
-    "unit": "$/oz",
-    "price": 45.994998931884766,
-    "asOf": "2026-12-03",
-    "d1": 3.974047606235832,
-    "w1": 14.838212997306224,
-    "m1": -7.243839591474225,
-    "ytd": -34.41840309883902,
-    "spark": [
-     49.587,
-     52.12,
-     52.233,
-     51.803,
-     52.564,
-     51.101,
-     51.881,
-     49.972,
-     49.031,
-     46.785,
-     47.288,
-     44.999,
-     44.318,
-     41.035,
-     43.147,
-     40.76,
-     40.052,
-     43.167,
-     42.918,
-     42.798,
-     44.237,
-     45.995
-    ]
-   },
-   {
-    "symbol": "BZ=F",
-    "label": "Brent crude",
-    "unit": "$/bbl",
-    "price": 92.56999969482422,
-    "asOf": "2026-12-03",
-    "d1": -2.895208311358042,
-    "w1": -2.156221226473749,
-    "m1": -10.646717125244098,
-    "ytd": 52.128187372417656,
-    "spark": [
-     103.6,
-     94.62,
-     98.29,
-     98.32,
-     92.57,
-     91.49,
-     92.76,
-     95.82,
-     95.84,
-     92.44,
-     93.14,
-     91.95,
-     91.98,
-     92.57,
-     89.37,
-     91.4,
-     94.61,
-     95.44,
-     95.66,
-     94.79,
-     95.33,
-     92.57
-    ]
-   },
-   {
-    "symbol": "CL=F",
-    "label": "WTI crude",
-    "unit": "$/bbl",
-    "price": 87.0199966430664,
-    "asOf": "2026-12-03",
-    "d1": 0.034485320190321786,
-    "w1": 3.9913914026169515,
-    "m1": -9.439067582988029,
-    "ytd": 51.549981570932516,
-    "spark": [
-     96.09,
-     88.12,
-     90.52,
-     90.83,
-     86.85,
-     86.04,
-     86.53,
-     88.74,
-     88.56,
-     85.72,
-     86.01,
-     83.26,
-     83.21,
-     83.98,
-     80.17,
-     82.05,
-     83.68,
-     83.08,
-     82.4,
-     86.41,
-     86.99,
-     87.02
-    ]
-   },
-   {
-    "symbol": "HG=F",
-    "label": "Copper",
-    "unit": "$/lb",
-    "price": 5.696000099182129,
-    "asOf": "2026-12-03",
-    "d1": 1.9144725318687008,
-    "w1": 6.816692349850842,
-    "m1": -10.70000607026375,
-    "ytd": 1.1722910017696333,
-    "spark": [
-     6.3785,
-     6.403,
-     6.249,
-     6.218,
-     6.3285,
-     6.2195,
-     6.2745,
-     6.1825,
-     6.0795,
-     5.9975,
-     5.976,
-     5.6595,
-     5.625,
-     5.477,
-     5.627,
-     5.3625,
-     5.3325,
-     5.517,
-     5.462,
-     5.504,
-     5.589,
-     5.696
-    ]
-   },
-   {
-    "symbol": "NG=F",
-    "label": "US natural gas",
-    "unit": "$/MMBtu",
-    "price": 3.502000093460083,
-    "asOf": "2026-12-03",
-    "d1": -1.4076562970695456,
-    "w1": 7.127563054383357,
-    "m1": 20.96718882669234,
-    "ytd": -4.991861362769769,
-    "spark": [
-     2.895,
-     2.959,
-     2.947,
-     2.998,
-     3.218,
-     3.296,
-     3.215,
-     3.34,
-     3.23,
-     3.122,
-     3.208,
-     3.372,
-     3.268,
-     3.411,
-     3.184,
-     3.323,
-     3.269,
-     3.491,
-     3.383,
-     3.485,
-     3.552,
-     3.502
-    ]
-   }
-  ],
-  "rates_fx": [
-   {
-    "symbol": "GBPUSD=X",
-    "label": "GBP/USD",
-    "price": 1.2973703145980835,
-    "asOf": "2026-12-03",
-    "d1": -0.31915256087758387,
-    "w1": -1.062535397695093,
-    "m1": -3.427651517067402,
-    "ytd": -3.664417004570375,
-    "spark": [
-     1.3434,
-     1.3477,
-     1.3456,
-     1.336,
-     1.3442,
-     1.3349,
-     1.3277,
-     1.3231,
-     1.3216,
-     1.3185,
-     1.3205,
-     1.3147,
-     1.3086,
-     1.3095,
-     1.3035,
-     1.3112,
-     1.3113,
-     1.3107,
-     1.3096,
-     1.3041,
-     1.3015,
-     1.2974
-    ]
-   },
-   {
-    "symbol": "EURUSD=X",
-    "label": "EUR/USD",
-    "price": 1.0822510719299316,
-    "asOf": "2026-12-03",
-    "d1": -0.33117621240069706,
-    "w1": -1.3452398261579024,
-    "m1": -3.432901642088907,
-    "ytd": -7.872295494484005,
-    "spark": [
-     1.1207,
-     1.1235,
-     1.1228,
-     1.1147,
-     1.1222,
-     1.1169,
-     1.1095,
-     1.105,
-     1.1025,
-     1.0998,
-     1.0993,
-     1.0972,
-     1.097,
-     1.0972,
-     1.0908,
-     1.0962,
-     1.097,
-     1.0972,
-     1.0933,
-     1.0883,
-     1.0858,
-     1.0823
-    ]
-   },
-   {
-    "symbol": "^TNX",
-    "label": "US 10Y yield",
-    "unit": "%",
-    "price": 5.075999736785889,
-    "asOf": "2026-12-02",
-    "d1": 0.4352955362040553,
-    "w1": 3.5073396851338328,
-    "m1": 3.718832885044052,
-    "ytd": 21.931290092462653,
-    "spark": [
-     4.894,
-     4.952,
-     4.894,
-     4.837,
-     4.859,
-     4.864,
-     4.983,
-     4.998,
-     5.103,
-     5.154,
-     5.121,
-     5.103,
-     5.066,
-     5.052,
-     4.912,
-     4.918,
-     4.904,
-     4.848,
-     4.936,
-     4.923,
-     5.054,
-     5.076
-    ]
-   }
-  ],
-  "movers": {
-   "sp500": {
-    "gainers": [
-     {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "price": 252.67,
-      "d1": 5.927975516706488,
-      "shariah": false
-     },
-     {
-      "ticker": "HUM",
-      "name": "Humana",
-      "price": 432.21,
-      "d1": 5.252776154295732,
-      "shariah": false
-     },
-     {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "price": 362.55,
-      "d1": 5.147911832946636,
-      "shariah": true
-     },
-     {
-      "ticker": "LII",
-      "name": "Lennox International",
-      "price": 354.27,
-      "d1": 4.981331120725421,
-      "shariah": true
-     },
-     {
-      "ticker": "PWR",
-      "name": "Quanta Services",
-      "price": 679.75,
-      "d1": 4.187422405468793,
-      "shariah": true
-     }
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, 3 December 2026",
+  "generatedAt": "2026-12-03T09:20:35.234Z",
+  "mode": "ai",
+  "model": "claude-opus-5-5 (via Claude Code)",
+  "error": null,
+  "headlineOfDay": "Israel's Gadi Eisenkot nears a government without Netanyahu, as Houthi missile debris strikes an office tower in Riyadh.",
+  "markets": {
+    "summary": "US stocks were mixed ahead of Jensen Huang's public return to Congress, with the Dow up 0.6% while the Nasdaq slipped 0.5% as traders weighed the AI trade. The FTSE 100 notched another record close and is pointed higher this morning, led by miners, while Brent fell as supply-glut expectations outweighed Gulf tensions.",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "price": 7401.259765625,
+        "asOf": "2026-12-02",
+        "d1": -0.039712995461164684,
+        "w1": 2.7797170458681655,
+        "m1": -1.8582774887086497,
+        "ytd": 8.118614646483092,
+        "spark": [
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598
+        ]
+      },
+      {
+        "symbol": "SPUS",
+        "label": "S&P 500 Shariah",
+        "sub": "via SPUS ETF",
+        "price": 55.400001525878906,
+        "asOf": "2026-12-02",
+        "d1": -0.3776282721952818,
+        "w1": 2.2706357735096483,
+        "m1": -3.8361379292809037,
+        "ytd": 8.478562476853742,
+        "spark": [
+          57.61,
+          57.95,
+          58.66,
+          55.41,
+          55.72,
+          57.19,
+          56.69,
+          57.74,
+          57.6,
+          57.04,
+          55.78,
+          55.32,
+          55.27,
+          54.11,
+          51.62,
+          54.78,
+          54.17,
+          53.79,
+          54.63,
+          55.01,
+          55.61,
+          55.4
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "label": "Nasdaq",
+        "price": 24689.009765625,
+        "asOf": "2026-12-02",
+        "d1": -0.4477451139291707,
+        "w1": 4.025824806864494,
+        "m1": -1.8887892055084523,
+        "ytd": 6.225884774316151,
+        "spark": [
+          25164.3105,
+          25372.0098,
+          25736.5098,
+          24315,
+          24579.4297,
+          25253.1406,
+          25065.8691,
+          25466.1895,
+          25366.0898,
+          25136.2695,
+          24509.7598,
+          24328.3809,
+          24429.8809,
+          23879.1992,
+          22617.7305,
+          24089.5605,
+          23733.5391,
+          23585.8008,
+          24129.5,
+          24479.2109,
+          24800.0508,
+          24689.0098
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "label": "Dow Jones",
+        "price": 51257.3203125,
+        "asOf": "2026-12-02",
+        "d1": 0.6321588558530563,
+        "w1": 2.4763160839770313,
+        "m1": -1.397854011365731,
+        "ytd": 6.645469572102279,
+        "spark": [
+          51983.9805,
+          51786.7188,
+          53356.1211,
+          51523.0586,
+          51285.7305,
+          52389.75,
+          52231.8906,
+          52486.4883,
+          52297.0898,
+          52347.5508,
+          51608.1719,
+          50759.4219,
+          50198.1719,
+          49097.0586,
+          48147.3281,
+          49595.3086,
+          50018.6992,
+          50182.9492,
+          50774.9414,
+          50823.7305,
+          50935.3281,
+          51257.3203
+        ]
+      },
+      {
+        "symbol": "^FTSE",
+        "label": "FTSE 100",
+        "price": 10955.3701171875,
+        "asOf": "2026-12-03",
+        "d1": 0.2862524961385726,
+        "w1": 3.2619524273137794,
+        "m1": 1.165089938309697,
+        "ytd": 10.310426387894928,
+        "spark": [
+          10829.2002,
+          10782.7002,
+          10673.9004,
+          10782.9004,
+          10751.5996,
+          10835.5,
+          10863.0996,
+          10902.5996,
+          10881.5996,
+          10689.9004,
+          10551.2002,
+          10452.7002,
+          10346.2998,
+          10480.7998,
+          10467.0996,
+          10426.9004,
+          10609.2998,
+          10698.7998,
+          10695.2002,
+          10785.4004,
+          10924.0996,
+          10955.3701
+        ]
+      },
+      {
+        "symbol": "^STOXX50E",
+        "label": "Euro Stoxx 50",
+        "price": 6221.9599609375,
+        "asOf": "2026-12-03",
+        "d1": 0.18307628540213886,
+        "w1": 3.44519827104441,
+        "m1": -0.6982448959934614,
+        "ytd": 7.345127174489639,
+        "spark": [
+          6265.71,
+          6231.54,
+          6170.4902,
+          6290.4502,
+          6327.8701,
+          6393.3901,
+          6398.98,
+          6386.8599,
+          6348.3501,
+          6212.1099,
+          6154.3901,
+          6113.8599,
+          5941.9502,
+          6074.4702,
+          6003.7598,
+          5894.46,
+          6014.7402,
+          6089.2002,
+          6092.0898,
+          6137.3599,
+          6210.5898,
+          6221.96
+        ]
+      },
+      {
+        "symbol": "^TASI.SR",
+        "label": "Tadawul (Saudi)",
+        "price": 10207.25,
+        "asOf": "2026-12-03",
+        "d1": -0.012636478869660822,
+        "w1": null,
+        "m1": null,
+        "ytd": null,
+        "spark": []
+      }
     ],
-    "losers": [
-     {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "price": 40.15,
-      "d1": -8.646188850967016,
-      "shariah": false
-     },
-     {
-      "ticker": "SWKS",
-      "name": "Skyworks Solutions",
-      "price": 77.3,
-      "d1": -8.358032009484289,
-      "shariah": true
-     },
-     {
-      "ticker": "F",
-      "name": "Ford Motor Company",
-      "price": 11.47,
-      "d1": -6.899350649350647,
-      "shariah": false
-     },
-     {
-      "ticker": "NTAP",
-      "name": "NetApp",
-      "price": 167.55,
-      "d1": -6.782018471124957,
-      "shariah": true
-     },
-     {
-      "ticker": "ADI",
-      "name": "Analog Devices",
-      "price": 351.77,
-      "d1": -4.718437660825054,
-      "shariah": true
-     }
+    "commodities": [
+      {
+        "symbol": "GC=F",
+        "label": "Gold",
+        "unit": "$/oz",
+        "price": 3679.60009765625,
+        "asOf": "2026-12-03",
+        "d1": 0.0027204146283462427,
+        "w1": 4.0669734386079,
+        "m1": -6.61861260661326,
+        "ytd": -15.23807295660246,
+        "spark": [
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3679.6001
+        ]
+      },
+      {
+        "symbol": "SI=F",
+        "label": "Silver",
+        "unit": "$/oz",
+        "price": 45.5099983215332,
+        "asOf": "2026-12-03",
+        "d1": 2.8776789200570105,
+        "w1": 13.627285620661237,
+        "m1": -8.221919718807733,
+        "ytd": -35.10993729306734,
+        "spark": [
+          49.587,
+          52.12,
+          52.233,
+          51.803,
+          52.564,
+          51.101,
+          51.881,
+          49.972,
+          49.031,
+          46.785,
+          47.288,
+          44.999,
+          44.318,
+          41.035,
+          43.147,
+          40.76,
+          40.052,
+          43.167,
+          42.918,
+          42.798,
+          44.237,
+          45.51
+        ]
+      },
+      {
+        "symbol": "BZ=F",
+        "label": "Brent crude",
+        "unit": "$/bbl",
+        "price": 91.79000091552734,
+        "asOf": "2026-12-03",
+        "d1": -3.713417442077667,
+        "w1": -2.9806570939982366,
+        "m1": -11.399611710944036,
+        "ytd": 50.8463487547411,
+        "spark": [
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          91.79
+        ],
+        "note": "Slipped as expectations of a 2027 supply surplus outweighed Middle East tensions, after briefly topping $96 on new tanker mine strikes"
+      },
+      {
+        "symbol": "CL=F",
+        "label": "WTI crude",
+        "unit": "$/bbl",
+        "price": 86.41999816894531,
+        "asOf": "2026-12-03",
+        "d1": -0.6552473948980495,
+        "w1": 3.274376020287917,
+        "m1": -10.063480630118619,
+        "ytd": 50.50505211559583,
+        "spark": [
+          96.09,
+          88.12,
+          90.52,
+          90.83,
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          86.42
+        ]
+      },
+      {
+        "symbol": "HG=F",
+        "label": "Copper",
+        "unit": "$/lb",
+        "price": 5.6539998054504395,
+        "asOf": "2026-12-03",
+        "d1": 1.1629911928035388,
+        "w1": 6.02906377259969,
+        "m1": -11.35847269771791,
+        "ytd": 0.42628224727673475,
+        "spark": [
+          6.3785,
+          6.403,
+          6.249,
+          6.218,
+          6.3285,
+          6.2195,
+          6.2745,
+          6.1825,
+          6.0795,
+          5.9975,
+          5.976,
+          5.6595,
+          5.625,
+          5.477,
+          5.627,
+          5.3625,
+          5.3325,
+          5.517,
+          5.462,
+          5.504,
+          5.589,
+          5.654
+        ]
+      },
+      {
+        "symbol": "NG=F",
+        "label": "US natural gas",
+        "unit": "$/MMBtu",
+        "price": 3.505000114440918,
+        "asOf": "2026-12-03",
+        "d1": -1.3231962480219046,
+        "w1": 7.21933487854437,
+        "m1": 21.070816495106858,
+        "ytd": -4.910471756357694,
+        "spark": [
+          2.895,
+          2.959,
+          2.947,
+          2.998,
+          3.218,
+          3.296,
+          3.215,
+          3.34,
+          3.23,
+          3.122,
+          3.208,
+          3.372,
+          3.268,
+          3.411,
+          3.184,
+          3.323,
+          3.269,
+          3.491,
+          3.383,
+          3.485,
+          3.552,
+          3.505
+        ]
+      }
     ],
-    "coverage": 501
-   },
-   "ftse100": {
-    "gainers": [
-     {
-      "ticker": "GLEN",
-      "name": "Glencore",
-      "price": 486.25,
-      "d1": 3.910674217330914
-     },
-     {
-      "ticker": "CNA",
-      "name": "Centrica",
-      "price": 154.15,
-      "d1": 3.317694369973202
-     },
-     {
-      "ticker": "DPLM",
-      "name": "Diploma",
-      "price": 6890,
-      "d1": 3.2983508245877062
-     },
-     {
-      "ticker": "INF",
-      "name": "Informa",
-      "price": 868,
-      "d1": 2.794883941260069
-     },
-     {
-      "ticker": "PCT",
-      "name": "Polar Capital Technology Trust",
-      "price": 571,
-      "d1": 2.605570530098832
-     }
+    "rates_fx": [
+      {
+        "symbol": "GBPUSD=X",
+        "label": "GBP/USD",
+        "price": 1.2961931228637695,
+        "asOf": "2026-12-03",
+        "d1": -0.40959972800819494,
+        "w1": -1.1523080433563242,
+        "m1": -3.515278133090765,
+        "ytd": -3.751828787271499,
+        "spark": [
+          1.3434,
+          1.3477,
+          1.3456,
+          1.336,
+          1.3442,
+          1.3349,
+          1.3277,
+          1.3231,
+          1.3216,
+          1.3185,
+          1.3205,
+          1.3147,
+          1.3086,
+          1.3095,
+          1.3035,
+          1.3112,
+          1.3113,
+          1.3107,
+          1.3096,
+          1.3041,
+          1.3015,
+          1.2962
+        ]
+      },
+      {
+        "symbol": "EURUSD=X",
+        "label": "EUR/USD",
+        "price": 1.0821340084075928,
+        "asOf": "2026-12-03",
+        "d1": -0.34195705973138346,
+        "w1": -1.3559109855782867,
+        "m1": -3.44334698602898,
+        "ytd": -7.882260643860276,
+        "spark": [
+          1.1207,
+          1.1235,
+          1.1228,
+          1.1147,
+          1.1222,
+          1.1169,
+          1.1095,
+          1.105,
+          1.1025,
+          1.0998,
+          1.0993,
+          1.0972,
+          1.097,
+          1.0972,
+          1.0908,
+          1.0962,
+          1.097,
+          1.0972,
+          1.0933,
+          1.0883,
+          1.0858,
+          1.0821
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "label": "US 10Y yield",
+        "unit": "%",
+        "price": 5.076000213623047,
+        "asOf": "2026-12-02",
+        "d1": 0.4353049710510589,
+        "w1": 3.507349408567298,
+        "m1": 3.7188426283450946,
+        "ytd": 21.931301546633826,
+        "spark": [
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076
+        ]
+      }
     ],
-    "losers": [
-     {
-      "ticker": "STJ",
-      "name": "St. James's Place",
-      "price": 1035,
-      "d1": -2.1739130434782608
-     },
-     {
-      "ticker": "AAF",
-      "name": "Airtel Africa",
-      "price": 271.2,
-      "d1": -2.0938628158844805
-     },
-     {
-      "ticker": "III",
-      "name": "3i",
-      "price": 2721,
-      "d1": -2.087081684059014
-     },
-     {
-      "ticker": "SDLF",
-      "name": "Standard Life",
-      "price": 868.5,
-      "d1": -1.6421291053227631
-     },
-     {
-      "ticker": "GSK",
-      "name": "GSK plc",
-      "price": 1919.5,
-      "d1": -1.3617677286742034
-     }
+    "movers": {
+      "sp500": {
+        "gainers": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "price": 252.67,
+            "d1": 5.927975516706488,
+            "shariah": false
+          },
+          {
+            "ticker": "HUM",
+            "name": "Humana",
+            "price": 432.21,
+            "d1": 5.252776154295732,
+            "shariah": false
+          },
+          {
+            "ticker": "CRL",
+            "name": "Charles River Laboratories",
+            "price": 362.55,
+            "d1": 5.147911832946636,
+            "shariah": true
+          },
+          {
+            "ticker": "LII",
+            "name": "Lennox International",
+            "price": 354.27,
+            "d1": 4.981331120725421,
+            "shariah": true
+          },
+          {
+            "ticker": "PWR",
+            "name": "Quanta Services",
+            "price": 679.75,
+            "d1": 4.187422405468793,
+            "shariah": true
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "ARE",
+            "name": "Alexandria Real Estate Equities",
+            "price": 40.15,
+            "d1": -8.646188850967016,
+            "shariah": false
+          },
+          {
+            "ticker": "SWKS",
+            "name": "Skyworks Solutions",
+            "price": 77.3,
+            "d1": -8.358032009484289,
+            "shariah": true
+          },
+          {
+            "ticker": "F",
+            "name": "Ford Motor Company",
+            "price": 11.47,
+            "d1": -6.899350649350647,
+            "shariah": false
+          },
+          {
+            "ticker": "NTAP",
+            "name": "NetApp",
+            "price": 167.55,
+            "d1": -6.782018471124957,
+            "shariah": true
+          },
+          {
+            "ticker": "ADI",
+            "name": "Analog Devices",
+            "price": 351.77,
+            "d1": -4.718437660825054,
+            "shariah": true
+          }
+        ],
+        "coverage": 502
+      },
+      "ftse100": {
+        "gainers": [
+          {
+            "ticker": "BAB",
+            "name": "Babcock International",
+            "price": 1182.78,
+            "d1": 2.805736636245108
+          },
+          {
+            "ticker": "HLMA",
+            "name": "Halma plc",
+            "price": 3684,
+            "d1": 2.7901785714285716
+          },
+          {
+            "ticker": "RR",
+            "name": "Rolls-Royce Holdings",
+            "price": 1412.4,
+            "d1": 2.734943264474843
+          },
+          {
+            "ticker": "BA",
+            "name": "BAE Systems",
+            "price": 2044,
+            "d1": 2.6619789050728278
+          },
+          {
+            "ticker": "GSK",
+            "name": "GSK plc",
+            "price": 1995.068,
+            "d1": 2.495145132288722
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "BLND",
+            "name": "British Land",
+            "price": 423.6,
+            "d1": -3.1550068587105526
+          },
+          {
+            "ticker": "ITH",
+            "name": "Ithaca Energy",
+            "price": 242.8,
+            "d1": -2.2544283413848607
+          },
+          {
+            "ticker": "JD",
+            "name": "JD Sports",
+            "price": 83.502,
+            "d1": -1.8777908343125724
+          },
+          {
+            "ticker": "IGG",
+            "name": "IG Group",
+            "price": 958,
+            "d1": -1.8442622950819672
+          },
+          {
+            "ticker": "ICG",
+            "name": "ICG",
+            "price": 1810,
+            "d1": -1.843817787418655
+          }
+        ],
+        "coverage": 100
+      },
+      "shariahListAvailable": true
+    },
+    "stories": [
+      {
+        "category": "economy",
+        "headline": "Bank of England may raise rates again this month, deputy warns",
+        "summary": "The Bank of England's deputy governor warned the central bank may need to raise rates for a second time later this month as the Iran war energy shock feeds through. Stagnant labour markets are also complicating the picture for central banks.",
+        "sources": [
+          {
+            "source": "OilPrice",
+            "title": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
+            "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html"
+          },
+          {
+            "source": "Breakingviews",
+            "title": "Stagnant labour markets bind central banks",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW1PZXk5ZVlYVE1xRE5ZaktwRWJTZjlfM0I3azVuZ202NW5NRzFEeUZqcTAzYVUtd2NFbEdvd19WSUpZSjJjZUlheGhLR0NueUp6bVNmYnZDcGJ4Sk1iMjhWdFoxYnJEcm5FYXZyMVZydlZXWnMzaHVNdjFiYXJBRHFZMVZCbWJILVVSazd1VWV5c1hSWllza1huNGpNalpRb200?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "companies",
+        "headline": "Salesforce sinks 10% on weak outlook; Snowflake jumps",
+        "summary": "Salesforce beat earnings and revenue estimates but forecast a fourth-quarter slowdown as acquisition tailwinds fade, stoking fears about AI-driven growth. Snowflake rose as a blowout sales forecast outweighed an earnings miss, with product-revenue growth accelerating for a fourth straight quarter.",
+        "sources": [
+          {
+            "source": "CNBC",
+            "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+            "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+          },
+          {
+            "source": "MarketWatch",
+            "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+            "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories"
+          }
+        ]
+      },
+      {
+        "category": "markets",
+        "headline": "FTSE 100 builds on record close as miners lead",
+        "summary": "London's blue-chip index rose after closing at a record above its February peak, with miners leading gains. In Riyadh, the Tadawul hit an 11-session high on Wednesday even as Gulf markets eyed maritime risks and the Houthi standoff.",
+        "sources": [
+          {
+            "source": "Investing.com UK",
+            "title": "FTSE 100 today: Stocks up after record close above Feb peak, miners lead",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlJoZzAtVk9IVjQxVHFFS0Z5SnRjQ2xXck91VGJlWUU4SmFhWFNxZTZYVktjWExnLUFiaTVMT0dSZUNSb242N09LbzJjSl9lcFdhektfZ29rNUNRRW5LbkZZU0tKbzl3aXVIc2NpTlhXT3ZOa1JVTWZ3N2xYTVVzUmlCNTRTa1JlVldDcVl0Qk1sbEl6RERIaklveWQ5bVloN2F2WmxiYzF6NmtCNUxzc2F0dno0Nm5KRDczWE9vc0xkVi14OGJRc3JaMA?oc=5"
+          },
+          {
+            "source": "Yahoo Finance UK",
+            "title": "MARKETS LIVE: FTSE 100 poised for quiet opening after record close",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWZoZVJCYjVxNDZnbkQ3cmZNdHNLbDMzekl6bnZmTUJMY1k3b1UtRGNBMHVEQW5tTHZTODJMOGdMcUV5cGV1Qm52ZldUNkJfWUtlV0l0WDgzTTVvNVdJcGZrNl9xWlRnQUNIeUItdkw5SFE3NTBkREpTWDE0NFdVTnRhSQ?oc=5"
+          },
+          {
+            "source": "Arab News",
+            "title": "Closing Bell: Saudi stocks gain 0.51% as Tadawul reaches 11-session peak",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOW1OclRvSXNtUDdneWhlUkI2RFBBdXF1a3BtYmk4ZUZVVFJiYnAzV2dTa2t1cldYN05EcFVXOGR2eXBCTWlGLXhaY0tvc29Zd0lMQzVlZk96MlVmU0p3OW10bkp4bjhQNHc2TWpWdnZGaF83MGJsZ0plOUtYOVpkWjhSSzd5NzZySlpjTWI2VHNRRElrVlNHYXptanFONTBBcFlrUk1HNVhpdkt5Ymww?oc=5"
+          },
+          {
+            "source": "Reuters",
+            "title": "Saudi, Qatari stocks ease on maritime worries, Houthi standoff",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1ppQUZJelN4RXMtTE5aYW1OSk1GWkZ0eVl0NWg0VTNzQndEMFJzSXBjMFZhb0tHLVRUQUZDdzZHcFdMc285SWpfYmNMVE4zVzFNZXAzOWE4b0NTc0ctblM5a1JTMkptc19GNTNiTnFBcHg5OC1Td2dCQnJGMmJmYkI1c0pEZHZVSF9mVUItU0ZDbVlsMU5YUHBEZzhXcFdmNEVJeExQRHFUWVBmSUpDYg?oc=5"
+          }
+        ]
+      }
     ],
-    "coverage": 100
-   },
-   "shariahListAvailable": true
+    "calendar": [
+      {
+        "when": "Today",
+        "event": "Nvidia CEO Jensen Huang faces a livestreamed public hearing before the Senate Banking Committee"
+      }
+    ]
   },
-  "stories": [
-   {
-    "category": "markets",
-    "headline": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-    "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
-    "sources": [
-     {
-      "source": "CNBC",
-      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
-     }
+  "world": {
+    "us": [
+      {
+        "category": "political",
+        "headline": "Second Epstein transparency bill heads to Trump",
+        "summary": "The Senate unanimously passed a bill compelling the release of more Epstein documents and letting survivors sue the Justice Department, after the House approved it on Tuesday. It now needs the president's signature.",
+        "sources": [
+          {
+            "source": "BBC",
+            "title": "US Senate passes bill to compel release of more Epstein documents",
+            "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "NPR",
+            "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+            "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+          },
+          {
+            "source": "DW",
+            "title": "US Congress seeks further 'Epstein files' release",
+            "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      },
+      {
+        "category": "financial",
+        "headline": "US private hiring steady ahead of payrolls",
+        "summary": "Payroll firm ADP said private companies added 76,000 jobs in November, broadly in line with forecasts. It sets the scene for Friday's official nonfarm payrolls figures, closely watched for the Fed's next move.",
+        "sources": [
+          {
+            "source": "CNBC Economy",
+            "title": "Private companies added 76,000 jobs in November, close to expectations",
+            "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+          }
+        ]
+      },
+      {
+        "category": "notable",
+        "headline": "Supreme Court weighs state bans on AR-15-style rifles",
+        "summary": "The justices appeared divided as they heard arguments over whether states can ban assault-style rifles used in many mass shootings. The case is also a test of states' rights and could reshape gun laws nationwide.",
+        "sources": [
+          {
+            "source": "BBC",
+            "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+            "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "NPR",
+            "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+            "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+          },
+          {
+            "source": "NPR Politics",
+            "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+            "link": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+          }
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "category": "political",
+        "headline": "Public bodies and infrastructure firms to be banned from paying ransoms",
+        "summary": "Hospitals, schools, power plants and other national infrastructure operators will face fines if they pay hackers, under new government plans. It comes as Universal Credit came back online six days after a cyber attack on the DWP.",
+        "sources": [
+          {
+            "source": "BBC",
+            "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+            "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "BBC Politics",
+            "title": "Universal Credit back online six days after cyber attack hit DWP",
+            "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "category": "financial",
+        "headline": "Petrol falls 16p in record monthly drop",
+        "summary": "Pump prices fell by 16p a litre in November, the biggest monthly fall on record. Fuel nonetheless remains far more expensive than before the US-Israel conflict with Iran.",
+        "sources": [
+          {
+            "source": "BBC",
+            "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+            "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "category": "notable",
+        "headline": "Two arrested on suspicion of aiding Iranian intelligence",
+        "summary": "Counter-terrorism police arrested a man and a woman on suspicion of assisting Iran's intelligence service. The arrests add to concern over Iranian activity in Britain amid the wider conflict in the Gulf.",
+        "sources": [
+          {
+            "source": "Sky News",
+            "title": "Two arrested on suspicion of assisting Iran's intelligence service",
+            "link": "https://news.sky.com/story/two-arrested-on-suspicion-of-assisting-iranian-intelligence-service-13619202"
+          },
+          {
+            "source": "The National",
+            "title": "Man and woman arrested in UK on suspicion of aiding Iranian intelligence",
+            "link": "https://www.thenationalnews.com/news/uk/2026/12/03/man-and-woman-arrested-in-uk-on-suspicion-of-aiding-iranian-intelligence/"
+          }
+        ]
+      }
+    ],
+    "europe": [
+      {
+        "category": "political",
+        "headline": "NATO split on shooting down Russian missiles over Ukraine",
+        "summary": "NATO foreign ministers in Brussels failed to agree on Poland's request to intercept missiles over Ukraine heading for alliance territory. US Secretary of State Rubio warned the war risks spreading to other countries, while the UK said it will sanction Russia's rival to Starlink.",
+        "sources": [
+          {
+            "source": "France24",
+            "title": "'No consensus' at NATO talks on downing missiles over Ukraine",
+            "link": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+          },
+          {
+            "source": "DW",
+            "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+            "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "source": "BBC",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "category": "financial",
+        "headline": "EU proposes scrapping its 90% gas storage rule",
+        "summary": "The European Commission proposed letting mandatory gas storage targets lapse at the end of 2027. The change would loosen a rule introduced to secure winter supply after Russia's invasion of Ukraine, even as the EU still bought 44% of Russia's LNG exports this year.",
+        "sources": [
+          {
+            "source": "OilPrice",
+            "title": "EU Moves to Scrap Its 90% Gas Storage Mandate",
+            "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Scrap-Its-90-Gas-Storage-Mandate.html"
+          }
+        ]
+      },
+      {
+        "category": "notable",
+        "headline": "Russian strikes kill 24 and damage German embassy in Kyiv",
+        "summary": "At least 24 people were killed across Ukraine as waves of drones and missiles overwhelmed air defences, with a shopping centre hit and a drone damaging the German embassy. Berlin summoned Russia's ambassador, and four more were killed in Kyiv on Thursday.",
+        "sources": [
+          {
+            "source": "France24",
+            "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+            "link": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+          },
+          {
+            "source": "DW",
+            "title": "Ukraine: Germany summons Russian ambassador over attack near Kyiv embassy",
+            "link": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-attack-near-kyiv-embassy/live-80126045?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "source": "BBC",
+            "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+            "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Arab News",
+            "title": "Russian strikes on Ukraine leave 24 dead, German embassy hit",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWWJDUUc3ZkQ5cU5mTVlLSzFlZE04YzU2Qi1DVDc2cGFPNlZkTUd2Zi10U1hyS2Y4Vk9vdU1JOGRmWXpNaUtKNWVWLXNfamhLbXBwaFd6a0xaVEhOSFRpMXR0SEhrbDRNdVF2a3VYYk43S3lMOVowZ2JKa0pVUDRLYlBLUFVHVWNfNUs5Nlp3U2VodTNtM3VaMlg2eld2ZnRXWWhua0NDX2YtRDhPc1p5ZzFUdjVHX3RxdkdSSDcyb2o?oc=5"
+          }
+        ]
+      }
+    ],
+    "middle_east": [
+      {
+        "category": "political",
+        "headline": "Eisenkot close to forming government to oust Netanyahu",
+        "summary": "Opposition leader Gadi Eisenkot was reported close to a coalition after six MPs broke from Naftali Bennett, who had rejected a minority government relying on an Arab-led bloc. Eisenkot is also courting ultra-Orthodox parties ahead of an expected announcement.",
+        "sources": [
+          {
+            "source": "France24",
+            "title": "Israel's Eisenkot on verge of forming new govt without Netanyahu",
+            "link": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
+          },
+          {
+            "source": "Al Jazeera",
+            "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+            "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+          },
+          {
+            "source": "Arab News",
+            "title": "Israel’s Eisenkot courts ultra-Orthodox parties before new government announcement",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQXlSczl3ZEFmRW1MVjFGNXNNaTV2UjVGVjVYY1VSRFBTMjJRTGNmNXQ0REc4aVg5WUQwMG13djB5cFBieTZTSnVjYW1Ya05zTThabWFWSTZSVVJTb2pQdTc0M3lwMmxQTkxfeHhsbWJwMnEyaWFoNzZadUFrMWhCS1RHU0Z3REdRbFpmMFpWcV82WWVIa1lCQ2FDWVFrWEpGWURvMXQyR3RJQ0R2U0p5Tnh1T2R0TjZXUDRkUW1NRE96MVRN?oc=5"
+          },
+          {
+            "source": "DW",
+            "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+            "link": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      },
+      {
+        "category": "financial",
+        "headline": "Saudi non-oil growth slows to weakest since April",
+        "summary": "Saudi Arabia's non-oil private sector expanded at its slowest pace since April as export demand weakened, though business confidence rose. Separately, PIF is taking a 25% stake in Red Sea Aluminium Industrial.",
+        "sources": [
+          {
+            "source": "The National",
+            "title": "Saudi non-oil growth slows to weakest since April as export demand weakens",
+            "link": "https://www.thenationalnews.com/business/2026/12/03/saudi-non-oil-growth-slows-to-weakest-since-april-as-export-demand-weakens/"
+          },
+          {
+            "source": "Finimize",
+            "title": "Saudi Arabia’s Non-Oil Economy Cooled, But Confidence Rose",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0VfbGpPTXo5VVVYMXl5R0VVQVF4SlI5OUxiWmRzaHFSbWY2T2ROYXloX2xtU0RNdUx0UXBaUURjV0YzZkhNU0pYTEw2aDg3ZUlkVlRsMFJhamtoNE9ENWJLamtWTUNPeVNUSjZEUE12QUh0c0hfYVJ4Umx2cFhUbEVmdF9FTzNCbTdCc1l3?oc=5"
+          },
+          {
+            "source": "Arab News",
+            "title": "PIF to take 25% stake in Saudi Arabia’s Red Sea Aluminium Industrial",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYk4zbnN3cWdLZFcxYWI0NllmODdzTWp0SVE0NS1kTWU3a3l0UkE4MmQtOHZNcXVsdDZobld3cmJuWkxsVHB2bF9VUUNNQ0ZwVG9qUzRPUDZYMWNBS25kNkNSalNOYjV3cTZRaUVHbTdrZVZ4Z2ZDRy1kcEx3bHo0WUdWb0ZRMDlnUjczTlFyREItSmVjYllIOTQ1dFNjcHQtYThzczV3WC1TbWZW?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "notable",
+        "headline": "Houthi missile debris hits Riyadh office tower",
+        "summary": "Debris from an intercepted Houthi cruise missile struck an office tower in Riyadh, injuring four, as Saudi Arabia vowed a firm response and urged the UN to label the group terrorists. The UN envoy warned Yemen is in a dangerous downward spiral, and the US issued new security alerts for Saudi Arabia, Kuwait and Bahrain.",
+        "sources": [
+          {
+            "source": "France24",
+            "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+            "link": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
+          },
+          {
+            "source": "The Guardian",
+            "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbC13T0NQVUsxQVRTZHc2VTFUQi1NeHdfOGpKeGtEcGI5aUFWdVZlWnB6ODFqVEhFUVJJV1l1Mnh4ajZrOTZnbzVuWUhJcDBlZjYyRlU1dmlESDZoRDhvb1Y5b1diN2JCTDdJd1ZkMjAxXzZ5Ni14cGhaZ0l4Y2lwbUhNajRKLXRxd3VndVJsU0tCdktrUE1nUjRra1lxWEpMWXhDR0F5cUk5TVZi?oc=5"
+          },
+          {
+            "source": "Al Jazeera",
+            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
+          },
+          {
+            "source": "The National",
+            "title": "Houthi attack damages Riyadh tower, storm floods Gaza tents and UAE withdraws from Sudan Quad group",
+            "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/03/houthi-attack-damages-riyadh-tower-storm-floods-gaza-tents-and-uae-withdraws-from-sudan-quad-group/"
+          },
+          {
+            "source": "Arab News",
+            "title": "Saudi Arabia vows firm response to Houthi attacks, urges UN Security Council to label militia ‘terrorist’",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObkRuM3NwT0pBaDJUeUpsTHhyNVBFOFRuNEdHbHgtZ25mQy1fdE9qdWFnSTlHbTZqM0hrb1VLeF9zOVNJSzdUZENvamRZclN6QU4zcjE1a0RfdVViYUF1Qks4dVdYT3c1MDd5TVN3TWdoRWRsT19aQVVOVk5abTlLMDdKdmtscUgyUUdocGpXU043Z2cxQmZ4R19UTEMyb29SYnZXQlFwVDR3QzZ4SjZzV1BSYTEtRU1wa2RWRXZuV2stdEE3M3NMVF9SWkpXcGg2TFNEYXExT0gxWmowdC02Tg?oc=5"
+          },
+          {
+            "source": "Anadolu Ajansı",
+            "title": "US issues new security alerts for Saudi Arabia, Kuwait, Bahrain over Houthi, Iran threats",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFQwTEp6UWFyejVaWTV1bWE2X3FnN24yLUo3R1JoVFVBRDJrMDVEdngtaFduNzd6UURuRExyQVZTckRpZlZOM3MyZXpOYm5mWXdBaWhuZ3E4ZUJmRm1DZmJ6ZlVWWjFhWG9RcXhtdHpfY21YM1FLdjczVWJtbTRUXzZtMjVSUzZxTFJhVFlpaW1lbDAzMWV2TjJQTG81dkt2d2RnNE16TlIyeVVrbmFCUDV1WW9TUUk1OUpYRmFzak1QbFFjY1p5cUc3dw?oc=5"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "category": "markets",
-    "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "sources": [
-     {
-      "source": "MarketWatch",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-     }
+  },
+  "energyTech": {
+    "energy": [
+      {
+        "category": "energy",
+        "headline": "NESO signs battery and stability deals targeting $11bn saving",
+        "summary": "Britain's system operator announced new battery and grid-stability contracts it says could save around $11bn. At the same time NESO revealed further delays to distribution connection offers, a continuing pain point for projects waiting to connect.",
+        "sources": [
+          {
+            "source": "Power Technology",
+            "title": "NESO announces new battery and stability deals targeting $11bn saving",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHY3aFpRRzM0Y1dnRXkwYmZnRURtQUx0eDdxMTZpOWlLMUhoWW1nbEUyN1JNcEIzYldNeDg3elJaN0xhNEV3SUlGQmdHakp0NnAwQVRrNUNOR3RkQlg5QmNQSUZfcjk4azlVS1p4a05hc1QzSVEtSFhBU3NYMTgtZGVjYnktZlFz?oc=5"
+          },
+          {
+            "source": "Utility Week",
+            "title": "NESO reveals further delays to distribution connection offers",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3Q1R2dfbmozZ0RNd1U4dkQ5SThUbnF6TXF3bDEzZFFETzA0U0JxUkJaWmlVeWJDc0phTTZvSG1OelNEdjZmUnZTT3JJdnVIZEdDOGVfOHo5NTBBbEl6c3BPclVJYWxjSUI5QmZ0ZnJ3NVhjRlRCQWV2SUZJbTlzNzhjUXllemZ0WHV6RFBGRGJmUdIBngFBVV95cUxPMzlzSkd3d1BPQThjZHlpUVBLVWk3akt0N0RuZkNZcTRyRy1LTm5ibWJ4UkY2YmpKUTFCOEkwRWFBTWlJN0gzWGR0RHlGUDZIbFNkd181MXZZelRzV2NvTU9sX2RaYVpLY0lzU0owbC1fbDdGc1IwdlloLWZWZHAta0ExUV9yNmtxTzFPNzdfRGIxVFZGRlpWNkczeU5JUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "energy",
+        "headline": "UK backs Centrica and X-energy advanced reactors",
+        "summary": "The government has backed plans by Centrica and X-energy for advanced nuclear reactors in the UK. It adds to a wider push for new nuclear, alongside proposals for reactors in Norfolk and Duke's move to extend a US plant's life by 20 years.",
+        "sources": [
+          {
+            "source": "Bloomberg.com",
+            "title": "UK Backs Centrica, X-Energy Advanced Nuclear Reactors",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWC01VGQxcUlCTGc0cTRRSTlPbGNMNWpoYWRPSDRrbUZWMHhCbTk2X3hQdTB4R3RrS3diYUdZNnRicTlhTC1uRHYtN2QzMXUzTU1QTEpfUXhSWmZwVnRCakZFRHRJWDNFbExGWXdjVDlXOTJaNFpFZllWNF9aR2syWFNadUFZRm1BZ202RWdwTV82U3JEYzlDSXpIVmlEaWFUbXctTUZB?oc=5"
+          },
+          {
+            "source": "EDP24",
+            "title": "New plan to build nuclear reactors in Norfolk to stop spread of solar",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWNqTGZsWGVpZXBrOUcxenBBemdUd1BEVjVXMWJiNzJfNTFpZTM2dkgtU3dJVk1yMDc4VE9hNFdjejFsV0FFR2JJX3pHdUpVQW84ZDRMMloyd1lIdFRXajJ6czBPVFdUeUxDdlByVGgwR1Vwc2JrTGtMSkwtX2h2YjVwS2R5Z3o0RTZZckFyOHhKM3daUVE?oc=5"
+          },
+          {
+            "source": "Wymondham & Attleborough Mercury",
+            "title": "Nuclear reactors proposed for Norfolk as council seeks to stop spread of solar farms",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVd0dmg0VTd5R1hpb3NvRm51M09maVhOTW5rU05ndHBuc3c0V2RZeEFvUHVOanZVdGxxblU5dmw1NDJRNTJDZWl1Q0NKb3NPNVk4bmhDd2JwaWVQUENsbUp1ZWY3UzZjRUVoX004a3A4ZE4tcjdXRmVicDh5X1JKNzVXT3dmeDVIaVpob0s1anpiSV81V050aC02VXZCdUxLaHlwRVFEUmZkeHR3aXgyVW5EbFRwOGlX?oc=5"
+          },
+          {
+            "source": "Reuters",
+            "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "energy",
+        "headline": "Germany offers exit from costly offshore wind leases",
+        "summary": "Germany's cabinet backed a one-off exit for developers holding offshore wind sites from the 2023 and 2024 auctions, including BP and TotalEnergies. TotalEnergies and RWE are also merging three projects into a 5 GW North Sea cluster to cut costs.",
+        "sources": [
+          {
+            "source": "OilPrice",
+            "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
+            "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html"
+          },
+          {
+            "source": "Riviera Maritime Media",
+            "title": "German Cabinet agrees to enable uneconomic offshore wind projects to be returned",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTd2ZEVKT3R0VFMzaXJsRDl1MUlpT1ZzeXJQNVVKQVB5a2V2bDBuX0kxOVhCeDBLRUY4d0tfS2g2bXZsY1NIa2RzX3FHZGFPQ1ZkRUhiOEpVZlBQeWxtT3FxRnFacFFmRVAzRjBTWjF3eFZ6SnNNVnJQQ3FxOFI3VG5BV1hHcnhRVm00V0x4bWdkc096Y3VnVDhVdnlPa0EyNV9KN3M5a0RRQ1pvNWNDZnhqS3A2WXhYenJEMWZnQ0VPMDJrSVdEU1RTUjZJNzZyMElyQy02amd5QQ?oc=5"
+          },
+          {
+            "source": "Renewable Energy Industry",
+            "title": "5 GW Offshore Wind in the North Sea: RWE and TotalEnergies Combine Three Major Projects to Cut Costs",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU3BvcGdpbkhJdlhuWURkZ1NjdEZyOFVURUNOWkVaWndHQXFIWjlnanZRb1JGMUEzRGgxck9rM3k0aktpS3NIcW9vTGF5TmhXdnM5dUNzUVBUWXNfMjAzRmJFMnBGY2VCVzFjbU8tOUJQdjU3a2dqdnBadENKRDJaMkJXSnh4SzNocV9uVVJUN3AwQlNtUlA0UjFaRVpFaUNkRFRfS2JmbVVUTTNlTlAtNGRBMFlodFJRX0NsbldNa3Zvc3REeWFTRy04N2dtQlpoOGFaRUxjcUtBc0NiOXozS3R3UVBsMXZaUFREUVg4Sl9ld28tSllQaw?oc=5"
+          },
+          {
+            "source": "Enerdata",
+            "title": "TotalEnergies and RWE create 5 GW Windbostel offshore wind cluster in Germany",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMER0LUFFUS1QVGZXRFltbV9DV2xHRmdFeUV5cWhhRWFyNEVyQ0Mwbjg0SVFKbTlENm1pRjZPNzVKZEx0YkFXRllLZjFWWXdxR1FtNnkzeXdGcUZVZUJBM3FnWFBjMVVLVVJuRDM4VHRYWk9obzRSUkRHaUdxczcwcHRUamFnYnV6NUNORk82Z3hLZkRNUWNudVFfeVIwdDI4WWIzTV96U1l2Tjd5cEdPclF0WWlvQ0tOTjFjQ3E0Y2kzcUI4YWxldmozckd6SXRF?oc=5"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "category": "ai",
+        "headline": "Tech giants urge urgent switch to post-quantum encryption",
+        "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others issued a rare joint call for organisations to adopt stronger encryption, after the NSA said discoveries by AI firms pose a significant risk to cryptographic systems. The EU also aims to adopt post-quantum encryption by 2030.",
+        "sources": [
+          {
+            "source": "Al Jazeera",
+            "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+            "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+          },
+          {
+            "source": "FT",
+            "title": "Tech firms and US warn of urgent encryption threat",
+            "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1"
+          },
+          {
+            "source": "BBC Business",
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Guardian",
+            "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5"
+          },
+          {
+            "source": "Reuters",
+            "title": "Anthropic, others support US post-quantum encryption guidance",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5"
+          },
+          {
+            "source": "Fortune",
+            "title": "Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption",
+            "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5"
+          },
+          {
+            "source": "Bloomberg.com",
+            "title": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5"
+          },
+          {
+            "source": "LBC",
+            "title": "'Do not ignore this': Tech giants OpenAI and Anthropic issue urgent warning over critical encryption vulnerability",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODFpUnptSEx5VU8xUG1OWGZIWGFBWV9zMWNqQ3FmQzY5WTdPN2lYX1dPdXgwLXBVdUprc21QdkVlTG50U2ZjTVNKUVFEMFVQV2dlQkJ0Qk01QTRQN3hRWmVhbFU0ODZEZ0p3WHVaUXRfd1NhOWs2TzRoU0NaYllyV0lDcXpYMllfamZfcUxWNlc5Zw?oc=5"
+          },
+          {
+            "source": "Sky News",
+            "title": "'Do not ignore this': Firms told to urgently upgrade encryption to guard against online threats",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHFNYnpHb3lhc2diSGQ1STlScTlwZ3NWMlFiYVpQYTZoOVpBbkVwVU5IZFZDRHppdjRUai1EZUFTb3gtTHcxVjE1alRqSWV0SUZwMGFLbkpaUVE1cVZuWndkOFpSZzF4aWZJTG1NaGQ1OHVtVEFQdzM3ems0V3JwbkhYVVloVVktT2I4eTZIMDZXSXY4LV8zaEtVaFpxaW1wN2xkc2dKVzFFX1laZEFyWUlGcU0wbXB5UEZIY0tnTld3YVdreGVB?oc=5"
+          },
+          {
+            "source": "The National",
+            "title": "US tech companies call for adoption of advanced encryption 'as soon as possible'",
+            "link": "https://www.thenationalnews.com/future/technology/2026/12/03/us-tech-companies-call-for-adoption-of-advanced-encryption-as-soon-as-possible/"
+          },
+          {
+            "source": "Politico Europe",
+            "title": "Big Tech urges encryption overhaul over AI threat",
+            "link": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          },
+          {
+            "source": "Crypto News",
+            "title": "OpenAI restricts cryptography research as AI raises concerns over crypto security",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU24wMm1vZzRvNkNVNFE3N3MteExkVU1tQWJybFB0d1NSekxIUDZSdnAtUGN6RFJLNWxLVkI1eVMxdlpYZUhYMVBkVXhvWHlJLTB2VmZzdnJXRy12ZE9odTE4WDdReGx3UmNFOXJlZnJValFSUnpWaWRVUU5lTF8xS1pFZEVpZEZ3RkdjXzR6bUZPWWxKRmt1NWFqTUc2T25CcF9QSQ?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "ai",
+        "headline": "AWS to run Claude on-premises for the first time",
+        "summary": "Anthropic's Claude will become available inside customers' own data centres through AWS's managed AI Factories infrastructure. It is the first time Claude has been offered on-premises.",
+        "sources": [
+          {
+            "source": "TechCrunch AI",
+            "title": "AWS is making Anthropic Claude available on-premises for the first time",
+            "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+          },
+          {
+            "source": "Dealroom",
+            "title": "AWS brings Anthropic's Claude into customers' own data centres",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEFncDVXRHNhZXlGeHcwVEZLN1lyUzdTSVE1TkhXXzJzYzlfckdrOUxDNzdZdm0tXzkwTE9JNm1VRm1ZWGtHejJtY1ZBM0FDeWVENUFYV2dyeG5LUXc3VWV3aF9BR1NvWTNSLTMyclQtVGNRZ2p1cDJnNFpyNnZQblBiVDY1TnpBMDRxQWxCMVdrSGZJWGFBVm9GSQ?oc=5"
+          }
+        ]
+      },
+      {
+        "category": "ai",
+        "headline": "Google launches faster Gemini 4 Live voice model",
+        "summary": "Google released Gemini 4 Live and Live Translate, saying the voice model responds about three times faster than its predecessor. Meanwhile OpenAI cut the price of its Dots agents by bringing them to the $20-a-month ChatGPT Plus tier.",
+        "sources": [
+          {
+            "source": "The Verge AI",
+            "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+            "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          },
+          {
+            "source": "Ars Technica",
+            "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+            "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+          },
+          {
+            "source": "TechCrunch AI",
+            "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+            "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+          },
+          {
+            "source": "OpenAI",
+            "title": "Bringing dots to more people in ChatGPT",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5"
+          },
+          {
+            "source": "www.verdict.co.uk",
+            "title": "OpenAI launches Dots AI assistant for ChatGPT Plus and Pro users in UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oTVhVa191NHNqMG9RWEFGZG1NVFdPclZpdE45cUNYTFV6N0NyNFY1eXNlOWNlWWRZQXZOZ2JEOVU0UWl3ZWRoLVduZDdtTlRFZG5CR0VwMEpyblZPdDdpd1lydw?oc=5"
+          }
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "category": "tech",
+        "headline": "Huang faces public Senate hearing after damaging testimony",
+        "summary": "Nvidia's Jensen Huang appears at a livestreamed Senate Banking hearing today, after lawmakers said his general counsel contradicted him and Republicans accused him of 'wilful blindness'. The Justice Department said Nvidia is not under investigation for illegal chip sales.",
+        "sources": [
+          {
+            "source": "BBC",
+            "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "BBC Tech",
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "The Verge",
+            "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+            "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+          },
+          {
+            "source": "FT",
+            "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+            "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1"
+          },
+          {
+            "source": "CNBC",
+            "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+            "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+          },
+          {
+            "source": "BBC Business",
+            "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+            "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Al Jazeera",
+            "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+            "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+          },
+          {
+            "source": "NPR Politics",
+            "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+            "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing"
+          },
+          {
+            "source": "TechCrunch AI",
+            "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+            "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+          },
+          {
+            "source": "Politico Europe",
+            "title": "Chip industry pays the price as Nvidia fallout mounts",
+            "link": "https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          }
+        ]
+      },
+      {
+        "category": "tech",
+        "headline": "Jeff Dean's Discovery Loop raises $1.2bn seed round",
+        "summary": "The famed Google engineer's new start-up raised a $1.2bn seed round. He gave few details of its products but said the team built all its own infrastructure.",
+        "sources": [
+          {
+            "source": "TechCrunch",
+            "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+            "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+          }
+        ]
+      },
+      {
+        "category": "tech",
+        "headline": "China restricts exports of advanced humanoid robots",
+        "summary": "Beijing imposed export controls on its most powerful humanoid robots and the underlying technology. It is the latest move to keep sensitive Chinese tech from going overseas.",
+        "sources": [
+          {
+            "source": "CNBC Finance",
+            "title": "China restricts exports of humanoid robots — and underlying tech",
+            "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "category": "markets",
-    "headline": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-    "sources": [
-     {
-      "source": "MarketWatch",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
-     }
-    ]
-   }
-  ],
-  "calendar": []
- },
- "world": {
-  "us": [
-   {
-    "category": "notable",
-    "headline": "Trump condemns decision to strip John Wayne's name from California airport",
-    "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Afghans face deportation from US despite fears for their safety",
-    "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-    "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-    "sources": [
-     {
-      "source": "CNBC Economy",
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-     }
-    ]
-   }
-  ],
-  "uk": [
-   {
-    "category": "notable",
-    "headline": "Britons may have to work into their 70s, top economist warns",
-    "summary": "People in Britain will have to work into their 70s unless the population exceeds 100 million, a top official from the Office for Budget Responsibility (OBR) has claimed.",
-    "sources": [
-     {
-      "source": "Sky News",
-      "title": "Britons may have to work into their 70s, top economist warns",
-      "link": "https://news.sky.com/story/britons-may-have-to-work-into-their-70s-top-economist-warns-13619409"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-    "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Five things that could shape this year's Scottish Budget",
-    "summary": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Five things that could shape this year's Scottish Budget",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   }
-  ],
-  "europe": [
-   {
-    "category": "notable",
-    "headline": "Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne",
-    "summary": "Les responsables et les responsables politiques mettent en garde contre le risque de cyberattaques pendant la campagne.",
-    "sources": [
-     {
-      "source": "Politico Europe",
-      "title": "Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne",
-      "link": "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-    "summary": "November broke temperature records, with scientists warning that the world is approaching dangerous levels of global warming much sooner than expected.",
-    "sources": [
-     {
-      "source": "DW",
-      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-      "link": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-rdf"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Andy Burnham keeps starting ‘national conversations.’ This is what he needs to do next.",
-    "summary": "POLITICO spoke to politicians, pollsters and policy wonks about how to discuss thorny issues with voters.",
-    "sources": [
-     {
-      "source": "Politico Europe",
-      "title": "Andy Burnham keeps starting ‘national conversations.’ This is what he needs to do next.",
-      "link": "https://www.politico.eu/article/andy-burnham-keeps-starting-national-conversations-this-is-what-he-needs-to-do-next/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-     }
-    ]
-   }
-  ],
-  "middle_east": [
-   {
-    "category": "notable",
-    "headline": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
-    "summary": "Saudi Arabia said Thursday that debris from an intercepted Houthi cruise missile struck an office tower in Riyadh, as attacks between the Iran-backed rebels and the Saudi-led coalition intensify following renewed fightin",
-    "sources": [
-     {
-      "source": "France24",
-      "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
-      "link": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
-    "summary": "",
-    "sources": [
-     {
-      "source": "The National",
-      "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/03/live-riyadh-houthi-missile-attack/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Ferrari civil war: Why Hamilton and Leclerc cannot afford to back down at Abu Dhabi GP",
-    "summary": "",
-    "sources": [
-     {
-      "source": "The National",
-      "title": "Ferrari civil war: Why Hamilton and Leclerc cannot afford to back down at Abu Dhabi GP",
-      "link": "https://www.thenationalnews.com/sport/f1/2026/12/03/ferrari-civil-war-why-hamilton-and-leclerc-cannot-afford-to-back-down-at-abu-dhabi-gp/"
-     }
-    ]
-   }
-  ]
- },
- "energyTech": {
-  "energy": [
-   {
-    "category": "energy",
-    "headline": "How rising misinformation is slowing the global offshore wind transition",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Reccessary",
-      "title": "How rising misinformation is slowing the global offshore wind transition",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbm95N3BsemdZV1p0aEVGbTRoM1JjR2JaTi1BcmlQR29nUXVrT1hYOHpqc1I2XzRFcGl5X2xON2t1bnBBc3huWGN4WGkyWHZ2MVd3YWhITnctY0w4M29EaTZ1LUpJcnl4WndLYVQ0dFVwemJGQk9SU21GVUl4U1V3OE5MVEpsZnh4WWc?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "An AI Superpower That Can’t Keep the Lights On: News Article",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Independent Institute",
-      "title": "An AI Superpower That Can’t Keep the Lights On: News Article",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UXU4LTlLQnhsaTA1cklrNHUzdU1FQVZmVHplR3FORkthUHVPTmhLOWQ4VTRTM19TY21LaEJyTGZmTkRVMmVSQkNmbTNYckVZdzRhTEU1akZSamNLYVlsTTNKRlBlbjdoQncxa0NsUU5RS2tBSjVoV2dsaw?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
-    "summary": "The oil market is once again being told to brace for a historic supply glut. Rystad Energy came out this week, warning that global oil supply could exceed demand by as much as 5 million barrels per day (bpd) in 2027, whi",
-    "sources": [
-     {
-      "source": "OilPrice",
-      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
-      "link": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html"
-     }
-    ]
-   }
-  ],
-  "ai": [
-   {
-    "category": "ai",
-    "headline": "Joint statement on transition to post-quantum cryptography",
-    "summary": "",
-    "sources": [
-     {
-      "source": "OpenAI",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNE5ZUG5yeDdjallabDRLcXN2WkFFSGJnNWVuRlE0UXp5amNsLUUwVlBDaTJuVE5TY1FBNXZWOERmelR6LXk1YU1Kc3hwMklIQzVlUWFvRUhnSk9FekEwMkktcEtGXzZJVVV4SnFLSS0yUEJZNWc?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "sources": [
-     {
-      "source": "TechCrunch AI",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "‘Development is paramount’: Chinese AI experts reject US calls to slow research",
-    "summary": "",
-    "sources": [
-     {
-      "source": "South China Morning Post",
-      "title": "‘Development is paramount’: Chinese AI experts reject US calls to slow research",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1JnckR4UkdqVTZCNVpOWGZLTXFIb0RNYVhfSGZfRmV1dXF1alVWSXpPVmNjUWJpLUxWaHVQRXVOVzloYVhtR3dlbHFpUGgxRjZkYVBZMHVicG95MzdPc2g0OU1iZUVtMFpFMVVBNjFzRGtDX0ZDcHl3UkNZYk0yd0NpOEFQTkxCTnhrVms0VC16Ni1zTERGTjdnTFZKTUpCOEtUNXpvNUVWZFIxbktKbXpid3hUY3QzSEtSbmpmRFRLMUFs0gHEAUFVX3lxTE40OFRmVmtQSU80X3lRcHRUZVYxV01SNjlGQkFNZ3lRQlVZX3RNVVpBam5WVFpKNmlEZ0E5bEdqamhmdFJPdEc1UjM3a3czQlJQeThkMkpQRGgyZlRDclF5MTZIdllXWWNyYTY3WlpFRExEVEFxMXlBdk9fel9JTktTMmlKdUZSVWlpak5RcGpRU2dJUU1fczBHZjVRWTE2TG1CM2lRVU1ybWYwMGFiU3BtTUF4QlF1QTFrbWZWWURrUlRleng?oc=5"
-     }
-    ]
-   }
-  ],
-  "tech": [
-   {
-    "category": "tech",
-    "headline": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-    "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more ",
-    "sources": [
-     {
-      "source": "The Verge",
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-    "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-    "sources": [
-     {
-      "source": "TechCrunch",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Here's what we know about China's recent test of a space weapon",
-    "summary": "The test unfolded several hundred miles above Earth in late October.",
-    "sources": [
-     {
-      "source": "Ars Technica",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
-     }
-    ]
-   }
-  ]
- },
- "stats": {
-  "headlines": 374,
-  "feeds": 45,
-  "feedsFailed": 7
- }
+  },
+  "stats": {
+    "headlines": 352,
+    "feeds": 45,
+    "feedsFailed": 8
+  }
 }
