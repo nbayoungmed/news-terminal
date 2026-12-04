@@ -1,13 +1,13 @@
 {
  "date": "2026-12-04",
  "dateLabel": "Friday, 4 December 2026",
- "generatedAt": "2026-12-04T05:17:52.785Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chg7txhhGHuV6A23BSs7S\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-12-04T07:33:08.583Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Nvidia's Jensen Huang admits chips were smuggled to China, as bitcoin sinks to a two-year low on AI encryption fears.",
  "markets": {
-  "summary": "",
+  "summary": "US stocks ended little changed, with the S&P 500 up 0.06% and the Nasdaq up 0.34%, while the FTSE 100 held near its record. Commodities sold off sharply: Brent fell 3.6%, gold 2.9% and silver 5.8%, and sterling slipped 0.6% against the dollar. Cybersecurity names Palo Alto Networks and CrowdStrike were among the S&P's biggest gainers as encryption warnings dominated the day.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -231,12 +231,12 @@
     "symbol": "GC=F",
     "label": "Gold",
     "unit": "$/oz",
-    "price": 3696.89990234375,
+    "price": 3660.5,
     "asOf": "2026-12-04",
-    "d1": -1.9623962957490952,
-    "w1": 1.5743434209818454,
-    "m1": -9.233982265068745,
-    "ytd": -14.839560959681677,
+    "d1": -2.927680532573471,
+    "w1": 0.5742362287881205,
+    "m1": -10.127670022096735,
+    "ytd": -15.678055846344213,
     "spark": [
      4073,
      4113.5,
@@ -259,19 +259,19 @@
      3627.7,
      3679.5,
      3770.8999,
-     3696.8999
+     3660.5
     ]
    },
    {
     "symbol": "SI=F",
     "label": "Silver",
     "unit": "$/oz",
-    "price": 44.415000915527344,
+    "price": 43.23500061035156,
     "asOf": "2026-12-04",
-    "d1": -3.2900705817857876,
-    "w1": 2.8910999233826176,
-    "m1": -14.783189129430003,
-    "ytd": -36.671230480503674,
+    "d1": -5.859422014290787,
+    "w1": 0.157529579876935,
+    "m1": -17.047195901030122,
+    "ytd": -38.353724363629716,
     "spark": [
      52.12,
      52.233,
@@ -294,19 +294,19 @@
      42.798,
      44.237,
      45.926,
-     44.415
+     43.235
     ]
    },
    {
     "symbol": "BZ=F",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "price": 89.33999633789062,
+    "price": 89.5199966430664,
     "asOf": "2026-12-04",
-    "d1": -3.8734732181497824,
-    "w1": -6.391456357370295,
-    "m1": -5.580222210342449,
-    "ytd": 46.82004696497412,
+    "d1": -3.6797995572422937,
+    "w1": -6.202855874793517,
+    "m1": -5.3899872706353875,
+    "ytd": 47.11585684120991,
     "spark": [
      94.62,
      98.29,
@@ -329,19 +329,20 @@
      94.79,
      95.33,
      92.94,
-     89.34
-    ]
+     89.52
+    ],
+    "note": "Fell despite reports of escalating attacks on Gulf energy infrastructure"
    },
    {
     "symbol": "CL=F",
     "label": "WTI crude",
     "unit": "$/bbl",
-    "price": 83.4800033569336,
+    "price": 83.68000030517578,
     "asOf": "2026-12-04",
-    "d1": -1.043145148235083,
-    "w1": 0.48146547552119656,
-    "m1": -5.265546124632199,
-    "ytd": 45.384893798346404,
+    "d1": -0.8060695830440053,
+    "w1": 0.722193621686728,
+    "m1": -5.038586362933888,
+    "ytd": 45.73319918779233,
     "spark": [
      88.12,
      90.52,
@@ -364,19 +365,19 @@
      86.41,
      86.99,
      84.36,
-     83.48
+     83.68
     ]
    },
    {
     "symbol": "HG=F",
     "label": "Copper",
     "unit": "$/lb",
-    "price": 5.576000213623047,
+    "price": 5.517000198364258,
     "asOf": "2026-12-04",
-    "d1": -0.7475937462866455,
-    "w1": 1.069422025329672,
-    "m1": -12.915815712525646,
-    "ytd": -0.9591456433430909,
+    "d1": -1.79778981140403,
+    "w1": 0,
+    "m1": -13.83725904195869,
+    "ytd": -2.0071032642932995,
     "spark": [
      6.403,
      6.249,
@@ -399,19 +400,19 @@
      5.504,
      5.589,
      5.618,
-     5.576
+     5.517
     ]
    },
    {
     "symbol": "NG=F",
     "label": "US natural gas",
     "unit": "$/MMBtu",
-    "price": 3.686000108718872,
+    "price": 3.6570000648498535,
     "asOf": "2026-12-04",
-    "d1": 0.7379117086265565,
-    "w1": 5.585797054632414,
-    "m1": 24.569110203202882,
-    "ytd": 0,
+    "d1": -0.05465578259874042,
+    "w1": 4.75508824936494,
+    "m1": 23.589047925919587,
+    "ytd": -0.786761883170372,
     "spark": [
      2.959,
      2.947,
@@ -434,7 +435,7 @@
      3.485,
      3.552,
      3.659,
-     3.686
+     3.657
     ]
    }
   ],
@@ -442,12 +443,12 @@
    {
     "symbol": "GBPUSD=X",
     "label": "GBP/USD",
-    "price": 1.2956557273864746,
+    "price": 1.2935773134231567,
     "asOf": "2026-12-04",
-    "d1": -0.4664330395732256,
-    "w1": -1.1505419657010165,
-    "m1": -3.8623482827059137,
-    "ytd": -3.791732819313693,
+    "d1": -0.6260988759653326,
+    "w1": -1.3091103951859953,
+    "m1": -4.016566593562971,
+    "ytd": -3.946064407302969,
     "spark": [
      1.3477,
      1.3456,
@@ -470,18 +471,18 @@
      1.3041,
      1.3015,
      1.3017,
-     1.2957
+     1.2936
     ]
    },
    {
     "symbol": "EURUSD=X",
     "label": "EUR/USD",
-    "price": 1.081548810005188,
+    "price": 1.0803803205490112,
     "asOf": "2026-12-04",
-    "d1": -0.26388707809672396,
-    "w1": -1.4276370613498999,
-    "m1": -3.733502536724546,
-    "ytd": -7.93207624293167,
+    "d1": -0.3716405102776899,
+    "w1": -1.5341331951339026,
+    "m1": -3.837507447301226,
+    "ytd": -8.03154507611517,
     "spark": [
      1.1235,
      1.1228,
@@ -504,19 +505,19 @@
      1.0883,
      1.0858,
      1.0844,
-     1.0815
+     1.0804
     ]
    },
    {
     "symbol": "^TNX",
     "label": "US 10Y yield",
     "unit": "%",
-    "price": 5.075999736785889,
+    "price": 5.076000213623047,
     "asOf": "2026-12-03",
-    "d1": -0.00000939395465199907,
-    "w1": 4.702963796670264,
-    "m1": 2.504030535294952,
-    "ytd": 21.931290092462653,
+    "d1": 0,
+    "w1": 4.702973632420127,
+    "m1": 2.5040401644780013,
+    "ytd": 21.931301546633826,
     "spark": [
      4.952,
      4.894,
@@ -693,192 +694,416 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-    "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-    "sources": [
-     {
-      "source": "CNBC",
-      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-      "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-    "summary": "",
+    "headline": "Bitcoin hits two-year low on encryption fears as AI jitters return",
+    "summary": "Bitcoin slid to its lowest in two years after major tech firms urged an urgent move to stronger encryption, with crypto executives describing an 'existential' risk to the token. A WSJ report that OpenAI is trailing its revenue targets also revived AI worries, knocking SoftBank and Asian markets.",
     "sources": [
      {
       "source": "Reuters",
-      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5"
+      "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
+     },
+     {
+      "source": "WSJ",
+      "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
+     },
+     {
+      "source": "BBC Business",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CNBC Finance",
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
      }
     ]
    },
    {
-    "category": "markets",
-    "headline": "India’s Central Bank Surprises With Outsized Rate Hike",
-    "summary": "",
+    "category": "economy",
+    "headline": "India surprises with 50bp rate hike to fight inflation",
+    "summary": "The Reserve Bank of India raised rates by a sharper-than-expected 50 basis points after retail inflation reached 6.09% in October. Indian stocks and the rupee rose while bonds fell.",
     "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+     },
+     {
+      "source": "Reuters",
+      "title": "Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5"
+     },
      {
       "source": "WSJ",
       "title": "India’s Central Bank Surprises With Outsized Rate Hike",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5"
      }
     ]
+   },
+   {
+    "category": "companies",
+    "headline": "Anthropic fast-tracked into the Nasdaq-100",
+    "summary": "Anthropic will join the Nasdaq-100 this month under accelerated rules for newly listed companies, just weeks after its market debut. Its shares hit a new high as cybersecurity fears spiked.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+     },
+     {
+      "source": "Ticker News",
+      "title": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1FmSFp5UjhOY1hzbVFkZ0hLU05HZEk1dDhybXBWdEt0UEdFVldHNzRMWk5kTFNJdEpUQV9oNHdQZUNNREt6NHZPRlk4VXBWNmdNcVQ5NU1COVk0MlU1OTEtVnFDV0ZEQ2lhZE9jbkhjWWVQd3ZiWkdPeXFyaTJGbnhEaWNwdDJRR0NJTw?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5"
+     }
+    ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "US November jobs report — payrolls expected around +86,000 after October's +165,000"
+   },
+   {
+    "when": "Today",
+    "event": "Pakistan's PM visits Tehran amid US–Iran mediation efforts"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-    "sources": [
-     {
-      "source": "CNBC Economy",
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Politico",
-      "title": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
-      "link": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-    "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "category": "political",
+    "headline": "Huang admits chip smuggling as Trump backs probe of Nvidia",
+    "summary": "In a bruising Senate hearing, Nvidia's Jensen Huang acknowledged for the first time that advanced AI chips had been smuggled into China, blaming supply-chain 'leakages', and was pressed on his affair with a suspected Chinese spy. Senator Elizabeth Warren said he lied to Congress and should be referred for prosecution, and President Trump signalled support for a congressional investigation.",
     "sources": [
      {
       "source": "BBC",
-      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+     },
+     {
+      "source": "Politico",
+      "title": "Huang takes the hot seat",
+      "link": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408"
+     },
+     {
+      "source": "DW",
+      "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+      "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Arab News",
+      "title": "Nvidia chief Jensen Huang acknowledges chip smuggling in bruising Senate grilling",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDBwS2RPUWFYTF9QbE5LN1hKaEQ2TDlCbXVPSTZHOXB4b2IzN1VQWFlsb2dIYUp4dGllUzVXSG5tV0wyQXBfV0xIN01ZaUdZUGNHOVFneWlGMlVadEkxR29TUFhXSHFmbGtDVXplZjVuYjVSQmQ2S1dTMGM1cUJoUGFJbWdZZ3EwbUZ2OHFrN3gtUDFtTkppc09NQnVVV2w1bmRjc1JlT0lsbWN3TXh1d1lhYUNfSmVCdDZyRA?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+     },
+     {
+      "source": "BBC Business",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "FT",
+      "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+      "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+     },
+     {
+      "source": "The Verge",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+     },
+     {
+      "source": "TechCrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Trump says Warsh phoned him ahead of Fed meeting",
+    "summary": "President Trump said he discussed the economy and the labour market with Kevin Warsh by phone ahead of the Federal Reserve's meeting. It comes as markets await Friday's November jobs report.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Venezuela's Edmundo González returns from exile",
+    "summary": "Edmundo González, widely recognised as the winner of Venezuela's last presidential election, returned from more than two years in exile in Spain to a hero's welcome. Supporters chanted 'Elections now!' as he arrived.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+     },
+     {
+      "source": "DW",
+      "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+      "link": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
      }
     ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "How 2026 became one of the most extraordinary weather years on record",
-    "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+    "category": "political",
+    "headline": "Russia summons UK and French envoys over 'fake' Burnham–Macron call",
+    "summary": "Moscow summoned the British and French ambassadors over a purported transcript of a call between Andy Burnham and Emmanuel Macron about Ukraine. London and Paris say the call is a fabrication, and senior Russian officials have amplified it.",
     "sources": [
      {
       "source": "BBC",
-      "title": "How 2026 became one of the most extraordinary weather years on record",
-      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss"
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Macron, Burnham and the unlikely phone call",
+      "link": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "France24",
+      "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+      "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
      }
     ]
    },
    {
-    "category": "notable",
-    "headline": "Three pairs of scissors? How to win at Secret Santa gifting",
-    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-    "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue.",
+    "category": "financial",
+    "headline": "Alstom wins £1.7bn train deal to be built in Derby",
+    "summary": "Alstom has been chosen to deliver a new £1.7bn rail fleet, which will be built at its Derby base. The contract secures work at one of Britain's main train factories.",
     "sources": [
      {
       "source": "BBC Politics",
-      "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss"
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Whistleblowers describe 'real mess' behind Kent water outage",
+    "summary": "Whistleblowers say the treatment works behind a major outage that left 24,000 homes in Kent without water is in a 'real mess'. It adds to scrutiny of water firms' infrastructure.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
+      "link": "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "UK: Russell Brand to appeal rape, sexual assault convictions",
-    "summary": "The disgraced comedian was jailed last month for over 10 years after being found guilty of rape and sexual assault.",
+    "category": "political",
+    "headline": "Russian strikes overwhelm Kyiv's air defences",
+    "summary": "A Russian strike on Kyiv killed at least 10 people, including at a shopping centre, as the volume of drones and missiles overwhelmed air defences; power substations around Kyiv and Dnipro were also hit. Germany summoned Russia's ambassador after its embassy was damaged, while Russia says it downed some 918 Ukrainian drones.",
     "sources": [
      {
+      "source": "BBC",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+      "link": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+     },
+     {
       "source": "DW",
-      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
-      "link": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf"
+      "title": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
+      "link": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Arab News",
+      "title": "Ukrainian energy minister: Russia launched 40 attacks on energy targets in three days",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaWpQcHE5TnV1N2l2Z0dwRTA3N3pZWXp6TVUyaHhEeTk4bkU3SV85YTAyUGViV0J5SUNJbXJUbG5UbjNudU5PekpCSy1zMnFKSlFuN3ppY2l3Sl93TTlWVmthX25LcGpfbm81cXhUN3dLcXFjMGt0ZDI2WlU5cFR2SlBaT2FsdHNQdHMxQ0JPeGpvRUZvbUJJdm1RaGhMYTJodGFqc0lOTWlwaDI0cjdvTXE2ZzJocFdvTjNJVHFBZmY?oc=5"
      }
     ]
    },
    {
-    "category": "notable",
-    "headline": "Guatemala unveils discovery of rare intact Maya royal tombs",
-    "summary": "Two Maya royal tombs have been found intact beneath an ancient palace in Guatemala. The discovery offers a rare glimpse into the lives of rulers in a city that archeologists had known little about until now.",
-    "sources": [
-     {
-      "source": "DW",
-      "title": "Guatemala unveils discovery of rare intact Maya royal tombs",
-      "link": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "As missiles and drones hit Europe, what’s next for NATO?",
-    "summary": "Presented by TikTok.",
+    "category": "financial",
+    "headline": "US chip export push threatens Europe's semiconductor firms",
+    "summary": "A bipartisan US congressional push to tighten chip export controls threatens Europe's leading semiconductor companies. Brussels says it is getting little help from the White House.",
     "sources": [
      {
       "source": "Politico Europe",
-      "title": "As missiles and drones hit Europe, what’s next for NATO?",
-      "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress.",
+      "link": "https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Norway ousts Nobel Peace Prize committee chair",
+    "summary": "Norway's lawmakers removed Jørgen Watne Frydnes as chair of the Nobel Peace Prize committee days before the Oslo ceremony, the first such move in its history. Defenders of the prize fear for its independence, while Trump said the ouster proves the award is 'highly political'.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
+      "link": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair"
+     },
+     {
+      "source": "DW",
+      "title": "Norway: Nobel Peace Prize chair set to be replaced",
+      "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "NPR",
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+     },
+     {
+      "source": "Arab News",
+      "title": "Trump says Nobel committee chief’s ouster proves award ‘highly political’",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUxuRmVDMmpDV2ZCeUhlSEllQzVOR3UxMDg3Q3M3bm8wY1dXZnJZOEdPV0Q5MUxwVk5WcFV2ai1GelBQMS0yQ3pnNzZmcWRCaDdkaUE4UHBKYm85TTBMbWJvTUlUR1d1MjlaSXZoWUNYUkF4SUxlRHB5SkxKcmRXVnpkNG9FNWtHWkYyM05UUE9vZDZpN3lRSG5SWTZhNmgwLWhacVgwWHh3bUpJV3c?oc=5"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
-    "summary": "",
+    "category": "political",
+    "headline": "US to deploy 500-strong international force in Gaza within 60 days",
+    "summary": "The US general leading the multinational mission backed by Trump's Board of Peace said the force would deploy within 60 days. Meanwhile, heavy rain has flooded tents and displaced thousands in Gaza for the second time in a month.",
     "sources": [
+     {
+      "source": "France24",
+      "title": "US plans to deploy 500-strong international force in Gaza within 60 days",
+      "link": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
+     },
+     {
+      "source": "BBC",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "DW",
+      "title": "Gaza's embattled population struck by rains, winds",
+      "link": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Arab News",
+      "title": "Palestinian Authority says Israel-held tax funds cannot go to Gaza Board of Peace",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGlFSHp3Yk1vUURHeWxzOW0zMFREQTFkcTRIRGgwUTUzUWRiMkExLXJVZzJvRC1uMXhNVkpzVXhsMlVqUU1YWWVrUHR5S05PMWtiRWY5M2tpckRzcDRFWVBQNzBqakJ0LXFZLWE4MzZfNnVhVmwzQWZDWTBMTUE3MVBIMFg3TXNFVWlnT0VrZE5QaWNSUGN5cVJfNHNCTTZhS1lFR3ZpazUtNFNuWm1KdkdPdXA3VDQ3NS1pU2dwR3E0ZEVM?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Hormuz shutdown squeezes Iraq's economy",
+    "summary": "Iraq's oil exports through the Strait of Hormuz have been almost entirely halted for nine months, hurting its economy and its trade with Iran. The UN chief warned that Middle East shipping disruptions could lead to new conflicts.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Iraq's trade with Iran increasingly under threat",
+      "link": "https://www.france24.com/en/tv-shows/focus/20261203-iraq-s-trade-with-iran-increasingly-under-threat"
+     },
+     {
+      "source": "The National",
+      "title": "UN chief warns Middle East shipping disruptions could lead to new conflicts",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/04/hormuz-shipping-iran-un/"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Syria's navy chief killed during exercise in Saudi Arabia",
+    "summary": "Syria's navy commander was among four officers killed during a joint naval exercise in Saudi Arabia; Syrian officials blamed a Houthi strike, and the Houthis say they attacked two Saudi bases. The Saudi-led coalition separately intercepted a Houthi cruise missile over Riyadh and vowed a firm response.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Arab News",
+      "title": "Syrian officers killed in accident during joint naval exercise in Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnVlOVhXVml2bDBiZW5sLWl2eFFTbGVkZ0I1Z3ozeTU5UTFpYnc4MWVQSE1ONGpsZkYtT3FYNjlPdDhIZVJSYWR3UkgybWdQUTMwMVVHOFMzUnducUktSi1MMTc3QjdweE1KTlBWUXRXS2lmX3VyVFBoWDdubVhob1JiWTJVSTVpa3FhMGlNd0JFUFd6RXpzRGVJVm04eTlWLXVJWHhmNnJUaGNybFJpQXliY3JGbGd0eEc4UW83eElLUQ?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Syria's navy chief dies in Saudi Arabia, Bitcoin slides amid AI fears and flydubai resumes Tel Aviv flights",
+      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/04/syrias-navy-chief-dies-in-saudi-arabia-bitcoin-slides-amid-ai-fears-and-flydubai-resumes-tel-aviv-flights/"
+     },
      {
       "source": "Al Jazeera",
       "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along",
-    "summary": "",
-    "sources": [
+     },
      {
-      "source": "Bloomberg.com",
-      "title": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0Jqelp6SUxGbGZjc09hYjJ4WnV2MXN6NDZrRVhDclR6SFA0WkFuUjUwc2tRelhISnNGOS15dE43QzNjTGdIMXB2WEFQQzNOU3JIa1kxd185Yk1qVnNRbHVUdHdFUjdQOC12UlcxN0V3Xy1WS213UUNDdndnYllHMGNiQ3RZYS1tN1VFdGlHUUE4UVpEX0oxVDR0VGU1dHU1Ykh4bENsbk44RmdFemktVlR6bmwtSEJZVkE?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-    "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
-    "sources": [
+      "source": "Anadolu Ajansı",
+      "title": "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGdVakN1MEdjekRmRlpSQTlrMjZzZzRnZF9HNGZ2enltaDhXQjF1aFFrX3FEM1NFbURXeFpnQ2VnMHQ0MEtNbkN6WFpfYVFod2lmUnRCaEZUOHloRkl4cG9RdV8wQ3ZRX0xOdVJiY01JdFdPNF95NjdxaFJtRndGY2t2c3BsaGFQU28zc2ZjcmtQOEpLdExKOG1Ka2xkbkJ1YjNHeDVXUDByb0RWblExcnJQWFBkMi0xbEpGMDBaTGdtUQ?oc=5"
+     },
      {
-      "source": "Al Jazeera",
-      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
+      "source": "chinadailyhk",
+      "title": "Yemen's Houthis warn against joining Saudi-led military alliances",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hWkljN0FzOTl0NF9IaFRMWHJvS0JxTnAzdnMwWTBfTnY3QzlZUTlhZjVvZ0w1bXdhUUJ0Ymp5MGRPS04xM2JGNHpSRkFfalpXd1ZFT3lUVDA?oc=5"
      }
     ]
    }
@@ -888,37 +1113,107 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Hartlepool nuclear project gains government endorsement",
-    "summary": "",
+    "headline": "NESO chief Fintan Slye resigns over blackout-risk row",
+    "summary": "Fintan Slye has quit as chief executive of the National Energy System Operator with immediate effect, with reports saying ministers had been misinformed about blackout risks; the government backs the board's call for fresh leadership. The regulator will report in January on whether the rules were followed at NESO and other bodies.",
     "sources": [
      {
-      "source": "Planning Geek",
-      "title": "Hartlepool nuclear project gains government endorsement",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90QXo1ZWhkSkx6SElkVGllYjl1bnpmSmxSSDc4bkc1d0NzQjNTRHVtXzZFWHVsQnBYRll1WktxaU1TY1E3ODlrN3cxVm92Ym5ZT05pZlBhWWtYdERDd0o1X2Z0ZVFTejFqREIwVU1lNWo?oc=5"
+      "source": "BBC",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Watchdog will pass judgment on UK grid in January after energy boss quits",
+      "link": "https://www.politico.eu/article/watchdog-will-pass-judgment-on-uk-grid-in-january-after-energy-boss-quits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "Utility Week",
+      "title": "Fintan Slye resigns as NESO chief executive",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00LW0xeTllTnQ2TmNzUnNkWFBYeVJUR3kzbGZWRlBCR1JQczNnYzhwZ3pUX3R2b1BmRG5EYWs5alpzeXdHQ3NVcjBVMzRVVWhUTjBoZENPZU1rMjJoNUxzX1ZBZVFsOVlZWHZ0RzJwWGV0MzlrS1YyNUxB0gGGAUFVX3lxTFByOEliNXl0OGFxb1pPZkRtWnZXMWNjclN3VFRMX3g3SG10ZnBhNERhS2dCTWdweG1TVV9aTElIYzlIQnVDN2hWQWkwUHNaeThwclpPN19pek1iT2xmOUJfUk8yXy1sRFRfaWVUMXhBdUpZT3MwVmhEU21wOVFmSEF6OHZqSFB3?oc=5"
+     },
+     {
+      "source": "UK Parliament",
+      "title": "NESO chief resignation: Energy Committee Chair reacts",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3lEMGhhNEJHbzlaWU13QTZxSDVIdnpyMVVBYnUzX09sdEJqRktCYWh2VmZfSkhFQ3BMejBoOU9WMVJRMjlvSzZhRm9PLUhVY3RFVnQyLW4xRXg1N2hhUXF4TVlsX3hJU2dPNGxWRVZmUkhtbVNobE5vSlJuV19qVVVWRVdHNTRWX2pqdklVNW9MWHdsRVF6UXA3ZzJLcVRrTGZtTEpRTmw0dU9FcDlZeTBvRFN3aGxmS0YtQzdwMXdoQURxYVYzU25kd1RzNVlYcGRxTF96Q0xsamoxTU9jZG8zcFBfdw?oc=5"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Boss of Great Britain’s grid operator quits amid concern over power blackouts",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkdFd0pIdEREUkR0LTZxQXgyMkU4X3lPZFoxTjEwYTFocGZvS1NWOTN1aDNuXzEwVE11ZUlQcGNHSUUweUczdldmMXM2WC1wdzVLbDBtZ0ZlVU5aVWUzemFLdFhhRVdZQkJLUEViSkJCSE9ZNDdsMl80ZWxicHBiOEtfRlUxdUt4b0VSdjRucDhLOHU4SVo5RG9kajhVVTdZaERUM3lfXzVWa2prXy1CUQ?oc=5"
+     },
+     {
+      "source": "reNEWS",
+      "title": "Fintan Slye steps down as NESO chief",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXR5WFpRdlNBMEhjRGxzWGZuc2ZRa0lXMnF2TWsxT0ZLd05selZyNlI1Q1F2Ny0wemExbTA0WlBHN2QzbWY1VmJXZF80MFZfV2R4MExPV3VIV3JycGxNcVpWSXliY0ZtUUxDZ0VlMzFVcHFPbWVGVGxaaVhVLTliRlU3cFU?oc=5"
+     },
+     {
+      "source": "Transport + Energy",
+      "title": "Finta Slye resigns as CEO of NESO",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM18ydXM0OU5fQ1FxMWJDQWdDME1MbTRQMHFMc1JpZGwzdHhiWE9fMEQ1dzRLcm96S0hsOXhYTTNEMGR0blVSUkRsdHF6bFZYT0dkS2dVN19QV2Vxa0RSMUxRNGtwR3ItWW1qMUVIQ2VqRFRrT1d4c3F4N01fYU1JN01oZw?oc=5"
+     },
+     {
+      "source": "The Times",
+      "title": "Grid boss ousted after ministers misinformed over blackout risks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVRhZTIwZ0xCeVJnUGhBTDlxNld6eTNJMzJqTVN0WnpOQWZHM0xiaTQ0OXpiX0hNcmk1UTBHQTc5TUk1WmZqdGJzWlNLUmNiamZNWS1yS2JseTFWRW1OaTgzRi1WV3RVbDRSc3hKSzUyYktXalZTaGxTR3liNVc3U2lOeFBuaXZZM3hVYjh3R2YxTjN6b3RIb05XaGNGUURVY1gtUUo2ZDBBX3c2UkFJQlh1Yw?oc=5"
+     },
+     {
+      "source": "theenergyst.com",
+      "title": "NESO’s CEO resigns with immediate effect",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xVFpjTlJISkVmMEExV3FpeTN0NFBaODNWYzdHVGZSN2laLTFKMEtaR2JpbF83YllucjZvaVozS3FHMzQ0RHpn?oc=5"
+     },
+     {
+      "source": "The Telegraph",
+      "title": "Boss of Britain’s grid operator pushed out after ministers misled on blackout risks",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQci1pUEk0SkJQRzM0R1ltRFBndWtWTkF6YmZpdmUwMnl1aUExN1lhLU5mSDk3aHp1RGk3RWZhQlE5MGdCLUdhcTM3Z2k3UE8xMzdWSHI2S3p1MlRmeDh2a3JKa2podG9XaVV0VnVmLWJxS1pWQmVyYVJnS0xKREttdDlnR2hBeWpZcHBoakRiVnFhazFBV3NGMkNB?oc=5"
+     },
+     {
+      "source": "The Independent",
+      "title": "Boss of UK’s grid operator resigns after mounting pressure over power supply warnings",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnlldWRMTFNjN2pNMkU2R0J3RUN0OG5Ic08yd2dQcl9WVkI5OXBFZWUwQThXdzZCaTBJbmRhNXZWNFhmUHJUOWloXzQxTFhQRmswdmh2MmdhVkVQZ2NsTzNyZXIzMUZ0aU9YaHVOMVJRd2tITFZXYzEzU043VUhLeUJzMUxQMXpfLVZXWTI5N2NERlg4Z3o0OGYwQUJZUQ?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "U.S. Offshore Wind Gets a Reprieve in Newly-Passed Permitting Reform Bill",
-    "summary": "",
+    "headline": "National Wealth Fund lends £1.2bn to National Grid",
+    "summary": "The National Wealth Fund is lending £1.2bn to National Grid as part of a £3.2bn package to accelerate UK electricity network upgrades. The money supports ASTI transmission projects.",
     "sources": [
      {
-      "source": "The Maritime Executive",
-      "title": "U.S. Offshore Wind Gets a Reprieve in Newly-Passed Permitting Reform Bill",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHB2dE9MNWw4SndzU2Z6SUctRmRUQWZnQnU5cEZwNFUxTGd5R1RVdlNXekhXTk01bldKN1Vha292RlBZQVJuY21FcUFRRDRwUWNqZXZVOWs2T0tNRzh1bFJzSE14RjBSQ1B4eXVuVWJ0d1BjS3JBMi1fWmw3UDFabDRTU1AzcjFRRWNTT3J3RjQ0V21WbXlTdmlIM2VwM2VlNzBnNUZaMi1WdHZObjN6Ug?oc=5"
+      "source": "Utility Week",
+      "title": "National Wealth Fund loans £1.2bn to National Grid to fund ASTI projects",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JmWC1rWFY2cldlM0VMWXgzdlhSVXFHTjFNcE9JeWJ3SVE4bDh2ZU5mR3NNSC0ybUl1SFNIOXdPTW5Vem5OUThqWFBSVUJZR0dnaUQ5QkxyMktyTUFDVExmbEtja05RZllSVU85elRqNmxaelFQOGJEc0ZkX1c3aG5WUnR2Ul9iQnVuU29kRmNTa1hTWi1CVENUY09OU1XSAasBQVVfeXFMT3IzNE02RzljUTBFNjFtNDN3Vk5nUXd6VlR2empwaXMtemFNM0hfZmd6X3FnZlAyeVNXb1RwOGE0SkZSYXlYOXI5OXJfTnlnVUxILXQ0cWJwZ0ItQ2NzSWNWNUdiUDlzZ0hIZi1jdzZPdEZ2RWktYUJkZl9PVE8talhoZEViLXd6MmJmQWdJSktpVWFaZm5jb2l1OVhBSHVoVl9ETGlodktsYmFJ?oc=5"
+     },
+     {
+      "source": "edie",
+      "title": "National Grid secures £3.2bn to accelerate UK electricity network upgrades",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFlVQW9ua2MwSzVxZi0zRG9wRDRlRTlpRVBsZ21pWGU3enFKSE9jalV6LWNvbW02Xzc0SEk2aHRoM25DVzRCdjdNLXdWeHVTbTV0Nm1veHZWOUE2aWRDZFlTRjJZT2VHT05DNlBFLTRpRVhlODFUd1lJRzdHbXpvVlo2eGVGR2lsMkZqbmRTVGk3OU5tOWFhdmd2SdIBpwFBVV95cUxQVjJWUUpNSUw0TG9yUlJZX0lZMkdJQTRwSlFfcUVCanBRUXJvT1pzZC1YV2J2WlJNZ2xWeEJpUUpKVTJOUGJsZDB6Tl9QU18wdkNxOW5YYjdYWVB2YTQxQWxWdF84ckJzTThwSnhfRk80OE1QQ1Z3RHZNbl9xYk54RXh4eHFBdHkyLTQ2VlE5Y2FoaXhNODVUeXgwajY1WUpLLU1jRXg5aw?oc=5"
+     },
+     {
+      "source": "New Civil Engineer",
+      "title": "National Wealth Fund invests £1.2bn in National Grid £3.2bn energy security package",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbG9BcnFhWE1nQVhVN2tjS2g4emZjR0ZyR21iUW95b09zbDRycm80MThGNkgzOEdibDU5VEV2RkY0eFFndHNyeU5hSmQzY0J2ODNPNW5TTXFjajhjX291X2dmNnA1TUJIamJEbkZiUFRjS01QRGptMGR6UDNmODVSRmp0bnhwWjZEMzB5dWc1TTlvTUhrZEw5REc5cUV5TzdVWU04TUxVOWI0azNuRXE0TkxyOGM2WEhkZlh5ZDROb0tnYUlMWGE5OGgzR1NCZWplZnYyeXQzSQ?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "UK endorses X-energy/Centrica 12-unit HTGR project",
-    "summary": "",
+    "headline": "Rosebank decision slips to 2027 as North Sea licence ban reaches Parliament",
+    "summary": "The government has pushed its decision on the Rosebank oilfield into next year amid Labour splits over climate, jobs and energy security. Its bill to permanently ban new North Sea oil and gas licences reached Parliament, with a small concession for existing producers.",
     "sources": [
      {
-      "source": "World Nuclear News",
-      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmxQdHlWU0pQTHZNZ0dDRkhibldrbENJYXRmUHJ1Rk9oblZ5MnBINHhrR28ybkwzcXFEazBXMmNVeTJZdGwtRmg5cGF0U0xNeVl6V08tTTZVRDVIZXVFZmhIY0d2cHZXblktT0ZDOGMwN2pIOFJEcHhQQXRzV3lFdDZuYnVTWnczdE1NbGdJemlwUnVU?oc=5"
+      "source": "BBC Politics",
+      "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Britain Moves to Ban New North Sea Oil Licenses",
+      "link": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html"
      }
     ]
    }
@@ -926,37 +1221,52 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
-    "summary": "",
+    "headline": "OpenAI trails its year-end revenue targets",
+    "summary": "OpenAI is falling behind internal fourth-quarter revenue targets, according to a WSJ report. The news revived AI worries and sent SoftBank shares lower.",
     "sources": [
      {
+      "source": "WSJ",
+      "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5"
+     },
+     {
       "source": "Bloomberg.com",
-      "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+      "title": "OpenAI Is Falling Behind Internal Revenue Target, Report Says",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5"
+     },
+     {
+      "source": "Investor's Business Daily",
+      "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-    "summary": "",
+    "headline": "Cognition and Baseten raise at soaring valuations",
+    "summary": "Cognition reached a $78bn valuation, up from $48bn three months ago, while inference start-up Baseten raised $3bn at a $30bn valuation. Both rounds show investor appetite for AI tools and infrastructure remains strong.",
     "sources": [
      {
-      "source": "Bloomberg.com",
-      "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5"
+      "source": "TechCrunch",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
-    "summary": "",
+    "headline": "OpenAI reverses Cursor cutoff after SpaceX deal",
+    "summary": "OpenAI has decided not to cut off Cursor after all, following a new deal with SpaceX. The reversal comes despite the long, rocky history between the two companies' leaders.",
     "sources": [
      {
-      "source": "Ticker News",
-      "title": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1FmSFp5UjhOY1hzbVFkZ0hLU05HZEk1dDhybXBWdEt0UEdFVldHNzRMWk5kTFNJdEpUQV9oNHdQZUNNREt6NHZPRlk4VXBWNmdNcVQ5NU1COVk0MlU1OTEtVnFDV0ZEQ2lhZE9jbkhjWWVQd3ZiWkdPeXFyaTJGbnhEaWNwdDJRR0NJTw?oc=5"
+      "source": "TechCrunch AI",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
      }
     ]
    }
@@ -964,44 +1274,59 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "T. Rowe Price raises $880M for late-stage startups",
-    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "headline": "Tesla and SpaceX not close to merging, chair says",
+    "summary": "Tesla board chair Robyn Denholm said the companies are not close to a merger deal and 'cannot guarantee that we will'. Shareholders at the annual meeting focused instead on robotaxis and humanoid robots.",
     "sources": [
      {
       "source": "TechCrunch",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e",
-    "sources": [
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+     },
      {
       "source": "The Verge",
       "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
       "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Inference startup Baseten raises $3B at $30B valuation",
-    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "headline": "Amazon signs record launch contract with Blue Origin",
+    "summary": "Amazon has signed the largest launch contract in history, making Blue Origin the lead launch provider for its Amazon Leo satellite network. Blue Origin replaces United Launch Alliance in that role.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+      "source": "Ars Technica",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Families sue Microsoft over data centre noise",
+    "summary": "Families in New Jersey are suing Microsoft over a linked data centre's round-the-clock noise and high-pitched squealing. It adds to community pushback against data centre expansion.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+     },
+     {
+      "source": "OilPrice",
+      "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
+      "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 351,
+  "headlines": 353,
   "feeds": 45,
   "feedsFailed": 8
  }
