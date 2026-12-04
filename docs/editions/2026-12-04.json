@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-04",
+ "dateLabel": "Friday, 4 December 2026",
+ "generatedAt": "2026-12-04T05:17:52.785Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chg7txhhGHuV6A23BSs7S\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7405.97998046875,
+    "asOf": "2026-12-03",
+    "d1": 0.06377582996982409,
+    "w1": 3.107434753516457,
+    "m1": -2.1527502350148517,
+    "ytd": 8.187568190325761,
+    "spark": [
+     7568.9199,
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.65999984741211,
+    "asOf": "2026-12-03",
+    "d1": 0.46931103677271657,
+    "w1": 3.476480572702427,
+    "m1": -3.9516840127323336,
+    "ytd": 8.987664343090005,
+    "spark": [
+     57.95,
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24773.01953125,
+    "asOf": "2026-12-03",
+    "d1": 0.3402719121686625,
+    "w1": 5.033616458525348,
+    "m1": -2.3608308522194235,
+    "ytd": 6.587341623655798,
+    "spark": [
+     25372.0098,
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 51156.87109375,
+    "asOf": "2026-12-03",
+    "d1": -0.195970484093964,
+    "w1": 1.9407426031392168,
+    "m1": -1.2162339523586827,
+    "ytd": 6.436475929117548,
+    "spark": [
+     51786.7188,
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10926.5,
+    "asOf": "2026-12-03",
+    "d1": 0.02197334984880583,
+    "w1": 2.9898315737326193,
+    "m1": 0.8984948374083707,
+    "ytd": 10.019731057408075,
+    "spark": [
+     10829.2002,
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6221.009765625,
+    "asOf": "2026-12-03",
+    "d1": 0.1677766868711519,
+    "w1": 3.4294004929945867,
+    "m1": -0.7134099023283195,
+    "ytd": 7.328733813345998,
+    "spark": [
+     6265.71,
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10223.76,
+    "asOf": "2026-12-03",
+    "d1": 0.1490908592217824,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3696.89990234375,
+    "asOf": "2026-12-04",
+    "d1": -1.9623962957490952,
+    "w1": 1.5743434209818454,
+    "m1": -9.233982265068745,
+    "ytd": -14.839560959681677,
+    "spark": [
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3696.8999
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 44.415000915527344,
+    "asOf": "2026-12-04",
+    "d1": -3.2900705817857876,
+    "w1": 2.8910999233826176,
+    "m1": -14.783189129430003,
+    "ytd": -36.671230480503674,
+    "spark": [
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     44.415
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 89.33999633789062,
+    "asOf": "2026-12-04",
+    "d1": -3.8734732181497824,
+    "w1": -6.391456357370295,
+    "m1": -5.580222210342449,
+    "ytd": 46.82004696497412,
+    "spark": [
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     89.34
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 83.4800033569336,
+    "asOf": "2026-12-04",
+    "d1": -1.043145148235083,
+    "w1": 0.48146547552119656,
+    "m1": -5.265546124632199,
+    "ytd": 45.384893798346404,
+    "spark": [
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.48
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.576000213623047,
+    "asOf": "2026-12-04",
+    "d1": -0.7475937462866455,
+    "w1": 1.069422025329672,
+    "m1": -12.915815712525646,
+    "ytd": -0.9591456433430909,
+    "spark": [
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.576
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.686000108718872,
+    "asOf": "2026-12-04",
+    "d1": 0.7379117086265565,
+    "w1": 5.585797054632414,
+    "m1": 24.569110203202882,
+    "ytd": 0,
+    "spark": [
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.686
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2956557273864746,
+    "asOf": "2026-12-04",
+    "d1": -0.4664330395732256,
+    "w1": -1.1505419657010165,
+    "m1": -3.8623482827059137,
+    "ytd": -3.791732819313693,
+    "spark": [
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2957
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.081548810005188,
+    "asOf": "2026-12-04",
+    "d1": -0.26388707809672396,
+    "w1": -1.4276370613498999,
+    "m1": -3.733502536724546,
+    "ytd": -7.93207624293167,
+    "spark": [
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0815
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.075999736785889,
+    "asOf": "2026-12-03",
+    "d1": -0.00000939395465199907,
+    "w1": 4.702963796670264,
+    "m1": 2.504030535294952,
+    "ytd": 21.931290092462653,
+    "spark": [
+     4.952,
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "BIIB",
+      "name": "Biogen",
+      "price": 308.25,
+      "d1": 18.708360611545416,
+      "shariah": true
+     },
+     {
+      "ticker": "FFIV",
+      "name": "F5, Inc.",
+      "price": 391.9,
+      "d1": 18.141806342698644,
+      "shariah": true
+     },
+     {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "price": 461.91,
+      "d1": 14.170250630283268,
+      "shariah": true
+     },
+     {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "price": 271.62,
+      "d1": 13.529780564263325,
+      "shariah": true
+     },
+     {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 101.12,
+      "d1": 12.268235816587113,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "DXCM",
+      "name": "Dexcom",
+      "price": 71.54,
+      "d1": -15.924315430720409,
+      "shariah": true
+     },
+     {
+      "ticker": "HRL",
+      "name": "Hormel Foods",
+      "price": 19.51,
+      "d1": -11.59945627548708,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 97.38,
+      "d1": -9.916743755781683,
+      "shariah": false
+     },
+     {
+      "ticker": "CPRT",
+      "name": "Copart",
+      "price": 27.77,
+      "d1": -6.372218476062039,
+      "shariah": true
+     },
+     {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "price": 45.2,
+      "d1": -5.872553102873803,
+      "shariah": false
+     }
+    ],
+    "coverage": 501
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "ABDN",
+      "name": "Aberdeen Group",
+      "price": 234.4,
+      "d1": 4.270462633451954
+     },
+     {
+      "ticker": "DGE",
+      "name": "Diageo",
+      "price": 1997.5,
+      "d1": 3.7123572170301142
+     },
+     {
+      "ticker": "AAF",
+      "name": "Airtel Africa",
+      "price": 281.2,
+      "d1": 3.687315634218289
+     },
+     {
+      "ticker": "BAB",
+      "name": "Babcock International",
+      "price": 1150.5,
+      "d1": 2.999104744852283
+     },
+     {
+      "ticker": "WEIR",
+      "name": "Weir",
+      "price": 2280,
+      "d1": 2.9810298102981028
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "HWDN",
+      "name": "Howdens Joinery",
+      "price": 771,
+      "d1": -3.685196752029981
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 284,
+      "d1": -2.0689655172413794
+     },
+     {
+      "ticker": "WTB",
+      "name": "Whitbread",
+      "price": 2732,
+      "d1": -1.4074341392998917
+     },
+     {
+      "ticker": "SGE",
+      "name": "Sage Group",
+      "price": 1133,
+      "d1": -1.0048055919615553
+     },
+     {
+      "ticker": "SPX",
+      "name": "Spirax Group",
+      "price": 7680,
+      "d1": -0.903225806451613
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+    "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "India’s Central Bank Surprises With Outsized Rate Hike",
+    "summary": "",
+    "sources": [
+     {
+      "source": "WSJ",
+      "title": "India’s Central Bank Surprises With Outsized Rate Hike",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Politico",
+      "title": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
+      "link": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+    "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "How 2026 became one of the most extraordinary weather years on record",
+    "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Three pairs of scissors? How to win at Secret Santa gifting",
+    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
+    "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "UK: Russell Brand to appeal rape, sexual assault convictions",
+    "summary": "The disgraced comedian was jailed last month for over 10 years after being found guilty of rape and sexual assault.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+      "link": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Guatemala unveils discovery of rare intact Maya royal tombs",
+    "summary": "Two Maya royal tombs have been found intact beneath an ancient palace in Guatemala. The discovery offers a rare glimpse into the lives of rulers in a city that archeologists had known little about until now.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Guatemala unveils discovery of rare intact Maya royal tombs",
+      "link": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "As missiles and drones hit Europe, what’s next for NATO?",
+    "summary": "Presented by TikTok.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "As missiles and drones hit Europe, what’s next for NATO?",
+      "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Bloomberg.com",
+      "title": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0Jqelp6SUxGbGZjc09hYjJ4WnV2MXN6NDZrRVhDclR6SFA0WkFuUjUwc2tRelhISnNGOS15dE43QzNjTGdIMXB2WEFQQzNOU3JIa1kxd185Yk1qVnNRbHVUdHdFUjdQOC12UlcxN0V3Xy1WS213UUNDdndnYllHMGNiQ3RZYS1tN1VFdGlHUUE4UVpEX0oxVDR0VGU1dHU1Ykh4bENsbk44RmdFemktVlR6bmwtSEJZVkE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+    "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Hartlepool nuclear project gains government endorsement",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Planning Geek",
+      "title": "Hartlepool nuclear project gains government endorsement",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90QXo1ZWhkSkx6SElkVGllYjl1bnpmSmxSSDc4bkc1d0NzQjNTRHVtXzZFWHVsQnBYRll1WktxaU1TY1E3ODlrN3cxVm92Ym5ZT05pZlBhWWtYdERDd0o1X2Z0ZVFTejFqREIwVU1lNWo?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "U.S. Offshore Wind Gets a Reprieve in Newly-Passed Permitting Reform Bill",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Maritime Executive",
+      "title": "U.S. Offshore Wind Gets a Reprieve in Newly-Passed Permitting Reform Bill",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHB2dE9MNWw4SndzU2Z6SUctRmRUQWZnQnU5cEZwNFUxTGd5R1RVdlNXekhXTk01bldKN1Vha292RlBZQVJuY21FcUFRRDRwUWNqZXZVOWs2T0tNRzh1bFJzSE14RjBSQ1B4eXVuVWJ0d1BjS3JBMi1fWmw3UDFabDRTU1AzcjFRRWNTT3J3RjQ0V21WbXlTdmlIM2VwM2VlNzBnNUZaMi1WdHZObjN6Ug?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "UK endorses X-energy/Centrica 12-unit HTGR project",
+    "summary": "",
+    "sources": [
+     {
+      "source": "World Nuclear News",
+      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmxQdHlWU0pQTHZNZ0dDRkhibldrbENJYXRmUHJ1Rk9oblZ5MnBINHhrR28ybkwzcXFEazBXMmNVeTJZdGwtRmg5cGF0U0xNeVl6V08tTTZVRDVIZXVFZmhIY0d2cHZXblktT0ZDOGMwN2pIOFJEcHhQQXRzV3lFdDZuYnVTWnczdE1NbGdJemlwUnVU?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Bloomberg.com",
+      "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Bloomberg.com",
+      "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Ticker News",
+      "title": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1FmSFp5UjhOY1hzbVFkZ0hLU05HZEk1dDhybXBWdEt0UEdFVldHNzRMWk5kTFNJdEpUQV9oNHdQZUNNREt6NHZPRlk4VXBWNmdNcVQ5NU1COVk0MlU1OTEtVnFDV0ZEQ2lhZE9jbkhjWWVQd3ZiWkdPeXFyaTJGbnhEaWNwdDJRR0NJTw?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "T. Rowe Price raises $880M for late-stage startups",
+    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Inference startup Baseten raises $3B at $30B valuation",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 351,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
