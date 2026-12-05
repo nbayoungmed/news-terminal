@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-05",
+ "dateLabel": "Saturday, 5 December 2026",
+ "generatedAt": "2026-12-05T08:54:13.467Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChiJCdJJs2uDXMzUBE5ra\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7297.06982421875,
+    "asOf": "2026-12-04",
+    "d1": -1.470570492186325,
+    "w1": -0.005761023896539773,
+    "m1": -5.092595121112307,
+    "ytd": 6.596593736304872,
+    "spark": [
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.400001525878906,
+    "asOf": "2026-12-04",
+    "d1": -2.2637411516122854,
+    "w1": -0.42101324865352646,
+    "m1": -7.262186042643061,
+    "ytd": 6.520465735174408,
+    "spark": [
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24186.779296875,
+    "asOf": "2026-12-04",
+    "d1": -2.366446422227559,
+    "w1": 0.23738285863776706,
+    "m1": -6.02152538499956,
+    "ytd": 4.065009291255329,
+    "spark": [
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50760.7890625,
+    "asOf": "2026-12-04",
+    "d1": -0.7742499155668467,
+    "w1": -0.027872693415374294,
+    "m1": -4.864169242531408,
+    "ytd": 5.612391604104029,
+    "spark": [
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10976.2998046875,
+    "asOf": "2026-12-04",
+    "d1": 0.4557708752802819,
+    "w1": 2.593748878994988,
+    "m1": 1.7954650121790685,
+    "ytd": 10.521168948629436,
+    "spark": [
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6201.5400390625,
+    "asOf": "2026-12-04",
+    "d1": -0.31296730428044833,
+    "w1": 1.8449031095492612,
+    "m1": -0.4814219247881673,
+    "ytd": 6.992829968412032,
+    "spark": [
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10223.76,
+    "asOf": "2026-12-03",
+    "d1": 0.14948327374247167,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3783.300048828125,
+    "asOf": "2026-12-04",
+    "d1": 0.3288378584822117,
+    "w1": 3.948234622380952,
+    "m1": -7.112692147603118,
+    "ytd": -12.849278668540261,
+    "spark": [
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 45.68299865722656,
+    "asOf": "2026-12-04",
+    "d1": -0.5291121313871948,
+    "w1": 5.828523758900032,
+    "m1": -12.350346136941926,
+    "ytd": -34.863266164842955,
+    "spark": [
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 91.62999725341797,
+    "asOf": "2026-12-04",
+    "d1": -1.4095170578612477,
+    "w1": -3.9920422155556508,
+    "m1": -3.1600141686447696,
+    "ytd": 50.5834010700712,
+    "spark": [
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 83.1500015258789,
+    "asOf": "2026-12-04",
+    "d1": -1.4343279702681522,
+    "w1": 0.08425576947694936,
+    "m1": -5.640037523598352,
+    "ytd": 44.81017794746161,
+    "spark": [
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.578000068664551,
+    "asOf": "2026-12-04",
+    "d1": -0.7119964691303535,
+    "w1": 1.1056709825455309,
+    "m1": -12.884582617419756,
+    "ytd": -0.9236242401307838,
+    "spark": [
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.5840001106262207,
+    "asOf": "2026-12-04",
+    "d1": -2.0497351983370256,
+    "w1": 2.663998145102055,
+    "m1": 21.12199988622946,
+    "ytd": -2.7672272133519575,
+    "spark": [
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2965795993804932,
+    "asOf": "2026-12-04",
+    "d1": -0.3954602703137573,
+    "w1": -1.0800570027811092,
+    "m1": -3.7937969830705707,
+    "ytd": -3.723131167067242,
+    "spark": [
+     1.3477,
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0813149213790894,
+    "asOf": "2026-12-04",
+    "d1": -0.28545535334045535,
+    "w1": -1.448953671682915,
+    "m1": -3.7543204957687655,
+    "ytd": -7.951986246064299,
+    "spark": [
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.021999835968018,
+    "asOf": "2026-12-04",
+    "d1": -1.0638371824749386,
+    "w1": 1.7423008089036396,
+    "m1": 2.6154430152320924,
+    "ytd": 20.634151023705094,
+    "spark": [
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "price": 178.25,
+      "d1": 8.3059910074128,
+      "shariah": true
+     },
+     {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "price": 108.82,
+      "d1": 7.275236593059932,
+      "shariah": false
+     },
+     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "price": 673.89,
+      "d1": 5.8826302144708835,
+      "shariah": true
+     },
+     {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "price": 11.98,
+      "d1": 5.830388692579507,
+      "shariah": false
+     },
+     {
+      "ticker": "COO",
+      "name": "Cooper Companies (The)",
+      "price": 61.06,
+      "d1": 5.676704742125304,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 244.3,
+      "d1": -9.531921196859727,
+      "shariah": true
+     },
+     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 97.52,
+      "d1": -9.443773795152755,
+      "shariah": true
+     },
+     {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "price": 1339.74,
+      "d1": -8.116782914634893,
+      "shariah": true
+     },
+     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 451.14,
+      "d1": -8.011336989988381,
+      "shariah": true
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "d1": -7.81794931411299,
+      "shariah": true
+     }
+    ],
+    "coverage": 501
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 418.3,
+      "d1": 4.627313656828414
+     },
+     {
+      "ticker": "REL",
+      "name": "RELX",
+      "price": 3241,
+      "d1": 4.582123265569538
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3247,
+      "d1": 3.5395408163265305
+     },
+     {
+      "ticker": "SGE",
+      "name": "Sage Group",
+      "price": 1162.5,
+      "d1": 2.6943462897526502
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3679,
+      "d1": 2.536231884057971
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 568,
+      "d1": -2.9888983774551665
+     },
+     {
+      "ticker": "MTLN",
+      "name": "Metlen Energy & Metals",
+      "price": 41.54,
+      "d1": -2.6254102203469234
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 432,
+      "d1": -2.4830699774266365
+     },
+     {
+      "ticker": "HLMA",
+      "name": "Halma plc",
+      "price": 3632,
+      "d1": -2.4704618689581093
+     },
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 1169.5,
+      "d1": -2.2565816966151275
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Investor Focus: UK Housebuilder Stocks Crash, House and Oil Prices in 2027, and Remembering Warren Buffett",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Morningstar",
+      "title": "Investor Focus: UK Housebuilder Stocks Crash, House and Oil Prices in 2027, and Remembering Warren Buffett",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1Znam9rMTVaTkU4Z0NRc3FtMlVrZ3dfQzRaNkU5RWpXTlJYZWl1S1dXNmE4SXJGQ0lNdUNIXzVDOGxSY0NXQ0o0QTNURHB1eTJHVVpyY0p6blFuRVFkMDJMQmlXNkp6TjgyNzFWdVZnM3cxTGFFTDRPSTRhd1JRWlRraDdLbXlrLXVlb21lZ0RCdExjMHlycHJWb1NhM0t6Q0F2bDk0a2xMUXJIN3FoamtUTWtUaXBBZVhTazB3Vy0xWHRIWkRpei1ZOG9IV1l0RHJZ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "View from the markets: Who is right about semiconductors – the markets or the analysts?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BNP Paribas Asset Management",
+      "title": "View from the markets: Who is right about semiconductors – the markets or the analysts?",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhZMnVGQzJuVFpzWkFnenJja1NhM1lsdDhsNjdzVlAyNkhaS2tsMUttVnY5WWZRYU5zRXlKUW02MHpTUUN2SXFGX1RDYl9yVTlWcFNrSFdJbC1QdW1xZDVURHE2MDNyeFVheHAyMndsUjQ3ckJNVTFoLUhXQTEzUVg2OFpYbFZaa3Iyd1NTanFkaDRscDUyX1pITXItWXFLZmd3NTQ4dGZqTFZTNHBIQVJubHNrZ0NjMjB2NnZmeW0ta1RjX09iRHUtNExsdVk?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "After the European Central Bank, Christine Lagarde to head the World Economic Forum",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Tomorrow's Affairs",
+      "title": "After the European Central Bank, Christine Lagarde to head the World Economic Forum",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWF1R09VenN1UmJJcHBSdHVZRDhpVzRXT3Q4WDlkLW41cDcxWFFOMFZqb0xUQkh1WF9BMC1Vdks5THhOTlp0c3gtcF9lcXhCSExsU0NSZ1N0T3ZEaFFya1NXTjNxR0pncFppWXFyNzRyZjFheEV1TWFKZ1hZZ0RMa0VndjUzX3lOM0tZcGlpX1N2YmVxR1RzZTNpaWJFbVRpWndEYldrU2tjQTJkLVdoNA?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Meet the face behind a viral AI chatbot",
+    "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Meet the face behind a viral AI chatbot",
+      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House pr",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+    "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Mayor Luke Campbell quits Reform UK",
+    "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Mayor Luke Campbell quits Reform UK",
+      "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+    "summary": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Smartphone-based training could help prevent migraines, Norwegian study finds",
+    "summary": "Ten minutes of daily exercises using a smartphone app and two wireless sensors could reduce migraine frequency, according to researchers in Norway, who say the findings could make an established treatment more accessible",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Smartphone-based training could help prevent migraines, Norwegian study finds",
+      "link": "https://www.euronews.com/2026/12/05/smartphone-based-training-could-help-prevent-migraines-norwegian-study-finds"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Attack on Canadian-operated mining project in Pakistan kills five",
+    "summary": "Pakistan's resource-rich Balochistan province has long faced a separatist insurgency, with militants accusing Islamabad of exploiting natural resources at the expense of local communities.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Attack on Canadian-operated mining project in Pakistan kills five",
+      "link": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+    "summary": "Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia's war on Ukraine. Ralph Siegel, who co-wrote the song that gave Germany its first Eurovision win, has died. Follow DW.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+      "link": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+    "summary": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+    "summary": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
+    "summary": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "French-Irish interconnector reaches milestone as converter station goes online",
+    "summary": "",
+    "sources": [
+     {
+      "source": "pv magazine Global",
+      "title": "French-Irish interconnector reaches milestone as converter station goes online",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjdkLTBvQjg0MGJ2TzF1WlFENmlJNUxicGRSRUNsRzBpeFdpcXBCOGx4N2duNVZUdGdEMHRzU2VTWkJsU2xWR2hmaE1QOVZjN1RrbWlKX3FBMDhKV0JvQ2hSVlVidU52U2tzWE16UlBvZVFRNjFPMXpBdEVwNU9EQmp2M1hmQ0xDVUtNZE1IYjd4TnQwaE1LVEdSaDBMNm45SEF4Umo2RVdQQUgwS0E4ckVTTkxhZlRTNkE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Why are nuclear-powered ballistic-missile submarines difficult for enemies to locate?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Britannica",
+      "title": "Why are nuclear-powered ballistic-missile submarines difficult for enemies to locate?",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1lFdTFOSE5OR2lmQzBRSXFUcUFxM2xhNVh2a0Q0bWRMbUxXVHIwUmtsUThFVF80SkpxdXVjMk9VektpYmxqU2FmWWdlcm9LSVAwcGtEY1U1LU5Oa1pKT21ObHlBUnJJa3ZUMDRwQnZmdVQyNnlpanAwSDMxUERiX21DZXNpV0ZSbEFtTlNJXzNfZHEtRDFLQzdKQlAyUDNWTGItZThaLUppSjFmbnFTTHh2NUtma2x3?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Ukraine nuclear plant conserves diesel as reserves shrink: officials",
+    "summary": "",
+    "sources": [
+     {
+      "source": "S&P Global",
+      "title": "Ukraine nuclear plant conserves diesel as reserves shrink: officials",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcDBWZ0lxY3pEZnlhbU5HcUowZTFKMFk4Qkk4U0Fxa0ViZWd5Nzl3ZUd2Skh6RV90ZzB6LVpodXEtS1dXQ2tDX0xaeFUtYlpKNURWX0VNZF9PZjlESVM2WUdBTzZMdlRwR0NXS19sZ3VZM2ZKcl9DaEhjb1FYbVB4OGNJSWl4UllHTGR0enIxNDBEUEI1Z3pENllXU3BqNDItSkdKckQzLWVrd0xNdTlHWUs1TE9Gb0JzXzh4SzJQSDlXUGo3Y0hmZUdsZXdfeld5NVNMSHJtRFppVVhScmpJUUo4Nmo?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Adobe and Microsoft Face Anthropic's AI Push, but Only One Looks Well Insulated",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BigGo Finance",
+      "title": "Adobe and Microsoft Face Anthropic's AI Push, but Only One Looks Well Insulated",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpN0NHY0cyLWNjR2JValB6b2dVdDRVWFdBODhsaEo5UVRHdk9qV0hVa3h3VF83djJMSzdFZndOS2xWdnhxcjBIWVlkTHU1dVZSdmZaOWEzb3RqVHlDTzBQN0hiYWdONGtFakI5V3BJMmxMNW5mWWc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nasdaq",
+      "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG84c2Z3Q0ZraGwtSTZZNnlpLUc5STYwWmRQTTdHdGpuMy03aEl4RjJxNjItcGhZa2VlcWt0dDFmZkNKcHhDR1AtUEV2VmZYN2tEUGtxb1BtZldyU1N0Yl9iNjdRckJlS1dhS0ZyVWtQSHFKcFR1SnNmUFZVeldNaE16Z0xHS1lSY2haYnJNaDZqZUF2VnFIVVJETWpwVGhiblJjSnNrSmhfZms2SVE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic investor calls for global AI regulations or risk extinction",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tech Now",
+    "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 347,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
