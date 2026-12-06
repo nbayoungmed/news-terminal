@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-06",
+ "dateLabel": "Sunday, 6 December 2026",
+ "generatedAt": "2026-12-06T11:32:16.446Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkQ4icXdVNJnEDedZ4QQ\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7297.06982421875,
+    "asOf": "2026-12-04",
+    "d1": -1.470570492186325,
+    "w1": -0.005761023896539773,
+    "m1": -5.092595121112307,
+    "ytd": 6.596593736304872,
+    "spark": [
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.400001525878906,
+    "asOf": "2026-12-04",
+    "d1": -2.2637411516122854,
+    "w1": -0.42101324865352646,
+    "m1": -7.262186042643061,
+    "ytd": 6.520465735174408,
+    "spark": [
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24186.779296875,
+    "asOf": "2026-12-04",
+    "d1": -2.366446422227559,
+    "w1": 0.23738285863776706,
+    "m1": -6.02152538499956,
+    "ytd": 4.065009291255329,
+    "spark": [
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50760.7890625,
+    "asOf": "2026-12-04",
+    "d1": -0.7742499155668467,
+    "w1": -0.027872693415374294,
+    "m1": -4.864169242531408,
+    "ytd": 5.612391604104029,
+    "spark": [
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10976.2998046875,
+    "asOf": "2026-12-04",
+    "d1": 0.4557708752802819,
+    "w1": 2.593748878994988,
+    "m1": 1.7954650121790685,
+    "ytd": 10.521168948629436,
+    "spark": [
+     10782.7002,
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6201.5400390625,
+    "asOf": "2026-12-04",
+    "d1": -0.31296730428044833,
+    "w1": 1.8449031095492612,
+    "m1": -0.4814219247881673,
+    "ytd": 6.992829968412032,
+    "spark": [
+     6231.54,
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10179.72,
+    "asOf": "2026-12-06",
+    "d1": -0.43076128547619347,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3783.300048828125,
+    "asOf": "2026-12-04",
+    "d1": 0.3288378584822117,
+    "w1": 3.948234622380952,
+    "m1": -7.112692147603118,
+    "ytd": -12.849278668540261,
+    "spark": [
+     4073,
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 46.12300109863281,
+    "asOf": "2026-12-04",
+    "d1": 0.42895618281077064,
+    "w1": 6.847826567231974,
+    "m1": -11.506135756237033,
+    "ytd": -34.235892245548705,
+    "spark": [
+     52.12,
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     46.123
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 91.62999725341797,
+    "asOf": "2026-12-04",
+    "d1": -1.4095170578612477,
+    "w1": -3.9920422155556508,
+    "m1": -3.1600141686447696,
+    "ytd": 50.5834010700712,
+    "spark": [
+     94.62,
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 83.1500015258789,
+    "asOf": "2026-12-04",
+    "d1": -1.4343279702681522,
+    "w1": 0.08425576947694936,
+    "m1": -5.640037523598352,
+    "ytd": 44.81017794746161,
+    "spark": [
+     88.12,
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.6554999351501465,
+    "asOf": "2026-12-04",
+    "d1": 0.6674956288512791,
+    "w1": 2.510417469750185,
+    "m1": -11.674214540532425,
+    "ytd": 0.45292753447414014,
+    "spark": [
+     6.403,
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.6555
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.5840001106262207,
+    "asOf": "2026-12-04",
+    "d1": -2.0497351983370256,
+    "w1": 2.663998145102055,
+    "m1": 21.12199988622946,
+    "ytd": -2.7672272133519575,
+    "spark": [
+     2.959,
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2987687587738037,
+    "asOf": "2026-12-06",
+    "d1": 0.1688411104383047,
+    "w1": -0.8308288135466713,
+    "m1": -3.4807009897007863,
+    "ytd": -3.5605762326344874,
+    "spark": [
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2988
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0813149213790894,
+    "asOf": "2026-12-04",
+    "d1": -0.28545535334045535,
+    "w1": -1.448953671682915,
+    "m1": -3.7543204957687655,
+    "ytd": -7.951986246064299,
+    "spark": [
+     1.1235,
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.021999835968018,
+    "asOf": "2026-12-04",
+    "d1": -1.0638371824749386,
+    "w1": 1.7423008089036396,
+    "m1": 2.6154430152320924,
+    "ytd": 20.634151023705094,
+    "spark": [
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "price": 178.25,
+      "d1": 8.3059910074128,
+      "shariah": true
+     },
+     {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "price": 108.82,
+      "d1": 7.275236593059932,
+      "shariah": false
+     },
+     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "price": 673.89,
+      "d1": 5.8826302144708835,
+      "shariah": true
+     },
+     {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "price": 11.98,
+      "d1": 5.830388692579507,
+      "shariah": false
+     },
+     {
+      "ticker": "COO",
+      "name": "Cooper Companies (The)",
+      "price": 61.06,
+      "d1": 5.676704742125304,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 244.3,
+      "d1": -9.531921196859727,
+      "shariah": true
+     },
+     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 97.52,
+      "d1": -9.443773795152755,
+      "shariah": true
+     },
+     {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "price": 1339.74,
+      "d1": -8.116782914634893,
+      "shariah": true
+     },
+     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 451.14,
+      "d1": -8.011336989988381,
+      "shariah": true
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "d1": -7.81794931411299,
+      "shariah": true
+     }
+    ],
+    "coverage": 501
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 418.3,
+      "d1": 4.627313656828414
+     },
+     {
+      "ticker": "REL",
+      "name": "RELX",
+      "price": 3241,
+      "d1": 4.582123265569538
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3247,
+      "d1": 3.5395408163265305
+     },
+     {
+      "ticker": "SGE",
+      "name": "Sage Group",
+      "price": 1162.5,
+      "d1": 2.6943462897526502
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3679,
+      "d1": 2.536231884057971
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 568,
+      "d1": -2.9888983774551665
+     },
+     {
+      "ticker": "MTLN",
+      "name": "Metlen Energy & Metals",
+      "price": 41.54,
+      "d1": -2.6254102203469234
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 432,
+      "d1": -2.4830699774266365
+     },
+     {
+      "ticker": "HLMA",
+      "name": "Halma plc",
+      "price": 3632,
+      "d1": -2.4704618689581093
+     },
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 1169.5,
+      "d1": -2.2565816966151275
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "3 British Growth Stocks For December 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance Singapore",
+      "title": "3 British Growth Stocks For December 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmd5anVwcElVWnRvb2lDUVNDUWV3UVhtdFpETU1manlCTnIyOVFaWjBTeVlLc09sSkdxTXVwN2tjZHNVdFFrZDM4bzg2eFN1OUhIQWdSTUp4dHJTQ05vWkhXVV95eXpoOHRZX0pERXJ1X2RDVXRZcFV3RGJkamVNOGNfa0M2NG05?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Top 3 AI Healthcare Stocks To Watch In December 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance Singapore",
+      "title": "Top 3 AI Healthcare Stocks To Watch In December 2026",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1BOWTM0ZVZVcVVOQ01kSlZ1eFlUQnVaMTBjaUpVYk5wLTVTZHc4MHc3RDFqb1pXQjN0MWJOVkdoYkM4Vy1PNDQtSGU0N05fVGlsdE5BYzZBLTRyd0hVNXdiWFZhYWJ3V0lSZVBOckZDZ2hwekc5eVA1VnJhcExpcA?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+    "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+    "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Business secretary warns against laws to slow AI development",
+    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Business secretary warns against laws to slow AI development",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Two British men freed after 18 years in Dubai prison",
+    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Latest news bulletin | December 6th, 2026 – Midday",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 6th, 2026 – Midday",
+      "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Mercedes rules out closing German factories after deal with unions",
+    "summary": "Under the deal, the company will invest €7 billion in German factories, while workers will accept to work longer hours without additional pay.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Mercedes rules out closing German factories after deal with unions",
+      "link": "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "France to halve number of tourist visas to Russians says officials",
+    "summary": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "France to halve number of tourist visas to Russians says officials",
+      "link": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Terra seeks to turn commitments into investment-ready projects at UN Water Conference",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Terra seeks to turn commitments into investment-ready projects at UN Water Conference",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/terra-seeks-to-turn-commitments-into-investment-ready-projects-at-un-water-conference/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Turkey responds to Saudi requests for support amid rising regional tension",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Turkey responds to Saudi requests for support amid rising regional tension",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/06/turkey-responds-to-saudi-requests-for-support-amid-rising-regional-tension/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Jordan to host talks on upholding laws of war",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Jordan to host talks on upholding laws of war",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/jordan-china-law/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Russia Bets on Arctic Trade Routes as It Launches Its Latest Nuclear-Powered Icebreaker",
+    "summary": "",
+    "sources": [
+     {
+      "source": "UNITED24 Media",
+      "title": "Russia Bets on Arctic Trade Routes as It Launches Its Latest Nuclear-Powered Icebreaker",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlPNG0yYjNLTHltR2ZfOGtlc283aXBLcWpyYVBJZ3BzZkZlTnFVMHBfd3lsMWxUVk5DUUtBeDVBMzBwZ0p5Y3ZKX0FiQmdSMXpkQnMzRlRjeDF3Yk5KbzJxZGZObE0xcjNkbjFTdFNIc0o2clpBYkpSMFdhZkYtSGo0VEZzcDhqV3ZuNldVRGlOekx3aldhaFRCbVZpTUl3NTlTeWdQZnZ3WjhSazhxZ2RSUmp5bnNnM1Z1bWs1N1NMeVk?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "China's cumulative offshore wind capacity exceeds half of global total",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Xinhua",
+      "title": "China's cumulative offshore wind capacity exceeds half of global total",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95ajZZZHpWTlhvUU95VnJVWGRfOHlmcldENmZkb2o2LWk1NVA4VzNsaXZDc1M3bkMyZlJSSG5lbnV2TjdoSk9kNzdleHlWZkJJUW9rcUpMRjFQV3ctSC1VNVBxdHJwcVdTUTNBc3JPMm1sNnJCQU4xanltMEU?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Putin Highlights Launch of Sixth Project 22220 Nuclear Icebreaker, Leningrad, as U.S. Operates 50-Year-Old Polar Star",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Мілітарний",
+      "title": "Putin Highlights Launch of Sixth Project 22220 Nuclear Icebreaker, Leningrad, as U.S. Operates 50-Year-Old Polar Star",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR05xU2pvbm5iWVZETHZpUnc0eTJVRV9CWVNuVm5tZ2JtWE1YZXEzbHRJYXE1cHE4SzJBNGNmRy1FYkNpVkdEbHVlMEI1eG56eFY2UmpDcUh2SHFIUzlUU1o2ckM2aEgycllCZ3pZc0E1Mm9mbk05aDNyNDIxaHpIVUZNcTNMQnlqYmhiU200SjhWTVZWT2JPbXJ1VkJneFRUSUFDN0RSX2t0Z0V0SXhsd0xpZ0JzX1VwczZlMktkVXFXSkRMdFBPRUlrdE54bXYzejRRdHV4QnQwMG5tXzBR?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI and Anthropic report vulnerabilities in internet encryption systems",
+    "summary": "",
+    "sources": [
+     {
+      "source": "سانا",
+      "title": "OpenAI and Anthropic report vulnerabilities in internet encryption systems",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTb2dCYlp5cXFrbllEZXJXY1lzQ0Yzb2V4RWFrXzg3S3Q0TUxkX1dYcU9pc0IzMEctUHRsbU9tYThRS3FIZEdmS1U5eVdFSERFT0hV?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+    "summary": "",
+    "sources": [
+     {
+      "source": "City AM",
+      "title": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjZaNnRhMnRhdklYdUU0emo2VzZyZDJDQUpmQ1dnQjJvQnUyNXhsdF9DSUViNS1qVzF0VHRkUUZ1ZmtPN2xaQWs3N002MEVsZW43ekV2bGdYaFk3VTZJQldnVTJkdTdmS2dlNTFHM3JZU0w4QWZXSGZOeUVKTU5RZVZ0MXZha3h2Y2lnTEVpNUw4TkZlTkZKYnhEUUR4RWpp?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "We’re targeting Open AI in a new legal action",
+    "summary": "",
+    "sources": [
+     {
+      "source": "ClientEarth",
+      "title": "We’re targeting Open AI in a new legal action",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGh5TDBWcHRjZDBrQUlqRnZKeXJJUEpnOHF1dzN5MXg2QndacUt1NzR4TnhILXhDd1IzUVlNaElEbjhtUnNtaGt2VGhrWjlydXJIeEp2ZkcxZWxpOFFtdDl0RkY2SXU3NkpfaHhrYmdzTFdkUElhWkFzZ3BFSU5ORDJIVEg5MXdkZGhhNmIxS0VfWk9MZzN1dU9jMklfSFZycXh6R2dBM2NXcXFaNFZfa1V3Z29mdEli?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Hits, misses and hidden gems - the games that made 2026",
+    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Yo, one of the most pointless apps ever, is back",
+    "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Fortnite launches its ‘next era’ with a new way to play",
+    "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 284,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
