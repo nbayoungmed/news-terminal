@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-07",
+ "dateLabel": "Monday, 7 December 2026",
+ "generatedAt": "2026-12-07T09:21:00.705Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chn7rxfvzmVkj8LuGQ53V\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7297.06982421875,
+    "asOf": "2026-12-04",
+    "d1": -1.470570492186325,
+    "w1": -0.005761023896539773,
+    "m1": -5.092595121112307,
+    "ytd": 6.596593736304872,
+    "spark": [
+     7688.6201,
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.400001525878906,
+    "asOf": "2026-12-04",
+    "d1": -2.2637411516122854,
+    "w1": -0.42101324865352646,
+    "m1": -7.262186042643061,
+    "ytd": 6.520465735174408,
+    "spark": [
+     58.66,
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24186.779296875,
+    "asOf": "2026-12-04",
+    "d1": -2.366446422227559,
+    "w1": 0.23738285863776706,
+    "m1": -6.02152538499956,
+    "ytd": 4.065009291255329,
+    "spark": [
+     25736.5098,
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50760.7890625,
+    "asOf": "2026-12-04",
+    "d1": -0.7742499155668467,
+    "w1": -0.027872693415374294,
+    "m1": -4.864169242531408,
+    "ytd": 5.612391604104029,
+    "spark": [
+     53356.1211,
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10965.7900390625,
+    "asOf": "2026-12-07",
+    "d1": -0.0957496224776198,
+    "w1": 2.530011956845785,
+    "m1": 2.7346109459094237,
+    "ytd": 10.41534534660327,
+    "spark": [
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10965.79
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6183.669921875,
+    "asOf": "2026-12-07",
+    "d1": -0.2881561204948935,
+    "w1": 1.5032621066636744,
+    "m1": 0.21359222686355897,
+    "ytd": 6.684523580367357,
+    "spark": [
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6183.6699
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10203.67,
+    "asOf": "2026-12-07",
+    "d1": 0.1338563281952989,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3815.39990234375,
+    "asOf": "2026-12-07",
+    "d1": 0.8484617424295466,
+    "w1": 4.080960541299811,
+    "m1": -7.246872436033791,
+    "ytd": -12.10983813979144,
+    "spark": [
+     4113.5,
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3815.3999
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 46.26499938964844,
+    "asOf": "2026-12-07",
+    "d1": 1.2739985323397955,
+    "w1": 7.798593082596845,
+    "m1": -11.425731097336891,
+    "ytd": -34.03342513176897,
+    "spark": [
+     52.233,
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     46.265
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 93.19000244140625,
+    "asOf": "2026-12-07",
+    "d1": 1.7025048944111916,
+    "w1": -2.5820626449353616,
+    "m1": -5.188725634974964,
+    "ytd": 53.147090843459985,
+    "spark": [
+     98.29,
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     93.19
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 84.51000213623047,
+    "asOf": "2026-12-07",
+    "d1": 1.6355990203178616,
+    "w1": 2.5606803049498565,
+    "m1": -6.63941088126,
+    "ytd": 47.178691799290846,
+    "spark": [
+     90.52,
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     84.51
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.622000217437744,
+    "asOf": "2026-12-07",
+    "d1": 0.7888158521254303,
+    "w1": 2.92933590952281,
+    "m1": -10.033602940778108,
+    "ytd": -0.14209408242557828,
+    "spark": [
+     6.249,
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.622
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.496000051498413,
+    "asOf": "2026-12-07",
+    "d1": -2.4553587168397617,
+    "w1": 3.3402352330941634,
+    "m1": 18.62911502616294,
+    "ytd": -5.15464057559392,
+    "spark": [
+     2.947,
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.496
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3008638620376587,
+    "asOf": "2026-12-07",
+    "d1": 0.3304280477043254,
+    "w1": -0.6708544895394541,
+    "m1": -3.3250012956517923,
+    "ytd": -3.4050053889917278,
+    "spark": [
+     1.3456,
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.3009
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0857763290405273,
+    "asOf": "2026-12-07",
+    "d1": 0.412590964318516,
+    "w1": -0.690553308373365,
+    "m1": -3.2996788282172096,
+    "ytd": -7.572204458480895,
+    "spark": [
+     1.1228,
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0858
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.021999835968018,
+    "asOf": "2026-12-04",
+    "d1": -1.0638371824749386,
+    "w1": 1.7423008089036396,
+    "m1": 2.6154430152320924,
+    "ytd": 20.634151023705094,
+    "spark": [
+     4.894,
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "price": 178.25,
+      "d1": 8.3059910074128,
+      "shariah": true
+     },
+     {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "price": 108.82,
+      "d1": 7.275236593059932,
+      "shariah": false
+     },
+     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "price": 673.89,
+      "d1": 5.8826302144708835,
+      "shariah": true
+     },
+     {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "price": 11.98,
+      "d1": 5.830388692579507,
+      "shariah": false
+     },
+     {
+      "ticker": "COO",
+      "name": "Cooper Companies (The)",
+      "price": 61.06,
+      "d1": 5.676704742125304,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 244.3,
+      "d1": -9.531921196859727,
+      "shariah": true
+     },
+     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 97.52,
+      "d1": -9.443773795152755,
+      "shariah": true
+     },
+     {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "price": 1339.74,
+      "d1": -8.116782914634893,
+      "shariah": true
+     },
+     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 451.14,
+      "d1": -8.011336989988381,
+      "shariah": true
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "d1": -7.81794931411299,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 243,
+      "d1": 2.5316455696202533
+     },
+     {
+      "ticker": "CNA",
+      "name": "Centrica",
+      "price": 158.45,
+      "d1": 1.7662170841361593
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 575.9,
+      "d1": 1.6593115622241794
+     },
+     {
+      "ticker": "AUTO",
+      "name": "Autotrader Group",
+      "price": 564.6,
+      "d1": 1.656463809866771
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 294.1,
+      "d1": 1.4487754398068458
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "RR",
+      "name": "Rolls-Royce Holdings",
+      "price": 1373,
+      "d1": -2.360972834589677
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 521.8,
+      "d1": -1.9541525742202348
+     },
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 557.5,
+      "d1": -1.8485915492957745
+     },
+     {
+      "ticker": "STAN",
+      "name": "Standard Chartered",
+      "price": 1932.5,
+      "d1": -1.753940010167768
+     },
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 1155,
+      "d1": -1.2398460880718256
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Three ways to spend less this December",
+    "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Three ways to spend less this December",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Warning ticket prices will rise if more budget airlines collapse",
+    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening",
+    "summary": "",
+    "sources": [
+     {
+      "source": "StoneX",
+      "title": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjlUMXYtVTlpa3BfU3dMZFdrbWlpSVpJQ29ka0pPNDJMN1RodzJCTVViOUY3dk1FNnR4a0hUTUFxYzlva20tNU9YdDVQd3BLRHhsem1EWk1yaUVIVnNfeFlPSVJfVHQ2WS1YMWs1S2lQYnF5bUIwUjgybkFRUHlOYmJmVG54VUZOU2p4a3dtRDZrb2NjSkRGblZPRm1FclU?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+    "summary": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Senator Schumer announces plans to retire",
+    "summary": "Democrats' incoming Senate leader Chuck Schumer says he'll step down in 2028 after a half-century in public life.",
+    "sources": [
+     {
+      "source": "NPR Politics",
+      "title": "Senator Schumer announces plans to retire",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Hospitals given two years to eradicate 'distressing' corridor care",
+    "summary": "Health secretary brings forward deadline to end practice of treating patients in make-shift areas.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Hospitals given two years to eradicate 'distressing' corridor care",
+      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Zelensky warns UK that Russia 'hates you'",
+    "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Couples can marry at Stonehenge for the first time - but it will cost almost £15,000",
+    "summary": "Couples will be able to legally marry at Stonehenge for the first time, after the neolithic site was granted a licence for civil ceremonies.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Couples can marry at Stonehenge for the first time - but it will cost almost £15,000",
+      "link": "https://news.sky.com/story/couples-can-marry-at-stonehenge-for-the-first-time-but-it-will-cost-almost-15000-13621037"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Military mobility and civilian infrastructure 'two sides of the same coin', says EU cargo business rep",
+    "summary": "ESTA director Miguel Flórez de la Colina speaks to Euronews on the fragmentation of EU heavy haulage rules, calling for further investment both to civilian and military infrastructure corridors.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Military mobility and civilian infrastructure 'two sides of the same coin', says EU cargo business rep",
+      "link": "https://www.euronews.com/video/2026/12/07/military-mobility-and-civilian-infrastructure-two-sides-of-the-same-coin-says-eu-cargo-bus"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Novo’s weight-loss pill to become available in Denmark on 21 December",
+    "summary": "Novo will launch its once-daily Wegovy weight-loss pill in Denmark, offering an alternative to injectable treatments.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Novo’s weight-loss pill to become available in Denmark on 21 December",
+      "link": "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Zelenskyy vows to make Russian ships ‘burn’ if they attack Ukrainian vessels",
+    "summary": "Despite pressure from allies, Ukraine's president argued that restraint toward Moscow had never paid off.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Zelenskyy vows to make Russian ships ‘burn’ if they attack Ukrainian vessels",
+      "link": "https://www.politico.eu/article/vlodymyr-zelenskyy-vows-make-russia-ships-burn-neutral-waters/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Gaza documentary ‘NAZA’ streams online worldwide for free after fierce Israeli response",
+    "summary": "Award-winning documentary \"NAZA\" becomes available for free online Monday on the website of The Guardian, which co-produced the film. The film, named after the Israeli military term for \"collateral damage\", sparked a fir",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Gaza documentary ‘NAZA’ streams online worldwide for free after fierce Israeli response",
+      "link": "https://www.france24.com/en/middle-east/20261207-gaza-documentary-naza-streams-online-worldwide-for-free-after-fierce-israeli-response"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UAE to more than double strategic water reserves by 2028",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "UAE to more than double strategic water reserves by 2028",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/uae-to-more-than-double-strategic-water-reserves-by-2028/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
+    "summary": "Eve Irvine is pleased to welcome Joshua Leifer, journalist, historian and columnist for Haaretz. He explains why Gadi Eisenkot is prepared to form a minority government with the parliamentary support of Arab-led parties ",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
+      "link": "https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Japan's Taihei Kogyo and MiRESSO Sign MOU to Commercialize Beryllium for Nuclear Fusion",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BigGo Finance",
+      "title": "Japan's Taihei Kogyo and MiRESSO Sign MOU to Commercialize Beryllium for Nuclear Fusion",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWW0tZlJrWUVuWjk0NzhGZ1oyLUNoeG1oQkJyT1NaOHRhcHFQcUxPVTktdi12dEVtQjdRNkVwTUFHNW1OXzFxRTVPRl9odjN4VmQyWmxfbWtfOFgwSk5qX1Ewemx0bXhrRldVaTJKZlFHSEtDaVE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+    "summary": "LG Energy Solution has suspended battery production worldwide following a cyberattack, the company said today in a regulatory filing, as quoted by Reuters. The cyberattack was detected early on Sunday. Cybercriminals tar",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "TerraPower novel reactor is a big test for the nuclear revival",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Canary Media",
+      "title": "TerraPower novel reactor is a big test for the nuclear revival",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODl4NnNfTWJrSmVaVGIxVmdQV3diRjRtYmVpSy1tZERIRzk4OWFCTldnLVUyV0NLT1NQOTIzWC1sZllCOHJIMWJhbjJyTnV1LThCS0xwTi1SS3g4c3lfOERkd1QxZVFPb0tGa1EyQnNCOXpvX0hyNV9MWkdnYUZTVU9JUEtqX2t6LVRQbV93?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Bloomsbury receives £7.2m in first Anthropic settlement",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Bookseller",
+      "title": "Bloomsbury receives £7.2m in first Anthropic settlement",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTA0NnhYOVNaWXE2SU56MWRnUDZyUVpZYWtJT1JFeWFuN1RLeFFYNmpFRVBXcmtJdHdpNXkyaGRFZFVzWXZ2NVA0NWZncUhGMXhja3BIX3JyOEU0ajFGUm1rNXpWT2R4bS02eVNYSy1NVHFtaFV6ejZRUWdXV3JVQktEalczQUduWFBzYU11RnlHUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Harry Potter publisher gets £7.2m payout from Anthropic",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Times",
+      "title": "Harry Potter publisher gets £7.2m payout from Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkUtZ2hsSDdJLWNXYmM1VGtBa05xbGF2aFZfOXJJSHVlNU1ZSXBIX0R3YlI2ODZxTHJ1d3VCekpKQ216UEJMeEYtQ2NzaVhQdUdjWlRhOEZPZ2hoYkllWFVfQjNWQkFTdmdha3dyWFNnbGxCYXZwMHRNb1BVSXVsdFdJejZ1M0k5NGlMYnFKaDFkOHpPOUExcGxGTkJ6WjRyV3hMQ0dTUG95bWMtSzAxSjFFVVI5a3JlR3RubHYyejZYb2dJUGdHcXVkYnQyUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Bloomberg.com",
+      "title": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The uncredited father of the CD has died",
+    "summary": "There’s some real gems in there. | Photo: Terrence O’Brien / The Verge James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even ",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The uncredited father of the CD has died",
+      "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 271,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:04:36.250Z",
+ "updated": "2026-12-07T09:21:00.820Z",
  "sp500": [
   {
    "ticker": "MMM",
@@ -35,11 +35,6 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices",
    "yahoo": "AMD"
-  },
-  {
-   "ticker": "AES",
-   "name": "AES Corporation",
-   "yahoo": "AES"
   },
   {
    "ticker": "AFL",
@@ -310,11 +305,6 @@
    "ticker": "BBY",
    "name": "Best Buy",
    "yahoo": "BBY"
-  },
-  {
-   "ticker": "TECH",
-   "name": "Bio-Techne",
-   "yahoo": "TECH"
   },
   {
    "ticker": "BIIB",
@@ -1972,6 +1962,11 @@
    "yahoo": "HOOD"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "yahoo": "RKT"
+  },
+  {
    "ticker": "ROK",
    "name": "Rockwell Automation",
    "yahoo": "ROK"
@@ -2040,6 +2035,11 @@
    "ticker": "NOW",
    "name": "ServiceNow",
    "yahoo": "NOW"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "yahoo": "SN"
   },
   {
    "ticker": "SHW",
