@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-08",
+ "dateLabel": "Tuesday, 8 December 2026",
+ "generatedAt": "2026-12-08T07:00:03.918Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChopvWWTYPmWbur3GqDef\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7222.5400390625,
+    "asOf": "2026-12-07",
+    "d1": -1.021365931142497,
+    "w1": -1.6636410287536763,
+    "m1": -1.7839918212211476,
+    "ytd": 5.507852444123877,
+    "spark": [
+     7353.73,
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 53.52000045776367,
+    "asOf": "2026-12-07",
+    "d1": -1.6176489768968196,
+    "w1": -2.70859463594327,
+    "m1": -3.4109355619078006,
+    "ytd": 4.797338511023631,
+    "spark": [
+     55.41,
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23826.0390625,
+    "asOf": "2026-12-07",
+    "d1": -1.4914769343498688,
+    "w1": -2.6682717701467986,
+    "m1": -2.0109436047707177,
+    "ytd": 2.512903680947208,
+    "spark": [
+     24315,
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50420.609375,
+    "asOf": "2026-12-07",
+    "d1": -0.6701623315609782,
+    "w1": -0.7931749401942606,
+    "m1": -2.139720057076993,
+    "ytd": 4.904617138112655,
+    "spark": [
+     51523.0586,
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10976.900390625,
+    "asOf": "2026-12-07",
+    "d1": 0.005471661199009123,
+    "w1": 2.6338936174001093,
+    "m1": 2.838699902672205,
+    "ytd": 10.52721629254749,
+    "spark": [
+     10673.9004,
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6188.39013671875,
+    "asOf": "2026-12-07",
+    "d1": -0.21204252912858562,
+    "w1": 1.5807431511790073,
+    "m1": 0.2900888205613221,
+    "ytd": 6.7659596657607635,
+    "spark": [
+     6170.4902,
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10219.94,
+    "asOf": "2026-12-07",
+    "d1": 0.2935221976775324,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3809,
+    "asOf": "2026-12-08",
+    "d1": 0.6393984057194236,
+    "w1": 4.997658330853925,
+    "m1": -6.525311264475797,
+    "ytd": -12.257263958127334,
+    "spark": [
+     4074.8999,
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3809
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 45.93000030517578,
+    "asOf": "2026-12-08",
+    "d1": 2.9036193644136783,
+    "w1": 7.318098847880859,
+    "m1": -11.337183057893292,
+    "ytd": -34.5110808645733,
+    "spark": [
+     51.803,
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     45.93
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 89.55999755859375,
+    "asOf": "2026-12-08",
+    "d1": -0.36711740270930504,
+    "w1": -5.517463135794609,
+    "m1": -8.909684869223627,
+    "ytd": 47.181593762377396,
+    "spark": [
+     98.32,
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     89.56
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 81.19999694824219,
+    "asOf": "2026-12-08",
+    "d1": -0.4779990282550371,
+    "w1": -6.029402260229004,
+    "m1": -10.602229096862146,
+    "ytd": 41.414140608868756,
+    "spark": [
+     90.83,
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     81.2
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.617000102996826,
+    "asOf": "2026-12-08",
+    "d1": 2.7061664663061222,
+    "w1": 2.053050731088196,
+    "m1": -9.665484696387471,
+    "ytd": -0.23090606003269595,
+    "spark": [
+     6.218,
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.617
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.5329999923706055,
+    "asOf": "2026-12-08",
+    "d1": 1.610583672955811,
+    "w1": 1.3773342530749328,
+    "m1": 17.84523357267707,
+    "ytd": -4.150844054137704,
+    "spark": [
+     2.998,
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.533
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2991737127304077,
+    "asOf": "2026-12-08",
+    "d1": 0.050666774383672064,
+    "w1": -0.37935932780975085,
+    "m1": -2.7594408898879004,
+    "ytd": -3.5305065793853005,
+    "spark": [
+     1.336,
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2992
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0874292850494385,
+    "asOf": "2026-12-08",
+    "d1": 0.4871668160788844,
+    "w1": -0.07939302020556746,
+    "m1": -2.4488895001119664,
+    "ytd": -7.431494925638371,
+    "spark": [
+     1.1147,
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0874
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.004000186920166,
+    "asOf": "2026-12-07",
+    "d1": -0.35841596248045343,
+    "w1": 1.6453449194854186,
+    "m1": 3.452559384317154,
+    "ytd": 20.20177897023336,
+    "spark": [
+     4.837,
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 98.55,
+      "d1": 7.91721419185283,
+      "shariah": false
+     },
+     {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "price": 160.02,
+      "d1": 6.474149976711703,
+      "shariah": false
+     },
+     {
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "price": 180.59,
+      "d1": 5.3678744384153205,
+      "shariah": true
+     },
+     {
+      "ticker": "DXCM",
+      "name": "Dexcom",
+      "price": 76.23,
+      "d1": 5.115830115830127,
+      "shariah": true
+     },
+     {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": 650.6,
+      "d1": 3.979542911938625,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 90.83,
+      "d1": -11.350771032598084,
+      "shariah": true
+     },
+     {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 368.12,
+      "d1": -10.3567514915378,
+      "shariah": true
+     },
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 195.27,
+      "d1": -9.391675560298818,
+      "shariah": true
+     },
+     {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "price": 174.77,
+      "d1": -8.755351362639649,
+      "shariah": true
+     },
+     {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 208.74,
+      "d1": -8.611707018081514,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 418.3,
+      "d1": 4.627313656828414
+     },
+     {
+      "ticker": "REL",
+      "name": "RELX",
+      "price": 3241,
+      "d1": 4.582123265569538
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3247,
+      "d1": 3.5395408163265305
+     },
+     {
+      "ticker": "SGE",
+      "name": "Sage Group",
+      "price": 1162.5,
+      "d1": 2.6943462897526502
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3679,
+      "d1": 2.536231884057971
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 568,
+      "d1": -2.9888983774551665
+     },
+     {
+      "ticker": "MTLN",
+      "name": "Metlen Energy & Metals",
+      "price": 41.54,
+      "d1": -2.6254102203469234
+     },
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 432,
+      "d1": -2.4830699774266365
+     },
+     {
+      "ticker": "HLMA",
+      "name": "Halma plc",
+      "price": 3632,
+      "d1": -2.4704618689581093
+     },
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 1169.5,
+      "d1": -2.2565816966151275
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Retail giant Woolworths websites down after new suspected cyberattack",
+    "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "FTSE 100 Live: UK stocks to gain; AI sell-off eases in Asia and Wall Street",
+    "summary": "",
+    "sources": [
+     {
+      "source": "City AM",
+      "title": "FTSE 100 Live: UK stocks to gain; AI sell-off eases in Asia and Wall Street",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkxXREZCemNzLVJLMkRhSmEtZFY0SG8xRWdldFpTLUt6MW1mMEhRLXRmc1JuMU40RC16OFlnNmNlRUxYOWU1N3NpZ2lLU3pJMXZMOS10SThJMkt6ZkJCNWtiUVc1YlVja0VxRDkzZk96RUJDZ3lGaUhtZ3BoWTQ0QnZhWUZ4UG10aGxnb2xwYw?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+    "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "AI told the BBC how to build and detonate a bomb",
+    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Government urged to intervene at UK's most violent prison",
+    "summary": "The government has been urged to intervene after a review found \"serious failings\" at the UK's most violent prison.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Government urged to intervene at UK's most violent prison",
+      "link": "https://news.sky.com/story/government-urged-to-intervene-after-serious-failings-found-at-uks-most-violent-prison-13621380"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Selena Gomez on her hot British summer of 2026",
+    "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Selena Gomez on her hot British summer of 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
+    "summary": "Lancini, originally from Namur, was sentenced to 30 years in prison in March for the murder of her ex-husband, a conviction confirmed last week when her appeal was rejected.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
+      "link": "https://www.euronews.com/2026/12/08/belgian-police-put-convict-who-swapped-clothes-with-daughter-to-escape-prison-on-most-want"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Nobel dining: Sweden's top chefs prepare to serve heritage-rich menu for prize winners",
+    "summary": "Euronews Culture visited the Nobel Banquet kitchen on the first of four intensive days of preparation ahead of Sweden's most eagerly anticipated dinner but what's on the menu is a closely guarded secret.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Nobel dining: Sweden's top chefs prepare to serve heritage-rich menu for prize winners",
+      "link": "https://www.euronews.com/2026/12/08/nobel-dining-swedens-top-chefs-prepare-to-serve-heritage-rich-menu-for-prize-winners"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "David Lisnard would beat Marine Le Pen in 2027 second round, Odoxa poll suggests",
+    "summary": "The hypothesis tested by Odoxa indicates that the mayor of Cannes and Nouvelle Énergie candidate could secure 53% of the votes cast.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "David Lisnard would beat Marine Le Pen in 2027 second round, Odoxa poll suggests",
+      "link": "https://www.euronews.com/2026/12/08/david-lisnard-would-beat-marine-le-pen-in-2027-second-round-odoxa-poll-suggests"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Attacks on water systems are now a common feature of war",
+    "summary": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Attacks on water systems are now a common feature of war",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "California sentences Park Fire arsonist to 34 years to life in prison",
+    "summary": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Australian man arrested on suspicion of spying for China",
+    "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Vestas hit by second offshore wind turbine blade failure",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Splash247",
+      "title": "Vestas hit by second offshore wind turbine blade failure",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc083SjBQLVY0RGFLd3JJRnhZYVJvX3BFdGdOSGNXZHU4N3BQdURzb3lFQ05oUGRrMFJkOWlpMW1sVWR6N2FoQV92M0d3LUxWYjlab1JkZkN6UDRvSlVhR2ZXSHFzWnFrd2I2WVJCbVpfcW96ZjJ4aHk5QllMR2gySnl2SVR6UQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+    "summary": "Crude oil prices moved lower today, with Brent crude falling below $90 per barrel as optimism about supply security outweighed worry about continued attacks on tankers in the Strait of Hormuz. At the time of writing, Bre",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "How GE Vernova's offshore wind dream turned into a $2bn nightmare",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Recharge News",
+      "title": "How GE Vernova's offshore wind dream turned into a $2bn nightmare",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnY4R1pfdTVEQkluY3lGa25PY0NFSkszUjZvWUVXalNNYVB4QndPVjVmdWFWTkxkdDJOeEx0d014OTZVanVpYmtzb3ZNSXdsUmUyZThZUzNSRzJ1bm40OWx5VktNV2dUTVM2aWpLb1FnT1ZDOFZmMmxJVURyVTN5SVNobEcxV1M4aUNOYnhJSTRTODdBbllrZkFrc0cxOGxBUzU5VUpIelpsclZzQy15b05hRQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic Mathematician Claims Claude-Aided Proofs",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Defiant",
+      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to Three Months Is Intentional",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BigGo Finance",
+      "title": "Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to Three Months Is Intentional",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Dealroom",
+      "title": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+    "summary": "The clock’s arms turn at different rates. | Image: Lego The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+    "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 333,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
