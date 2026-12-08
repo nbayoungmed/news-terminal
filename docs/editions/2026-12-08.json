@@ -1,13 +1,13 @@
 {
  "date": "2026-12-08",
  "dateLabel": "Tuesday, 8 December 2026",
- "generatedAt": "2026-12-08T07:00:03.918Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChopvWWTYPmWbur3GqDef\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-12-08T07:01:39.558Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Trump threatens to pull troops from Europe and Asia and cut Ukraine aid unless Congress averts a government shutdown by Friday.",
  "markets": {
-  "summary": "",
+  "summary": "Wall Street fell again on Monday as AI worries hit technology shares ahead of the Fed decision: the S&P 500 lost 1.0% and the Nasdaq 1.5%, with Tesla down 10%. The FTSE 100 was flat, and Brent is below $90 this morning despite tanker attacks in the Strait of Hormuz.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -110,7 +110,8 @@
      24773.0195,
      24186.7793,
      23826.0391
-    ]
+    ],
+    "note": "AI-linked shares sold off ahead of the Fed"
    },
    {
     "symbol": "^DJI",
@@ -266,12 +267,12 @@
     "symbol": "SI=F",
     "label": "Silver",
     "unit": "$/oz",
-    "price": 45.93000030517578,
+    "price": 45.939998626708984,
     "asOf": "2026-12-08",
-    "d1": 2.9036193644136783,
-    "w1": 7.318098847880859,
-    "m1": -11.337183057893292,
-    "ytd": -34.5110808645733,
+    "d1": 2.9260200495105564,
+    "w1": 7.341460503693701,
+    "m1": -11.317882397193605,
+    "ytd": -34.496824838750804,
     "spark": [
      51.803,
      52.564,
@@ -294,19 +295,19 @@
      45.926,
      45.683,
      44.634,
-     45.93
+     45.94
     ]
    },
    {
     "symbol": "BZ=F",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "price": 89.55999755859375,
+    "price": 89.58000183105469,
     "asOf": "2026-12-08",
-    "d1": -0.36711740270930504,
-    "w1": -5.517463135794609,
-    "m1": -8.909684869223627,
-    "ytd": 47.181593762377396,
+    "d1": -0.34486323361734134,
+    "w1": -5.496359356632539,
+    "m1": -8.889338782442676,
+    "ytd": 47.21446849197898,
     "spark": [
      98.32,
      92.57,
@@ -329,19 +330,20 @@
      92.94,
      91.63,
      89.89,
-     89.56
-    ]
+     89.58
+    ],
+    "note": "Supply optimism outweighed Hormuz tanker attacks"
    },
    {
     "symbol": "CL=F",
     "label": "WTI crude",
     "unit": "$/bbl",
-    "price": 81.19999694824219,
+    "price": 81.22000122070312,
     "asOf": "2026-12-08",
-    "d1": -0.4779990282550371,
-    "w1": -6.029402260229004,
-    "m1": -10.602229096862146,
-    "ytd": 41.414140608868756,
+    "d1": -0.45348098271169207,
+    "w1": -6.006251847530075,
+    "m1": -10.580205236840492,
+    "ytd": 41.448979120012694,
     "spark": [
      90.83,
      86.85,
@@ -364,19 +366,19 @@
      84.36,
      83.15,
      81.59,
-     81.2
+     81.22
     ]
    },
    {
     "symbol": "HG=F",
     "label": "Copper",
     "unit": "$/lb",
-    "price": 5.617000102996826,
+    "price": 5.616000175476074,
     "asOf": "2026-12-08",
-    "d1": 2.7061664663061222,
-    "w1": 2.053050731088196,
-    "m1": -9.665484696387471,
-    "ytd": -0.23090606003269595,
+    "d1": 2.687882912715693,
+    "w1": 2.0348834439008123,
+    "m1": -9.681565872508099,
+    "ytd": -0.24866676163884946,
     "spark": [
      6.218,
      6.3285,
@@ -399,19 +401,19 @@
      5.618,
      5.578,
      5.469,
-     5.617
+     5.616
     ]
    },
    {
     "symbol": "NG=F",
     "label": "US natural gas",
     "unit": "$/MMBtu",
-    "price": 3.5329999923706055,
+    "price": 3.5339999198913574,
     "asOf": "2026-12-08",
-    "d1": 1.610583672955811,
-    "w1": 1.3773342530749328,
-    "m1": 17.84523357267707,
-    "ytd": -4.150844054137704,
+    "d1": 1.6393420140918615,
+    "w1": 1.4060265787808552,
+    "m1": 17.87858672651042,
+    "ytd": -4.123716341406857,
     "spark": [
      2.998,
      3.218,
@@ -434,7 +436,7 @@
      3.659,
      3.584,
      3.477,
-     3.533
+     3.534
     ]
    }
   ],
@@ -442,12 +444,12 @@
    {
     "symbol": "GBPUSD=X",
     "label": "GBP/USD",
-    "price": 1.2991737127304077,
+    "price": 1.2995620965957642,
     "asOf": "2026-12-08",
-    "d1": 0.050666774383672064,
-    "w1": -0.37935932780975085,
-    "m1": -2.7594408898879004,
-    "ytd": -3.5305065793853005,
+    "d1": 0.08057660423364553,
+    "w1": -0.3495780529006121,
+    "m1": -2.73037113282113,
+    "ytd": -3.501667329963502,
     "spark": [
      1.336,
      1.3442,
@@ -470,18 +472,18 @@
      1.3017,
      1.2966,
      1.2985,
-     1.2992
+     1.2996
     ]
    },
    {
     "symbol": "EURUSD=X",
     "label": "EUR/USD",
-    "price": 1.0874292850494385,
+    "price": 1.0876659154891968,
     "asOf": "2026-12-08",
-    "d1": 0.4871668160788844,
-    "w1": -0.07939302020556746,
-    "m1": -2.4488895001119664,
-    "ytd": -7.431494925638371,
+    "d1": 0.5090333620701241,
+    "w1": -0.05764976067079216,
+    "m1": -2.4276618557089105,
+    "ytd": -7.411351522876767,
     "spark": [
      1.1147,
      1.1222,
@@ -504,7 +506,7 @@
      1.0844,
      1.0813,
      1.0822,
-     1.0874
+     1.0877
     ]
    },
    {
@@ -579,7 +581,8 @@
       "name": "Meta Platforms",
       "price": 650.6,
       "d1": 3.979542911938625,
-      "shariah": false
+      "shariah": false,
+      "note": "Early signs of traction for its $299 Muse Charm AI device"
      }
     ],
     "losers": [
@@ -595,7 +598,8 @@
       "name": "Tesla, Inc.",
       "price": 368.12,
       "d1": -10.3567514915378,
-      "shariah": true
+      "shariah": true,
+      "note": "SpaceX merger talks called off"
      },
      {
       "ticker": "BE",
@@ -693,192 +697,386 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Retail giant Woolworths websites down after new suspected cyberattack",
-    "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+    "headline": "AI sell-off deepens and Bitcoin nears a three-year low",
+    "summary": "US stocks fell again on Monday, with Micron, CoreWeave and other AI-linked names under pressure. Deutsche Bank says AI security fears have added to record ETF outflows and high Treasury yields in pushing Bitcoin to its lowest in almost three years.",
     "sources": [
      {
-      "source": "BBC Business",
-      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-    "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-    "sources": [
+      "source": "AFP.com",
+      "title": "AI worries pull down stocks again ahead of Fed meeting",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uY3Q1WGtmMkFwck5jVE9nYlBLckpJeGxRaHFoTlEzX2tSX0hyMHAtMWVpQVhOS0lxVl9Bdjd1eDVXMEVKRW9RQ2tfYkk1anRtb2VjZ3NrUGFPU2JCOHhiWHd4a1kyUGl6SDYzbVN4MGg5ZHpkcHhEVXBJN0FSb2c?oc=5"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories"
+     },
      {
       "source": "CNBC",
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "FTSE 100 Live: UK stocks to gain; AI sell-off eases in Asia and Wall Street",
-    "summary": "",
-    "sources": [
+      "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+      "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html"
+     },
      {
       "source": "City AM",
       "title": "FTSE 100 Live: UK stocks to gain; AI sell-off eases in Asia and Wall Street",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkxXREZCemNzLVJLMkRhSmEtZFY0SG8xRWdldFpTLUt6MW1mMEhRLXRmc1JuMU40RC16OFlnNmNlRUxYOWU1N3NpZ2lLU3pJMXZMOS10SThJMkt6ZkJCNWtiUVc1YlVja0VxRDkzZk96RUJDZ3lGaUhtZ3BoWTQ0QnZhWUZ4UG10aGxnb2xwYw?oc=5"
      }
     ]
+   },
+   {
+    "category": "economy",
+    "headline": "Fed expected to raise rates on Wednesday",
+    "summary": "The Federal Reserve is widely expected to lift its benchmark rate by a quarter point on 9 December. Analysts say the harder question is what comes next; Australia paused today after five rises, holding its rate at an 18-year high.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+     },
+     {
+      "source": "Reuters",
+      "title": "Gold subdued as markets await Fed decision",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "Tesla and SpaceX call off their merger",
+    "summary": "The two Musk companies ended talks after failing to agree on valuation, and Tesla's shares slid. It would have been one of the largest mergers in history and consolidated Elon Musk's power over both.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Tesla and SpaceX Call Off Merger Over Valuation",
+      "link": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+     }
+    ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Today",
+    "event": "Saxony-Anhalt parliament votes on AfD's bid for state premier"
+   },
+   {
+    "when": "Today",
+    "event": "Zelensky at defence summit in Finland"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "category": "political",
+    "headline": "Trump uses troops and Ukraine aid as shutdown leverage",
+    "summary": "Trump threatened to pull US troops from Europe and Asia and cut Ukraine funding if Congress misses Friday's budget deadline, and the Pentagon is preparing for it. The threat makes European security a bargaining chip in a domestic spending fight.",
     "sources": [
      {
       "source": "BBC",
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Live: Trump threatens to pull troops, Ukraine cuts if US government shuts down",
+      "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+     },
+     {
+      "source": "DW",
+      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+      "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Arab News",
+      "title": "Trump threatens troop, Ukraine cuts if US govt shuts",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1htNzU0ZVdDOUpGN0NaUC02N3dNWUVkb0RKazJFcllIbDdLWmNjd0d0cnBCeXN2T3N0U0YxZWJkZzlueTN5NE1XWDRnamswM0NOZWpOQWw2TlV2Tzdlal91SXN6Yld2eHNRMGxHQTdib1BDX0plLThlLThrbVo4Q09ubHM4TDF5LUhBb0JNSXp0MmE5?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "Trump threatens to cut military aid to Ukraine",
+      "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Nvidia delays filing over weaknesses linked to Huang affair",
+    "summary": "Nvidia said it found material weaknesses in its financial controls related to chief executive Jensen Huang's affair with an alleged spy, and its shares fell further. A released transcript shows its top lawyer contradicting Huang on a blocked customer, Megaspeed, as Congress examines chip-smuggling links.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+     },
+     {
+      "source": "BBC Business",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "FT",
+      "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+      "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Nvidia CEO faces hearing with House Intelligence Committee",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+    "headline": "Murder charges over New York subway killing of Chinese chef",
+    "summary": "Charges against teenage suspects in the fatal beating of Liang Jie Cai were upgraded to murder. Beijing has condemned the killing and Trump has demanded retribution.",
     "sources": [
      {
       "source": "BBC",
       "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
       "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-    "sources": [
+     },
      {
-      "source": "NPR",
-      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
+      "source": "DW",
+      "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+      "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
      }
     ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "AI told the BBC how to build and detonate a bomb",
-    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+    "category": "political",
+    "headline": "MPs back Burnham's EU reset bill",
+    "summary": "MPs gave the green light to a draft law delivering the EU deals the prime minister unveiled last month. The debate reopened Brexit divisions in the Commons.",
     "sources": [
      {
       "source": "BBC",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
+      "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Regulators set out plan to tokenise UK wholesale markets",
+    "summary": "The Bank of England and FCA published a path for moving wholesale markets on to tokenised systems, backed by a speech from Andrew Bailey. The government says it wants Britain to lead the next generation of financial markets.",
+    "sources": [
+     {
+      "source": "Bank of England",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc0NybThVZHhQRzVjUjFyVUxoay1zX3U2RDJ5czVOY1FlejNRTmljR0NlTDdkQ2ZCaWZnZUZTLUk1blc5NWVJYTVPeDhDUHRhU09rdml3NW4wN0xiNkJONmxHaEMwZ3ZmOVM2SlN6Y09EUHJSTXRzc1JBSmduY3JOcURNZmFzaGh5OTJhRHF5MlFOb0ExSWlQWDBxcjhRalppQ1M0bk1MME1rc2xVU0xOQ2FRQjRFRHFNYmNZbThibTRVazlGREpTaDVjczlmcVluUEVfLXU3a0g?oc=5"
+     },
+     {
+      "source": "GOV.UK",
+      "title": "Britain steps up push to lead next generation of global financial markets",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVRuQkxCeXk3U2Y5Y2h6LTB2Z3NsYnE4YmJ4SElndWFPUldoSnZiZFh3eHZqQWJZUXRSQnMtSVU0dmo1RmFJZ3BoOXpHdDBwOFpHYXA4NHdkM0k5ZGJIeVR1R2dxT3VHU3ZBVXhwQ0N5bE55MG9mS3pOQTN2UUtBcm0zUTJYLXJQSVFLZ0ZGY1dfb3FTZWNGWkQwWk9INEItMXJJbmlzWE1qQQ?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Government urged to intervene at UK's most violent prison",
-    "summary": "The government has been urged to intervene after a review found \"serious failings\" at the UK's most violent prison.",
+    "headline": "Under-16s social media ban to start on 26 May 2027",
+    "summary": "The government estimates about 200 services could be covered, including YouTube, Instagram, Snapchat and TikTok. Platforms that do not comply face fines of up to 10% of qualifying global revenue.",
     "sources": [
      {
-      "source": "Sky News",
-      "title": "Government urged to intervene at UK's most violent prison",
-      "link": "https://news.sky.com/story/government-urged-to-intervene-after-serious-failings-found-at-uks-most-violent-prison-13621380"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Selena Gomez on her hot British summer of 2026",
-    "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
-    "sources": [
+      "source": "BBC Politics",
+      "title": "Social media to be banned for under-16s from May",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "source": "BBC",
-      "title": "Selena Gomez on her hot British summer of 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss"
+      "source": "Politico Europe",
+      "title": "The UK social media ban kicks in on May 26. Here’s what to expect.",
+      "link": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "France24",
+      "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+      "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
+     },
+     {
+      "source": "Euronews",
+      "title": "UK social media ban for under-16s set for May 2027",
+      "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+     },
+     {
+      "source": "The National",
+      "title": "Britain takes aim at teenage ‘doomscrolling’ with sweeping social media ban",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/08/britain-targets-teenage-doomscrolling-in-sweeping-social-media-ban/"
+     },
+     {
+      "source": "BBC Tech",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
-    "summary": "Lancini, originally from Namur, was sentenced to 30 years in prison in March for the murder of her ex-husband, a conviction confirmed last week when her appeal was rejected.",
+    "category": "political",
+    "headline": "AfD bids to lead its first German state today",
+    "summary": "Ulrich Siegmund is seeking election as premier of Saxony-Anhalt, and rival parties lack a secure majority to stop the AfD candidate. Siegmund would be Germany's first far-right state premier since 1945.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
-      "link": "https://www.euronews.com/2026/12/08/belgian-police-put-convict-who-swapped-clothes-with-daughter-to-escape-prison-on-most-want"
+      "source": "DW",
+      "title": "Saxony-Anhalt: Far-right AfD makes historic bid to govern",
+      "link": "https://www.dw.com/en/saxony-anhalt-far-right-afd-makes-historic-bid-to-govern/live-80147209?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Der Magdeburg-Krimi",
+      "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/der-magdeburg-krimi/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "NPR",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+     },
+     {
+      "source": "France24",
+      "title": "Germany's far-right AfD party seeks to end church asylum in Saxony-Anhalt",
+      "link": "https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "German carmakers squeeze costs as Audi backs a US plant",
+    "summary": "Mercedes staff provisionally agreed to work 2.5 extra hours a week unpaid to keep German factories open, while Audi approved a new plant in Georgia. Both moves show the strain on Germany's most important industry.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html"
+     },
+     {
+      "source": "DW",
+      "title": "Audi greenlights US plant amid German auto sector woes",
+      "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Nobel dining: Sweden's top chefs prepare to serve heritage-rich menu for prize winners",
-    "summary": "Euronews Culture visited the Nobel Banquet kitchen on the first of four intensive days of preparation ahead of Sweden's most eagerly anticipated dinner but what's on the menu is a closely guarded secret.",
+    "headline": "UK pledges more Storm Shadows as Zelensky seeks European support",
+    "summary": "Britain will send Ukraine more long-range missiles, and Zelensky said in London that Russia was at its weakest on the battlefield in years. Zelensky is in Finland today for a defence summit after being left out of next week's G20 in the US.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "Nobel dining: Sweden's top chefs prepare to serve heritage-rich menu for prize winners",
-      "link": "https://www.euronews.com/2026/12/08/nobel-dining-swedens-top-chefs-prepare-to-serve-heritage-rich-menu-for-prize-winners"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "David Lisnard would beat Marine Le Pen in 2027 second round, Odoxa poll suggests",
-    "summary": "The hypothesis tested by Odoxa indicates that the mayor of Cannes and Nouvelle Énergie candidate could secure 53% of the votes cast.",
-    "sources": [
+      "source": "BBC",
+      "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+      "link": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
+     },
      {
       "source": "Euronews",
-      "title": "David Lisnard would beat Marine Le Pen in 2027 second round, Odoxa poll suggests",
-      "link": "https://www.euronews.com/2026/12/08/david-lisnard-would-beat-marine-le-pen-in-2027-second-round-odoxa-poll-suggests"
+      "title": "Zelenskyy to host defence summit in Finland on Tuesday, Finnish PM's office says",
+      "link": "https://www.euronews.com/2026/12/08/zelenskyy-to-host-defence-summit-in-finland-on-tuesday-finnish-pms-office-says"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Attacks on water systems are now a common feature of war",
-    "summary": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+    "category": "political",
+    "headline": "Eisenkot needs a confidence vote to replace Netanyahu",
+    "summary": "Gadi Eisenkot says there is enough support for a minority government, which Israel's divided parliament must approve within seven days. Ultra-Orthodox demands to keep military exemptions are complicating the deal, and Netanyahu has called the plan treason.",
     "sources": [
      {
-      "source": "Al Jazeera",
-      "title": "Attacks on water systems are now a common feature of war",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss"
+      "source": "BBC",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind"
+     },
+     {
+      "source": "NPR",
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Qatar says LNG recovery will take until 2029",
+    "summary": "Qatar's energy minister said it needs until 2029 to restore LNG output and complete its North Field expansion. That points to a prolonged global gas squeeze.",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Qatar LNG Squeeze to Extend into 2029",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html"
+     },
+     {
+      "source": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "title": "LNG markets and the Iran war",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yU3puaDQ3Zmw0dEFjcDd4V0t5d2ZOMDNQbXpEdlB4akdMak5HbDQxYUlMRXktR2psYUJNVUJDSUNqSzltYkNid3RqQkgzUDZRZ21SVmZDX3VoUXJoQkRCRGxR?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "California sentences Park Fire arsonist to 34 years to life in prison",
-    "summary": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+    "headline": "Gulf attacks: tankers burn in Hormuz, Houthis hit Riyadh tower",
+    "summary": "Iran says four tankers caught fire after hitting mines in the Strait of Hormuz, and the Independent reports that the Houthis hit Saudi Arabia's first skyscraper. Bahrain and Greece have launched a UN group to defend maritime freedom.",
     "sources": [
      {
-      "source": "Al Jazeera",
-      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
-      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Australian man arrested on suspicion of spying for China",
-    "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
-    "sources": [
+      "source": "Arab News",
+      "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUXJ5VXJYeUpiT0FKOWp4VlNTM1VvQ2szbWtVTVJxU2J2VkRaekxCXzBhOG5FYXhoWDZaWFczcmg0YzJleHFjSlZKcUxReGFIVFkyaU1uZUNwdEVXaS1ZcTFid19JSGNCUGphTTJhazk0N0kwTVBrODE0SEFWQmNmd1JnbGI5T05wR2FnQ2FNdzNzdzI2b0NzQUJDQTdOUGpMVlotUDBKTG8?oc=5"
+     },
      {
-      "source": "Al Jazeera",
-      "title": "Australian man arrested on suspicion of spying for China",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss"
+      "source": "The Independent",
+      "title": "Houthis hit Saudi Arabia’s first skyscraper as Middle East tensions mount",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenZuMDZqa2RGZGFNRldNdXVZZmY0S1lTbXVJTlNTa2o3OUFCZ2JBRkV0dFV1Q0hEX3dPLURsZFp2bERjMkdQRURUVG84RTlzZnU2V1ItMzY5YWw1VXhvMTgybms1M2VTYktnbGJXY0RBc0VyQVRqSXpxeENtRVlSQTVvZlVKbUZGWklYZnNhZWlCSlVRMnZ5MFRGOVd0MkFwS2JoUDJsUTlnQmFzTEFOdUhtOA?oc=5"
+     },
+     {
+      "source": "Anadolu Ajansı",
+      "title": "Saudi Arabia briefly issues warning in Riyadh province",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQekZYV1p3cUQ0WXk5YV9DdEVNdlFwNVJNbGRxOGRST09leHFCUDd3RmRkeG53cnJmRm1hWUdBT1ZOTDZzRWVBdXE5VHZKdHdncVNtY2FPVEZjN0UtQWMxMHRYeUZNOGpwSHh3RjRtLVVZVC1xTWh0eDdUUHZkYm5kdWN3VU5FLVJESDB5U2JPZWk1QVdKN21VWUNvWnp4TTRI?oc=5"
      }
     ]
    }
@@ -888,37 +1086,57 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Vestas hit by second offshore wind turbine blade failure",
-    "summary": "",
+    "headline": "NESO issues another power supply alert for Great Britain",
+    "summary": "The grid operator has issued a new alert, after Monday reports counted five in two weeks. Pressure is growing on NESO itself, with ministers urged to break it up.",
     "sources": [
+     {
+      "source": "The Guardian",
+      "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain | Energy industry",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDljZ2c5a2Jsd3FyOHZtUUMyWlo1ZERjbEVxOTZvVVlIWlNlN3FZTENhdFhvaElpQjhlSmM3MTVrMnRoMTVmTlMwUjlKUG5wSXBOLWUtcHRZdy1MREt2OU84bkg5YjNCSXQtVENkZmx4QVJzWUhZTExKNS1lNk40d2ZfSm1vOENjZ2lhUmViM1RUU2tUN3VFYUVvUXl1dDN4UGprdTRZT3lPeWQ2RF9yVg?oc=5"
+     },
+     {
+      "source": "The Independent",
+      "title": "UK national grid operator issues fifth power supply alert in two weeks",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmdnSW1LWkJHRXZkQUtLQ0pobG1jZ0xad2lpZUE0MHNOUTZFRkVzRWVmRG1ENmt4MkNCM0pTMzIwLUEzcXByRnFRelJ5OWxaSlJkQ0s3cXl4ZktZUFFEbDJmU2l5RS02cDEwbjJoVHVVVHdZNy1fRXk4bHdMUW9LY1JpbFBwWVBVNnNUSjlKT0hkYUhkRGc?oc=5"
+     },
+     {
+      "source": "The Telegraph",
+      "title": "Ministers urged to break up Britain’s scandal-hit grid operator",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnJkT05xLXNKTW9NMkRWdGZ1dC0waXZybFJMSllHdDBQQnVxMFBBN243aDY4cEhiM1A5Y0RKTl83TlF4NmQ0enRyRXI5TnZPd1I3eXpPOVZENHhrM2JnZkcyLUFhVVJleXpRQThZdVA2Z0dzUVBXVjcyNDRlbHBUQVVBeHB6eE1KUV85Qk9GT21hRVhpc1FxN1Q1YU9EQ29SaWhHY0tB?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Ofgem approves 16 long-duration storage projects",
+    "summary": "The regulator has cleared 16 long-duration electricity storage schemes. Such storage can hold surplus renewable power for tight periods like the current one.",
+    "sources": [
+     {
+      "source": "IOM3",
+      "title": "Ofgem approves 16 long duration electricity storage projects",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjZ2OHFPaHpyR1NZV21wUzBiVEtOVXpXNlV4blI4YmpuQ3VTSHhlc1VGT1VkV2RTSUc2dXl2VkdnZU9vOTNsUllwWEl5Wkc4OGFOTmZhOUx6eFhNb1Vfc3hYWm5EQ2JEQUZwT0RGSUVfTkJqWjcwem9ZamJ2NUNHcHBlaENyaUw5ekxxbWtiUldPV055TTJZTU9vZw?oc=5"
+     },
+     {
+      "source": "www.bestmag.co.uk",
+      "title": "Ofgem approves 16 long-duration storage projects in UK",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEhHeEpiNjN3M1Z4N2gzLUM2VE9sMWJ6RG5nRlQyRHZMMURtRUVvbTNXTHVxSEhjd3owa19vVTFjYVpzQU54Y2RUWVBnR3E1SnY5bGJ3RFZnXzV6d3FhMUN2VUgzWWNiRFJkV0dFYmVETTBBR2hyNEx6OGpmVTJWZg?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Vestas falls 15% after another offshore blade breaks",
+    "summary": "A blade on one of its V236 turbines broke during operation at a Dutch offshore wind park, the second such failure. The repeat raises questions about one of the industry's largest turbines.",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html"
+     },
      {
       "source": "Splash247",
       "title": "Vestas hit by second offshore wind turbine blade failure",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc083SjBQLVY0RGFLd3JJRnhZYVJvX3BFdGdOSGNXZHU4N3BQdURzb3lFQ05oUGRrMFJkOWlpMW1sVWR6N2FoQV92M0d3LUxWYjlab1JkZkN6UDRvSlVhR2ZXSHFzWnFrd2I2WVJCbVpfcW96ZjJ4aHk5QllMR2gySnl2SVR6UQ?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
-    "summary": "Crude oil prices moved lower today, with Brent crude falling below $90 per barrel as optimism about supply security outweighed worry about continued attacks on tankers in the Strait of Hormuz. At the time of writing, Bre",
-    "sources": [
-     {
-      "source": "OilPrice",
-      "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "How GE Vernova's offshore wind dream turned into a $2bn nightmare",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Recharge News",
-      "title": "How GE Vernova's offshore wind dream turned into a $2bn nightmare",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnY4R1pfdTVEQkluY3lGa25PY0NFSkszUjZvWUVXalNNYVB4QndPVjVmdWFWTkxkdDJOeEx0d014OTZVanVpYmtzb3ZNSXdsUmUyZThZUzNSRzJ1bm40OWx5VktNV2dUTVM2aWpLb1FnT1ZDOFZmMmxJVURyVTN5SVNobEcxV1M4aUNOYnhJSTRTODdBbllrZkFrc0cxOGxBUzU5VUpIelpsclZzQy15b05hRQ?oc=5"
      }
     ]
    }
@@ -926,37 +1144,77 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "Anthropic Mathematician Claims Claude-Aided Proofs",
-    "summary": "",
+    "headline": "AI finds a serious weakness in widely used encryption",
+    "summary": "OpenAI and Anthropic say their models found flaws in elliptic-curve cryptography, and both are speeding up their move to post-quantum security. Sam Altman says the US government wants closer oversight of such work.",
     "sources": [
      {
-      "source": "The Defiant",
-      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5"
+      "source": "The Block",
+      "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUlzdHF3d2xxU21fYkxIZ3pVQURRUkRpY1NnQTBkbUF4QnhjZVVQTm43RmtOWENpTV9vb2hRaGpjZnpzckRObFlvUHJWRUwtZ2V1aXZxUmdUOVB6RFFYXy1nV1BqeV9mZXozQmJ5R1lEU0ZuUjd0ZGZEZWpWVUFfamp4azd1c05hUnJSSDZ0bWYyeEtHY29PZnB3ZE0xN2xlYU5VWUROYWtjSW5PYVE?oc=5"
+     },
+     {
+      "source": "BBC Business",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "BBC",
+      "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5"
+     },
+     {
+      "source": "EdTech Innovation Hub",
+      "title": "OpenAI and Anthropic speed up post-quantum security upgrades | ETIH EdTech News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkMzalM4eWxBSnNEQmIwbFZpVEpRd2c2U2V3SVU2a2dlUGNaY00tVXZaR0doUFhybWZRbU5hejNWdERuX29YQTZRYUNqRmFqaW56SjdKckFQTThuSmF5aFBqQWg5ZUVad082RGdKV0QyNzhzZ1JLYkJfNThYOXkzMnBxTy1wVEtHNGljekZtcU91OVFKWTM1a2NlZHFfcE13b0RvWXp4ZEk2WUpPRjktYWNHTm5SdDZZM2Zz?oc=5"
+     },
+     {
+      "source": "The Fast Mode",
+      "title": "Anthropic, OpenAI Accelerate Post-Quantum Cryptography Migration to First Half of 2027",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVEVCYlNpcGE1UG5XajNrU0o4RmtSNEQzajZuSjFUUGczSHQ5ZXNvZmJYVW5oNm1VLVBGSUdjUGp1MV9XblBvLU1GVmVQN3dqWDlaT0RRYXQ4Zk50c0w2VVhUdzBGYjZaSzhKQWU0cVNMUTdNWXJUVGJNUEROVVg4RHJQMFBwRExPa1czV3hiRzVudzZobWVTOGVpbTBROWRNU3hvYW5RcjE2cXc1MUdGM0lJZlVlSHJ4UnlYM2FYcmdncjl6THF0WjNveUFQRUtVNW1Lckk2SQ?oc=5"
+     },
+     {
+      "source": "MIT Tech Review",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+     },
+     {
+      "source": "Українські Національні Новини (УНН)",
+      "title": "Artificial intelligence threatens encryption systems that protect banking data and state secrets",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1AtOFdQeE5MSjhKMHcwaDZqb3RBYU5sengxbmRZRVUtMUtOYTRlcmJzOVlDN2VBenhsQzE0cFA0TzBoZ01WM3JuYTFYdi1CTS1NZzF4alVOOTBROTBVa3BHSUJySTQ1MkViLWJ1MndBaHBDYlZqS3U2MlFydmlhNVVzRFExUzA5cGFpcEJxVkxITlF5MUZqLWl1TjNMbnBJSExKd2Z3ZGxKUlhjQUVubGE2NWpHY1BfZ1hZ0gG6AUFVX3lxTE4tT0x0SV9Qc0gtUExtZjJMcmN0cjJJWURqTjNKb21xcnlrakpEVC1YM3I2N0dDWk9KN1hoYklRblZsOFFrTFdER0VXZ21MNUh4WU1oUDVaNFZkSUhIMjNVQzNtR2h6NGZwOGRTekdST1dBcHpIa3ZlVldEMHNqcmVYS3UyXzRBZ05OOGFUbEFwNGdsU1AtMHl2cEJ4TkNrR2VVamhCOHVkVkhqV05kQlREQ1VrWG9Db2ExQQ?oc=5"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to Three Months Is Intentional",
-    "summary": "",
+    "headline": "OpenAI's chief scientist calls for a stopping point",
+    "summary": "Jakub Pachocki told MIT Technology Review that an AI arms race is the scenario of most concern. The warning is notable coming from inside a leading lab.",
     "sources": [
      {
-      "source": "BigGo Finance",
-      "title": "Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to Three Months Is Intentional",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5"
+      "source": "MIT Tech Review",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
      }
     ]
    },
    {
     "category": "ai",
-    "headline": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude",
-    "summary": "",
+    "headline": "OpenAI, Nvidia and Microsoft unite on AI agents",
+    "summary": "The companies are backing a consortium to make AI agents work together across platforms. Common standards would let agents from different makers interoperate.",
     "sources": [
      {
-      "source": "Dealroom",
-      "title": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5"
+      "source": "The Verge AI",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
      }
     ]
    }
@@ -964,45 +1222,70 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-    "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+    "headline": "LG battery plants partly restart after cyberattack",
+    "summary": "LG Energy Solution has reopened seven of its 15 factories after an attack forced a worldwide shutdown. The company is a major supplier of lithium-ion batteries.",
     "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+      "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "DoorDash breach exposes 273 million users",
+    "summary": "Stolen data passed to Have I Been Pwned includes names, home and email addresses and phone numbers. The scale makes it a lasting fraud and phishing risk.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Nasa's Roman telescope returns its first images",
+    "summary": "The first pictures include a 10-gigapixel view of the centre of the Milky Way. Roman's field of view is more than 100 times larger than Hubble's, helping the study of dark matter, dark energy and exoplanets.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR",
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+     },
+     {
+      "source": "Euronews",
+      "title": "First photos from NASA's new Roman Space Telescope reveal the vastness of the universe",
+      "link": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe"
+     },
+     {
+      "source": "The Verge",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+     },
      {
       "source": "Ars Technica",
       "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
       "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
      }
     ]
-   },
-   {
-    "category": "tech",
-    "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-    "summary": "The clock’s arms turn at different rates. | Image: Lego The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that",
-    "sources": [
-     {
-      "source": "The Verge",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-    "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns",
-    "sources": [
-     {
-      "source": "The Verge",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
-     }
-    ]
    }
   ]
  },
  "stats": {
-  "headlines": 333,
+  "headlines": 347,
   "feeds": 45,
-  "feedsFailed": 8
+  "feedsFailed": 7
  }
 }
