@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-09",
+ "dateLabel": "Wednesday, 9 December 2026",
+ "generatedAt": "2026-12-09T06:45:04.233Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChqhbESEmTCNv6oins4zv\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7257.080078125,
+    "asOf": "2026-12-08",
+    "d1": 0.4782256501963728,
+    "w1": -1.9869818927997083,
+    "m1": -1.6237232016899341,
+    "ytd": 6.012418057483019,
+    "spark": [
+     7376.8599,
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 53.849998474121094,
+    "asOf": "2026-12-08",
+    "d1": 0.6165882166197777,
+    "w1": -3.164902206282033,
+    "m1": -3.3560709002411504,
+    "ytd": 5.443506551613743,
+    "spark": [
+     55.72,
+     57.19,
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24026.109375,
+    "asOf": "2026-12-08",
+    "d1": 0.8397128535514421,
+    "w1": -3.120725086720935,
+    "m1": -2.251151957286438,
+    "ytd": 3.3737177097049313,
+    "spark": [
+     24579.4297,
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50738.80078125,
+    "asOf": "2026-12-08",
+    "d1": 0.6310740988540463,
+    "w1": -0.3858370034795962,
+    "m1": -1.0664363800633812,
+    "ytd": 5.566643005373286,
+    "spark": [
+     51285.7305,
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10951.7001953125,
+    "asOf": "2026-12-08",
+    "d1": -0.22957478355203653,
+    "w1": 1.54189736740838,
+    "m1": 1.5654397107689133,
+    "ytd": 10.273473674977781,
+    "spark": [
+     10782.9004,
+     10751.5996,
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6173.8701171875,
+    "asOf": "2026-12-08",
+    "d1": -0.23463322787449373,
+    "w1": 0.5948853370108612,
+    "m1": -1.853286720430166,
+    "ytd": 6.5154512483258085,
+    "spark": [
+     6290.4502,
+     6327.8701,
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10182.37,
+    "asOf": "2026-12-08",
+    "d1": -0.36761468266936703,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3776.699951171875,
+    "asOf": "2026-12-09",
+    "d1": -0.5372559574335936,
+    "w1": 2.641661942434434,
+    "m1": -8.209990249802528,
+    "ytd": -13.001316113145913,
+    "spark": [
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3776.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 45.11000061035156,
+    "asOf": "2026-12-09",
+    "d1": 0.4140344244926594,
+    "w1": 1.9734636351218786,
+    "m1": -14.180805651244324,
+    "ytd": -35.68027079160595,
+    "spark": [
+     52.564,
+     51.101,
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.11
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 88.16999816894531,
+    "asOf": "2026-12-09",
+    "d1": -2.8429772243026856,
+    "w1": -7.510755821444801,
+    "m1": -4.753161435005297,
+    "ytd": 44.8972890384593,
+    "spark": [
+     92.57,
+     91.49,
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     88.17
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 82.0999984741211,
+    "asOf": "2026-12-09",
+    "d1": -0.23089371648117013,
+    "w1": -5.621335222132559,
+    "m1": -5.469199865806986,
+    "ytd": 42.98154143537323,
+    "spark": [
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.1
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.603499889373779,
+    "asOf": "2026-12-09",
+    "d1": 1.835526235402522,
+    "w1": 0.25943216537384284,
+    "m1": -11.456110108737109,
+    "ytd": -0.47069670565664373,
+    "spark": [
+     6.3285,
+     6.2195,
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.6035
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.6080000400543213,
+    "asOf": "2026-12-09",
+    "d1": 0.027721859982133477,
+    "w1": 1.5765763951648284,
+    "m1": 12.11933227978695,
+    "ytd": -2.1161168302748896,
+    "spark": [
+     3.218,
+     3.296,
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.608
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.3004577159881592,
+    "asOf": "2026-12-09",
+    "d1": 0.048120913631535034,
+    "w1": -0.08193826401523506,
+    "m1": -3.2524436472974614,
+    "ytd": -3.435163560501877,
+    "spark": [
+     1.3442,
+     1.3349,
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3005
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0857763290405273,
+    "asOf": "2026-12-09",
+    "d1": -0.12594798170716864,
+    "w1": -0.006521205004508853,
+    "m1": -3.249726686101378,
+    "ytd": -7.572204458480895,
+    "spark": [
+     1.1222,
+     1.1169,
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0858
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.004000186920166,
+    "asOf": "2026-12-08",
+    "d1": 0,
+    "w1": -0.9893097522541265,
+    "m1": 2.984152598875257,
+    "ytd": 20.20177897023336,
+    "spark": [
+     4.859,
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "price": 178.39,
+      "d1": 11.479815023122095,
+      "shariah": false
+     },
+     {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "price": 433.38,
+      "d1": 11.397285626156686,
+      "shariah": false
+     },
+     {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "price": 184.56,
+      "d1": 9.602707999287379,
+      "shariah": true
+     },
+     {
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "price": 27.31,
+      "d1": 8.545310015898245,
+      "shariah": false
+     },
+     {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "price": 188.88,
+      "d1": 8.153916628492905,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "price": 3018.95,
+      "d1": -6.737904147590719,
+      "shariah": true
+     },
+     {
+      "ticker": "JKHY",
+      "name": "Jack Henry & Associates",
+      "price": 162.39,
+      "d1": -6.473535679318096,
+      "shariah": false
+     },
+     {
+      "ticker": "ALB",
+      "name": "Albemarle Corporation",
+      "price": 79.71,
+      "d1": -5.579246624022752,
+      "shariah": true
+     },
+     {
+      "ticker": "OTIS",
+      "name": "Otis Worldwide",
+      "price": 73.54,
+      "d1": -5.414790996784557,
+      "shariah": true
+     },
+     {
+      "ticker": "FISV",
+      "name": "Fiserv",
+      "price": 52.33,
+      "d1": -4.35021019923232,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "AUTO",
+      "name": "Autotrader Group",
+      "price": 572.8,
+      "d1": 3.132877205617569
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 214,
+      "d1": 2.3923444976076556
+     },
+     {
+      "ticker": "GAW",
+      "name": "Games Workshop",
+      "price": 16930,
+      "d1": 2.172601086300543
+     },
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 108.45,
+      "d1": 2.11864406779661
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 295.2,
+      "d1": 1.8282166264229085
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 1130,
+      "d1": -3.37751175716118
+     },
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 551,
+      "d1": -2.992957746478873
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4528,
+      "d1": -2.413793103448276
+     },
+     {
+      "ticker": "RR",
+      "name": "Rolls-Royce Holdings",
+      "price": 1376,
+      "d1": -2.147631915801454
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 476.55,
+      "d1": -1.823238566131019
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "'Oil cost are so high I boil a kettle to wash up'",
+    "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "'Oil cost are so high I boil a kettle to wash up'",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "FTSE 100 Live: UK stocks to gain after AI sell-off hits Asia",
+    "summary": "",
+    "sources": [
+     {
+      "source": "City AM",
+      "title": "FTSE 100 Live: UK stocks to gain after AI sell-off hits Asia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWxHNWlNSWVqaUJteE1MYWFuWnRzVTJvR3hQWG5JUlFFZXdrYnNfWExwMVF1VUQ4bmJFeTJ4Z0JRWDc2aklHUjdTbFc0ZjZZQWlNTXBMV0NyVEZJcVZfVXhkUUlrdTN1bFlZQm51cG1EQWZBWnNoRlhsM1dIbW5NV1g3WXRhOVU0Y3p3?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+    "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+    "summary": "The Conservatives and Reform UK have branded the idea an unfair 'poll tax'",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+      "link": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Burnham to hold cross-party talks on social care ahead of review",
+    "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Burnham to hold cross-party talks on social care ahead of review",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Amount jurors can claim for lost earnings should increase, peers say",
+    "summary": "A report by the House of Lords Justice and Home Affairs Committee highlights that rates have not been updated since 2010.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Amount jurors can claim for lost earnings should increase, peers say",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
+    "summary": "Equinor and other energy companies have scaled back their renewable energy targets, reluctant to sacrifice lucrative oil and gas operations in favour of less profitable activities such as offshore wind.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
+      "link": "https://www.euronews.com/2026/12/09/environmental-groups-greenpeace-and-clientearth-sue-norways-equinor-to-block-new-oil-field"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Europe’s housing affordability crisis forces one in five to delay having children",
+    "summary": "Many Europeans are putting big life plans on hold until they buy a home. Having children is one of them. In a REMAX survey, about one in five respondents who did not own a home said they were putting off having children ",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Europe’s housing affordability crisis forces one in five to delay having children",
+      "link": "https://www.euronews.com/2026/12/09/europes-housing-affordability-crisis-forces-one-in-five-to-delay-having-children"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Climbing stairs or carrying groceries: Short bursts of everyday activity could help protect brain health",
+    "summary": "Just one to two minutes of physical activity could cut the risk of dementia, according to a new study.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Climbing stairs or carrying groceries: Short bursts of everyday activity could help protect brain health",
+      "link": "https://www.euronews.com/2026/12/09/climbing-stairs-or-carrying-groceries-short-bursts-of-everyday-activity-could-help-protect"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "AI moving beyond human comprehension: G42 chief warns of 'turbulence'",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "AI moving beyond human comprehension: G42 chief warns of 'turbulence'",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/09/ai-moving-beyond-human-comprehension-g42-chief-warns-of-turbulence/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Houthi strike on Saudi skyscraper leaves 13 injured",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Times",
+      "title": "Houthi strike on Saudi skyscraper leaves 13 injured",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGZBV21kVm0xa0lwZVJIYnRhTTgxd2h0dDlQaDQxZnJqdG43R1NEMGFqUUpNN1p4RFYyRDdlZm03WHhjRlJmRmZYLVlIME1vUmZEbWE1b1l3am5sT0d0Z2xNeUFGcFJISGZtMGlNanptb0tzR09Dclg1ZGdvUnE5S3NhWFBiWW12RlgtNEsyM2hfMWpET1c1eDhtREtPZVZPZHZLU0hNM0J4UTVndzhDWUxR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Arsenal v Real Madrid: Struggles go on for Vinicius Junior as Gunners search for cutting edge up front",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Arsenal v Real Madrid: Struggles go on for Vinicius Junior as Gunners search for cutting edge up front",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/09/arsenal-v-real-madrid-struggles-go-on-for-vinicius-junior-as-gunners-search-for-cutting-edge-up-front/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "REWE Group Secures Offshore Wind Energy Supply From Ørsted",
+    "summary": "",
+    "sources": [
+     {
+      "source": "ESM Magazine",
+      "title": "REWE Group Secures Offshore Wind Energy Supply From Ørsted",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFY4MDdWLUYycFlJV3lKOUhXUnVXOFowcG5DdjlNQWxLX2RRTnltVi1WNGp2Q09nd296TkNPajAxVEprVV9NNlBfd2N3RHl5TE9OTVlnQUw2RUQ3Z0drRDMxcXhYTUQ4VGJyY3JaUE4yMm1ZRklIX1JiOHNDQktqYTdDN3JNNnNZZk5DSWE1dzJ4ZGo3OWNJNThxQVBMUXU2NldxOC1faW9iZw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+    "summary": "Crude oil prices reversed a dip from earlier this week after more reports about tankers hitting mines in the Strait of Hormuz and one LNG tanker getting targeted with a projectile. At the time of writing, Brent crude was",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Belgian electricity imports hit record levels amid nuclear power plant maintenance",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Belga Share",
+      "title": "Belgian electricity imports hit record levels amid nuclear power plant maintenance",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtGQ1dSeXBiYk8yaGFEX2I3MTg4a0l4M1NSMGd0aWFHYmx2ZThIbWlFSnI4REduMXFCQmZCeEo5eW9QUTliZXhBZjJ2dEJiZXkwUmthdnRmN2s1cWdzUzhZV05GdjZvR3liUlh6OEdlbG81TTEyMWVCQjc4cTc3X21fMFFnTlRmNUtkSm0tM21mdjNHZjdLR0RGallFY3NGZE9NSDVGQUhkUS1vZWZVaGdLa01HZWFiSVpmeFViX2FUVmVDNkFGRHVnS1JHaThV?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic bans using Claude to develop attacks on widely used cryptography, even for vetted security researchers",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Dealroom",
+      "title": "Anthropic bans using Claude to develop attacks on widely used cryptography, even for vetted security researchers",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXRZTk5xT3gxWkpwTGN0c1J1M0VTeDMtMjVRYVpDWkxQa2tiOGVfdkVoQnI1OFh0RDlBd28ySVNYLXBQWjBSS0cxcjU0V254NlVCSGtqcnJzQUVXc09RekxHT0ZUNnJBbzBRNE1DcUJLSE15Y094TTFhOW1sb0VFTjQ5ZFlaa21xblZBZFJ2MnZkc3ZCcmdCT0FuVGFWTm1iMFp1cXR5MHVJcGkzTFg5U0JIXzdvM2RNeTd3VW1ObUdPSk1WR1VLMDBBQ2J0anZiVlZpQ3BfbW1Vb0puVEE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Economist",
+      "title": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWlEWEJ6Qkl1M3pPekNBVkZrUm1Fc3M5R2p3ajVhbXdackQ3NllrN3BscVUyMW44M3cta0sxbF9LbDU4alh3bV92S2hOQWJqY0ExU3pKc001b1dTZjZxc0NoMFBYb2xLR1dFeWJRQ1NzTExUY3NVX1Nhc1hTblQxdzFrTTV6ZDNrZlZCT21oam1jNllWamY0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Digiday",
+      "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkZGOUx2MGpzcWpIWHBUSEVhRW9QN3YyUmV5ZU96NGxFVDRKb1poQ3dPR2tPVWNGa01pSlV2dUI4OGJ6R0VfOFFjMGo4NnpQb3lqYWxNeEduazBuUjJLXy1zWTdtTHhxei1tZTlRUUZXZURXQnRoX0Yxdy1RWlJqc2drQ3FmLW5FMWt1aXhEWVNXa1J2ekZCVE0zZHJfbXFaZDZmaGYxY2hrTjhmdWc?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+    "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+    "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Outlook classic users will dodge a 2027 forced migration bullet",
+    "summary": "Microsoft hands migration control to IT administrators.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 380,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
