@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "Friday, 11 December 2026",
+ "generatedAt": "2026-12-11T07:49:48.309Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chua9D6bNrMQA4yA56p1e\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7046.56982421875,
+    "asOf": "2026-12-10",
+    "d1": -2.9139978688861072,
+    "w1": -4.852972289931193,
+    "m1": -6.307203237839194,
+    "ytd": 2.9372554848988384,
+    "spark": [
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 52.119998931884766,
+    "asOf": "2026-12-10",
+    "d1": -3.2844692481174267,
+    "w1": -6.360044781228893,
+    "m1": -8.06138614487654,
+    "ytd": 2.056000084854046,
+    "spark": [
+     56.69,
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23334.33984375,
+    "asOf": "2026-12-10",
+    "d1": -3.029669936595665,
+    "w1": -5.807445820987519,
+    "m1": -6.907916446705848,
+    "ytd": 0.39733950683110836,
+    "spark": [
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 49148.58984375,
+    "asOf": "2026-12-10",
+    "d1": -3.127183712236118,
+    "w1": -3.9257312010338294,
+    "m1": -5.903100087620081,
+    "ytd": 2.258065984287319,
+    "spark": [
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10877.2998046875,
+    "asOf": "2026-12-10",
+    "d1": -0.9190977467151921,
+    "w1": -0.4502832134031941,
+    "m1": 0.3857671975220341,
+    "ytd": 9.524330677025226,
+    "spark": [
+     10835.5,
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6120.9599609375,
+    "asOf": "2026-12-10",
+    "d1": -1.4385753757421949,
+    "w1": -1.6082566730619559,
+    "m1": -4.261122345977593,
+    "ytd": 5.602612289679958,
+    "spark": [
+     6393.3901,
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10145.93,
+    "asOf": "2026-12-10",
+    "d1": 0.1801002992785105,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3706.10009765625,
+    "asOf": "2026-12-11",
+    "d1": -1.0598523854548816,
+    "w1": -2.040545295787143,
+    "m1": -7.3590776738845145,
+    "ytd": -14.627628612913925,
+    "spark": [
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3706.1001
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.34000015258789,
+    "asOf": "2026-12-11",
+    "d1": -1.2823718809812363,
+    "w1": -5.128819415334143,
+    "m1": -16.462674737963365,
+    "ytd": -38.20401161629501,
+    "spark": [
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.34
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 86.80000305175781,
+    "asOf": "2026-12-11",
+    "d1": -3.748056378332012,
+    "w1": -5.2711932188560535,
+    "m1": -6.425182133695513,
+    "ytd": 42.64585904414279,
+    "spark": [
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     86.8
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 78.75,
+    "asOf": "2026-12-11",
+    "d1": -3.857897107592435,
+    "w1": -5.291643349530772,
+    "m1": -8.991100068243979,
+    "ytd": 37.147339796661086,
+    "spark": [
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     78.75
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.496500015258789,
+    "asOf": "2026-12-11",
+    "d1": 0.39269609133744077,
+    "w1": -1.461098106893246,
+    "m1": -12.399392639631328,
+    "ytd": -2.371227290736672,
+    "spark": [
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.4965
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.9839999675750732,
+    "asOf": "2026-12-11",
+    "d1": 0.251635393076286,
+    "w1": 11.160709949837637,
+    "m1": 23.919131382137383,
+    "ytd": 8.084640533550493,
+    "spark": [
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.984
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2950851917266846,
+    "asOf": "2026-12-11",
+    "d1": -0.7627973187227112,
+    "w1": -0.11525768680323391,
+    "m1": -2.454187247672055,
+    "ytd": -3.8340976590106637,
+    "spark": [
+     1.3277,
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2951
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0814317464828491,
+    "asOf": "2026-12-11",
+    "d1": -0.7137523993309782,
+    "w1": 0.010803985171199617,
+    "m1": -2.531637681463061,
+    "ytd": -7.94204139230794,
+    "spark": [
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0814
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.928999900817871,
+    "asOf": "2026-12-10",
+    "d1": -0.1620396461572593,
+    "w1": -2.8959871280275777,
+    "m1": -1.0836825801226169,
+    "ytd": 18.400186748806817,
+    "spark": [
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "price": 6.93,
+      "d1": 7.441860465116272,
+      "shariah": false
+     },
+     {
+      "ticker": "CPRT",
+      "name": "Copart",
+      "price": 31.95,
+      "d1": 4.4800523217789445,
+      "shariah": true
+     },
+     {
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "price": 3162.05,
+      "d1": 2.6472975166369155,
+      "shariah": true
+     },
+     {
+      "ticker": "BG",
+      "name": "Bunge Global",
+      "price": 90.21,
+      "d1": 2.3717657739446087,
+      "shariah": false
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 322.66,
+      "d1": 1.9881783987103774,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "price": 233.57,
+      "d1": -11.610217596972566,
+      "shariah": true
+     },
+     {
+      "ticker": "URI",
+      "name": "United Rentals",
+      "price": 1048.82,
+      "d1": -10.239886347103484,
+      "shariah": true
+     },
+     {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "price": 296.9,
+      "d1": -8.920792686667905,
+      "shariah": true
+     },
+     {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "price": 98.11,
+      "d1": -8.709407276449241,
+      "shariah": false
+     },
+     {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 85.43,
+      "d1": -8.55277242560479,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 655.2,
+      "d1": 21.92035727577225
+     },
+     {
+      "ticker": "STJ",
+      "name": "St. James's Place",
+      "price": 1101,
+      "d1": 5.057251908396947
+     },
+     {
+      "ticker": "WEIR",
+      "name": "Weir",
+      "price": 2380,
+      "d1": 4.020979020979021
+     },
+     {
+      "ticker": "CNA",
+      "name": "Centrica",
+      "price": 160.8,
+      "d1": 2.714787607793037
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 297,
+      "d1": 2.413793103448276
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "HLN",
+      "name": "Haleon",
+      "price": 361.6,
+      "d1": -2.8740263228579073
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2886,
+      "d1": -2.664418212478921
+     },
+     {
+      "ticker": "RTO",
+      "name": "Rentokil Initial",
+      "price": 380,
+      "d1": -2.564102564102564
+     },
+     {
+      "ticker": "RKT",
+      "name": "Reckitt",
+      "price": 5558,
+      "d1": -2.2511431586352444
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3519,
+      "d1": -2.25
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Financial Markets Daily Report 11 December 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "CaixaBank Research",
+      "title": "Financial Markets Daily Report 11 December 2026",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUp1WmJkLXlSUmdBZFo4aHQ5bFZrTVhqQlVtbC1LdUN4UGpwakw0VFplcVduNjdnbGxORVV4ekMwSzBsa2FHeUctQXBoQUl4ZTZvR2ZqTXAwMTNZVWhaQWxiQ2l5aTlmWXhmcHpYSWw4Z3dYeE1JV2pLR2lZdW1xd3FIcjgxRnB0Wm9VenZ4d1E1NlpTSzZhczJOY1hodw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+    "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Politico",
+      "title": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+      "link": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Don McLean, singer of American Pie, dies at 81",
+    "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "UK economy stalls in October but overall growth robust, says ONS",
+    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "UK economy stalls in October but overall growth robust, says ONS",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UK economy flatlines with surprise no growth recorded in October",
+    "summary": "The UK economy surprisingly flatlined, according to latest official figures.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "UK economy flatlines with surprise no growth recorded in October",
+      "link": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Caught up in the Spanish paella: Madrid's politics wreck EU budget talks",
+    "summary": "Good morning. Luca Bertuzzi here with your Friday newsletter. In today's edition: Spain's messy handover derails the EU budget talks, Montenegro hits a snag over voting rights on the road to membership, and EU ambassador",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Caught up in the Spanish paella: Madrid's politics wreck EU budget talks",
+      "link": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+    "summary": "A moderate earthquake shook Caracas and the neighbouring coastal state of La Guaira on Thursday 10 December 2026, sending frightened residents into the streets. The tremor revived memories of June's devastating earthquak",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+      "link": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Chinese CZ-2F rocket stage burns up over Portugal, Air Force says",
+    "summary": "After several reports of strange objects being sighted in the sky, the Air Force stated that the phenomenon is linked to the atmospheric re-entry of a space object in rocket stage.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Chinese CZ-2F rocket stage burns up over Portugal, Air Force says",
+      "link": "https://www.euronews.com/2026/12/11/chinese-cz-2f-rocket-stage-burns-up-over-portugal-air-force-says"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Saudi Arabia Is Trying Shock Therapy With Iran",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Foreign Policy",
+      "title": "Saudi Arabia Is Trying Shock Therapy With Iran",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnBrTlZwbkJOMEVLVWtDeW1Ybm9lYkVXZTMxSm5RbXNBekJ6WXFlYnVBdnVyRTFPajBxVFJDc0F4MjhMQzlIdzVjR2R5Ml94aWU3WFJlMWFwazFKaVZkNVlKSlQ2aXNXdGlXV015d0x6d251bkVHRG1MSkZaVmtvc3FNeUtxTVlrcU52bnFyWEluTU9hR0xJaFprZFJuQkJpMktid3c3T3FnVk1KLUg4?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'New chapter': World leaders hopeful on Eisenkot's first day of new job",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "'New chapter': World leaders hopeful on Eisenkot's first day of new job",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/11/new-chapter-world-leaders-hopeful-on-eisenkots-first-day-of-new-job/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "AI won't break Bitcoin any time soon as it's too costly, Bybit boss says",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "AI won't break Bitcoin any time soon as it's too costly, Bybit boss says",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/11/ai-wont-break-bitcoin-any-time-soon-as-its-too-costly-bybit-boss-says/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "New York's Second Offshore Wind Farm Feeds First Power into Grid",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Offshore Wind",
+      "title": "New York's Second Offshore Wind Farm Feeds First Power into Grid",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmZYSWZMal90QXVGa3VIWnFQdUx4UmxhSlV1RFZEZnhqaEVwSnU1SEhuLUFIdHpFSWYxWkFyV3l3MjBOOUk3a1BqbDNJcXk2eFZNdVA1RWFLV2xrRGJhQXdqcGxnQkVXT0NGeTgzM2RmOTZMN1dtaEFGaE9pYURkbTZfMkNscmtBX0doYnBEOVpWVk95SFVuYU9oLVcwOEdGRk10M0Zn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Germany to delay 1-GW offshore wind tender",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Renewables Now",
+      "title": "Germany to delay 1-GW offshore wind tender",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNejdfMW5JY01xS3cydVI1enZ0X2RRQ1hFQlhqdEFPTk5yM0pRaUwxVUVWemVuOU1Yb19udVFxOF9vWmlvS0YxRjd2bjZ5NDRBSUJmc05fYUtScVRTWGRlbWtPNEV0R3puWENfajhBQjVUY0loYXVFOUlCR1RacWNYNUU1QXRTVXhUUkE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Ansaldo Energia Gas Turbines For Vietnam LNG Project",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Gas Compression Magazine",
+      "title": "Ansaldo Energia Gas Turbines For Vietnam LNG Project",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzNfTlNzUFo4ZmRQSm95TlFRSE1Sd2pIYThqaFBFQkpqRnA2NVRoQ2xmazVfdjUycTR4TnpZVkxpckxXT3FRMXZfRi1yTmFzT1NIemw3a3ZkRnZjU3VDUGRKWnZUVjhGN0xsVU9WdEpfV0pEUDRDZXp1TGxXaDdIT01hN2syOUZlSEVQeWl3NXlYWGFjQlV4Z09teXFkeHZ5?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "‘This is unpredictable technology’: Anthropic raises chance of ‘catastrophic’ AI risk",
+    "summary": "",
+    "sources": [
+     {
+      "source": "City AM",
+      "title": "‘This is unpredictable technology’: Anthropic raises chance of ‘catastrophic’ AI risk",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWE5yZmI1VDZIU1plc3ZGMHBJV1VJN1ZUVUc5Si1IOGlJbkQxa2QteEZyY3k4dTNGOUgxYXlHMFhRMnVQdjZROFByWHNoRmlPYWJ4Ml8yZFMyYVFLSjh4V3ItLVNCNi03RVNWU1JwQTRtOElxUzdhQ0d2d0J4SUVHd1BvOGlBWWdrTEI0S29Nb210R2IyTjdJT1FIWDIyUVN5am1HRWt6SQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic Warns Of Growing Catastrophic AI Risks As CEO Knocks Huang And Zuckerberg",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Forbes",
+      "title": "Anthropic Warns Of Growing Catastrophic AI Risks As CEO Knocks Huang And Zuckerberg",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVlPaTluaXlheW9qQk9WZlFSOU1qZ2VXc0c4TGhheXVrZzhkblR1YzBRNjJCQXBMdGZwSlRjLTVwUXFHVEtHOUhIRWhKZk8zd083R0cxRUtIcndtS3AyX2ZNWHFlNTlfQ2VWQnE1OW5xWWpaeG52ZEx4UEx5VmVSZmkwdHpYYmF3ZXNqa0FCWW14N204OHVBNm5SZmtZV19Oajg0dHY3YmhwMEhyWkNTYmJxYXNRenQxWVpvVDdUN2psZUNiTF8tT0h1eTFWZUluOVdv?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+    "summary": "Jake Strasser read his speech from his phone. | Image: The Game Awards Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd tha",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Fallout season 3 streams in the summer",
+    "summary": "The Fallout TV series. | Image: Amazon It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trai",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Fallout season 3 streams in the summer",
+      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 382,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
