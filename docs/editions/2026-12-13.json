@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-13",
+ "dateLabel": "Sunday, 13 December 2026",
+ "generatedAt": "2026-12-13T10:35:31.215Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyaQ4RdyhBGEAHQTjcmP\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7066.169921875,
+    "asOf": "2026-12-11",
+    "d1": 0.2781509038466536,
+    "w1": -3.1642824846954367,
+    "m1": -7.260564106869241,
+    "ytd": 3.223576391425024,
+    "spark": [
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 52.41999816894531,
+    "asOf": "2026-12-11",
+    "d1": 0.5755933292566134,
+    "w1": -3.6397119510955824,
+    "m1": -9.213722471202306,
+    "ytd": 2.6434276134485892,
+    "spark": [
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23587.9609375,
+    "asOf": "2026-12-11",
+    "d1": 1.0869006599213102,
+    "w1": -2.475808589580875,
+    "m1": -7.375381067835884,
+    "ytd": 1.488558852474294,
+    "spark": [
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 48993.87890625,
+    "asOf": "2026-12-11",
+    "d1": -0.3147820476474441,
+    "w1": -3.480856363510159,
+    "m1": -6.6543018772465325,
+    "ytd": 1.9361759502973048,
+    "spark": [
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10790.900390625,
+    "asOf": "2026-12-11",
+    "d1": -0.7943093930836287,
+    "w1": -1.6890884666189967,
+    "m1": -0.6646281572129846,
+    "ytd": 8.65436863074564,
+    "spark": [
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6075.43017578125,
+    "asOf": "2026-12-11",
+    "d1": -0.7438340627419585,
+    "w1": -2.0335249387556047,
+    "m1": -5.056271556952093,
+    "ytd": 4.817104088323993,
+    "spark": [
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10119.48,
+    "asOf": "2026-12-13",
+    "d1": -0.2606956681152021,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3743.699951171875,
+    "asOf": "2026-12-11",
+    "d1": -0.05606539668093113,
+    "w1": -1.0467078250512039,
+    "m1": -6.419198820850519,
+    "ytd": -13.76149208830522,
+    "spark": [
+     4000.5,
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.68199920654297,
+    "asOf": "2026-12-11",
+    "d1": -0.5033839874295633,
+    "w1": -4.380184115534318,
+    "m1": -15.80347570453078,
+    "ytd": -37.71637503366837,
+    "spark": [
+     51.881,
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.682
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 83.04000091552734,
+    "asOf": "2026-12-11",
+    "d1": -7.917497633051843,
+    "w1": -9.374655238866334,
+    "m1": -10.47865566715706,
+    "ytd": 36.466726372792664,
+    "spark": [
+     92.76,
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     83.04
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 77.19999694824219,
+    "asOf": "2026-12-11",
+    "d1": -5.750221588679995,
+    "w1": -7.155748007755465,
+    "m1": -10.78238987943564,
+    "ytd": 34.447926523958984,
+    "spark": [
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.464000225067139,
+    "asOf": "2026-12-11",
+    "d1": -0.2009073928224641,
+    "w1": -2.043740448083308,
+    "m1": -12.917358863950366,
+    "ytd": -2.9484882060302366,
+    "spark": [
+     6.2745,
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.464
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.9709999561309814,
+    "asOf": "2026-12-11",
+    "d1": -0.07549121786898665,
+    "w1": 10.797986427437401,
+    "m1": 23.514776427513667,
+    "ytd": 7.7319543951713445,
+    "spark": [
+     3.215,
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2917894124984741,
+    "asOf": "2026-12-12",
+    "d1": 0.07880653674039614,
+    "w1": -0.5180055706828585,
+    "m1": -2.3691461593926015,
+    "ytd": -4.078824095095522,
+    "spark": [
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2918
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0761945247650146,
+    "asOf": "2026-12-11",
+    "d1": -1.194581720189797,
+    "w1": -0.47353426026381346,
+    "m1": -3.0036632397995775,
+    "ytd": -8.38786512708153,
+    "spark": [
+     1.1095,
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.882999897003174,
+    "asOf": "2026-12-11",
+    "d1": -0.9332522771417476,
+    "w1": -2.767820460074762,
+    "m1": -2.3009252625037138,
+    "ytd": 17.295214309833497,
+    "spark": [
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "price": 113.19,
+      "d1": 10.807635829662253,
+      "shariah": false
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 350.8,
+      "d1": 8.721254571375436,
+      "shariah": true
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 255.83,
+      "d1": 6.956812575776586,
+      "shariah": true
+     },
+     {
+      "ticker": "LUV",
+      "name": "Southwest Airlines",
+      "price": 43.74,
+      "d1": 6.839276990718135,
+      "shariah": false
+     },
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 225.77,
+      "d1": 6.7773363601967525,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "price": 300.8,
+      "d1": -8.845722597654474,
+      "shariah": false
+     },
+     {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "price": 89.64,
+      "d1": -8.633166853531748,
+      "shariah": false
+     },
+     {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "price": 39.98,
+      "d1": -8.260670032124832,
+      "shariah": false
+     },
+     {
+      "ticker": "HAL",
+      "name": "Halliburton",
+      "price": 27.82,
+      "d1": -7.972213033410521,
+      "shariah": true
+     },
+     {
+      "ticker": "CF",
+      "name": "CF Industries",
+      "price": 107.03,
+      "d1": -7.389460932768014,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "SN",
+      "name": "Smith & Nephew",
+      "price": 1236,
+      "d1": 4.171934260429835
+     },
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 115.5,
+      "d1": 3.680430879712741
+     },
+     {
+      "ticker": "IAG",
+      "name": "International Airlines Group",
+      "price": 470.6,
+      "d1": 3.3831282952548407
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3666,
+      "d1": 3.209459459459459
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 684.2,
+      "d1": 2.7327327327327398
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 227.2,
+      "d1": -6.270627062706277
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 541.3,
+      "d1": -5.051745307840742
+     },
+     {
+      "ticker": "SHEL",
+      "name": "Shell plc",
+      "price": 3591.5,
+      "d1": -4.936474325039703
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4366,
+      "d1": -4.043956043956045
+     },
+     {
+      "ticker": "PRU",
+      "name": "Prudential plc",
+      "price": 920.2,
+      "d1": -4.025865665415093
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+    "summary": "",
+    "sources": [
+     {
+      "source": "WSJ",
+      "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Tired of AI Stock Volatility? These 3 Dividend Stocks Offer Stability and Rising Cash Returns",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "title": "Tired of AI Stock Volatility? These 3 Dividend Stocks Offer Stability and Rising Cash Returns",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0NIckNCRnRYUnk4UFA4bGZvQ3R4SXpJcGVBWDdQc0JiVXowSGlEeUpFTllDd1pVSlloNFlPNkMyUmNINEpWSmFkdDQzR0tjeGlNMmRLU0ZwSlVpcDdLakxmcHZsMXNoODdaNFB4M3F0bXdTZHFRbk1jbU93M3dxZFduTmFvSTF2S2JRa0stWC0xMkwyQi1J?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "The Debt Markets Are Pushing Back On The AI Build - TalkMarkets",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Howl.Link",
+      "title": "The Debt Markets Are Pushing Back On The AI Build - TalkMarkets",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xSGgzdERzUGdSMDFOYnBCc3BCRGVRRXJQcnlBN1BiWmk2S0xJUF9saDZHT3NvVDZEMm9V?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+    "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
+    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+    "summary": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+      "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+    "summary": "Lucy Matthews works and gets Universal Credit, but says she cannot afford to have her tooth fixed.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+      "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
+    "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "AI on the battlefield: Inside a German-Ukrainian drone project",
+    "summary": "AI is making weapons systems faster and more precise, but it also brings new risks. A representative of the company behind BARS, a Ukrainian missile-drone being developed at a secret site in Germany, explains why fully a",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "AI on the battlefield: Inside a German-Ukrainian drone project",
+      "link": "https://www.euronews.com/2026/12/13/ai-on-the-battlefield-inside-a-german-ukrainian-drone-project"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "One dead and several injured after Flixbus coach crashes on way to Hamburg",
+    "summary": "At the time of the incident, large parts of northern Germany were experiencing wintry road conditions, with snow and ice causing traffic disruption across the region. It is unclear whether this played a role in the crash",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "One dead and several injured after Flixbus coach crashes on way to Hamburg",
+      "link": "https://www.euronews.com/2026/12/13/one-dead-and-several-injured-after-flixbus-coach-crashes-on-way-to-hamburg"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Trump plays down reports of possible US military action against Cuba",
+    "summary": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Trump plays down reports of possible US military action against Cuba",
+      "link": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Saudi Arabia executes man convicted of terrorism-related crimes",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Saudi Arabia executes man convicted of terrorism-related crimes",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/13/saudi-arabia-executes-man-convicted-of-terrorism-related-crimes/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Getting the win for the UAE': Zamzam Al Hammadi maintains perfect PFL record",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "'Getting the win for the UAE': Zamzam Al Hammadi maintains perfect PFL record",
+      "link": "https://www.thenationalnews.com/sport/combat-sports/2026/12/13/getting-the-win-for-the-uae-zamzam-al-hammadi-maintains-perfect-pfl-record/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Escaped tiger captured after eight-day hunt in India",
+    "summary": "Escaped tiger captured after eight-day hunt in India",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Escaped tiger captured after eight-day hunt in India",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Hyundai E&C, Westinghouse advance Bulgarian nuclear project",
+    "summary": "",
+    "sources": [
+     {
+      "source": "KED Global",
+      "title": "Hyundai E&C, Westinghouse advance Bulgarian nuclear project",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Pc0RMU0R4aDlkTXRobWlLNzZXS2xyajdQdElOVWtxUzNLWTFSMG1lWWo0UEdtNVEtNmpVcHd2dlJtR3R1MXVHQWdpM0JWbU1qb000NDY0a0VRSi04T0N6TW8wN2JsVFcxOWowWFRMQmp4S1lXSFdDQmxjLWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Propel Ireland has selected Insight Marine to lead Propel4Offshore",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Ocean Energy Resources",
+      "title": "Propel Ireland has selected Insight Marine to lead Propel4Offshore",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS3c4STZvbS1HazNpdmVyWjhyZkN2TU1OUWE5d3Vhb1BQUXlXUC0zZlUwd0NHR2NzVFFvMnk5M1ZIWWdrZUhBNHpydHdzS25aNlFUWlJ1UXY5bTRyQU1nbHctS0VFTmNQZDRCSE5taF9FZ0pKZUhFcDNUWkJjSXUtNGk3WXNEdXRJUVpCcl9Na2pNLUJnYlM0TzdnYzhCb2NoOTV6bU4xeHlhR2lmcG53TmhR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Woodside Struggles to Sell LNG Volumes at Louisiana LNG Plant, Sources Say",
+    "summary": "",
+    "sources": [
+     {
+      "source": "EnergyNow.com",
+      "title": "Woodside Struggles to Sell LNG Volumes at Louisiana LNG Plant, Sources Say",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTlwcGJmZ3FSQnlEM0ItU0ZDT3JnVjNjbUhGMFhXXzR4NFo0c2xaQjVRbFJCV1BVYjlpWmMwWVVxVUVUNlB1Zkx4TFhrdjB5b19OUWdBX1lvcjZjUWRZalFKekxGU0xxT1JBTl9rSm5sSmVPRlZmeld1dXZJeGc2WnpOdmVBOTUwY1FMUGFOQmFvNXdndDIwLTRhY2ItZEVhVjRJYUJ6Zw?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Artificial intelligence in Mirage 2000D: Thales flight AI",
+    "summary": "",
+    "sources": [
+     {
+      "source": "KarloBag.eu",
+      "title": "Artificial intelligence in Mirage 2000D: Thales flight AI",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWFyM2ltX2k0dS16ZkRkRHV0QU5nN2txcDhpOG1oSlZRbGpZZGpiQnZpSzV6V29vQzFvMDk2Ql9JVkdQdmVxeVlDZE1HekdVb2ZsZmxMY0dZRk5pSUFUaC1tOWU1VDV0WGR3bGhJRzN0UmZ4Zm9hUm5VOEVoRDBETFBuRzZ2TGRqaXBQNHRycTBHOWdWbzJVcXVMT0I3WFpUU243a0JGajlzMmRjQkV0eExxX2xwWEdoaEIyMEdR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "I’m an investor who passed on Anthropic before its colossal IPO. Here’s why I still wouldn’t buy the stock.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Business Insider",
+      "title": "I’m an investor who passed on Anthropic before its colossal IPO. Here’s why I still wouldn’t buy the stock.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUZzU2Q2Tzh5ZElsaUxRd1FzQ3R6OGpLcWQ4a19xSEVRVEd3OGNya1FNMWRIcklCd3l3N0JIOS1DTWJaWlJUdUFhN2hxSmFQSHFCVlZ6YmdEUHBMLU8weEZjVGNnNnN0VVo3NVNZR2lPcm9XemhWbEotU2lybzdWSWswanFNU0JHTXl3a25BMnRkNjhabnFreGFB?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI Reportedly Misses Revenue Target by 42%",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Gizmodo",
+      "title": "OpenAI Reportedly Misses Revenue Target by 42%",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 280,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
