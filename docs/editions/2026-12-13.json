@@ -1,13 +1,13 @@
 {
  "date": "2026-12-13",
  "dateLabel": "Sunday, 13 December 2026",
- "generatedAt": "2026-12-13T10:35:31.215Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyaQ4RdyhBGEAHQTjcmP\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-12-13T10:44:11.351Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Netanyahu is out, oil has sunk to its lowest since August on Iran peace hopes, and Wall Street has had a bruising week.",
  "markets": {
-  "summary": "",
+  "summary": "Covers 11–13 December. Wall Street fell about 3% on Thursday on AI-financing and rate fears, then partly recovered on Friday as oil slid; the S&P 500 still lost 3.2% over the week. The FTSE 100 fell 0.8% on Friday, ending a two-week winning streak as oil and bank shares dropped.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -41,7 +41,8 @@
      7258.0698,
      7046.5698,
      7066.1699
-    ]
+    ],
+    "note": "Down 3.2% on the week despite Friday's bounce"
    },
    {
     "symbol": "SPUS",
@@ -110,7 +111,8 @@
      24063.3809,
      23334.3398,
      23587.9609
-    ]
+    ],
+    "note": "Tech rebounded Friday after Thursday's AI-led rout"
    },
    {
     "symbol": "^DJI",
@@ -178,7 +180,8 @@
      10978.2002,
      10877.2998,
      10790.9004
-    ]
+    ],
+    "note": "Oil and bank shares fell; UK GDP was flat in October"
    },
    {
     "symbol": "^STOXX50E",
@@ -217,9 +220,9 @@
    {
     "symbol": "^TASI.SR",
     "label": "Tadawul (Saudi)",
-    "price": 10119.48,
+    "price": 10118.71,
     "asOf": "2026-12-13",
-    "d1": -0.2606956681152021,
+    "d1": -0.2682849181888813,
     "w1": null,
     "m1": null,
     "ytd": null,
@@ -330,7 +333,8 @@
      89.7,
      90.18,
      83.04
-    ]
+    ],
+    "note": "Reported settlement was $84.77, down 6%: lowest since August on Iran peace hopes"
    },
    {
     "symbol": "CL=F",
@@ -365,7 +369,8 @@
      82.01,
      81.91,
      77.2
-    ]
+    ],
+    "note": "Fell with Brent on hopes of de-escalation in the Iran war"
    },
    {
     "symbol": "HG=F",
@@ -540,7 +545,8 @@
      4.937,
      4.929,
      4.883
-    ]
+    ],
+    "note": "Bonds gained as falling oil eased inflation worries"
    }
   ],
   "movers": {
@@ -551,7 +557,8 @@
       "name": "United Airlines Holdings",
       "price": 113.19,
       "d1": 10.807635829662253,
-      "shariah": false
+      "shariah": false,
+      "note": "Airlines jumped as oil fell"
      },
      {
       "ticker": "AVGO",
@@ -572,7 +579,8 @@
       "name": "Southwest Airlines",
       "price": 43.74,
       "d1": 6.839276990718135,
-      "shariah": false
+      "shariah": false,
+      "note": "Airlines jumped as oil fell"
      },
      {
       "ticker": "TER",
@@ -595,21 +603,24 @@
       "name": "Principal Financial Group",
       "price": 89.64,
       "d1": -8.633166853531748,
-      "shariah": false
+      "shariah": false,
+      "note": "Suspected cyber incident has locked customers out of retirement accounts"
      },
      {
       "ticker": "APA",
       "name": "APA Corporation",
       "price": 39.98,
       "d1": -8.260670032124832,
-      "shariah": false
+      "shariah": false,
+      "note": "Fell with oil"
      },
      {
       "ticker": "HAL",
       "name": "Halliburton",
       "price": 27.82,
       "d1": -7.972213033410521,
-      "shariah": true
+      "shariah": true,
+      "note": "Fell with oil"
      },
      {
       "ticker": "CF",
@@ -651,7 +662,8 @@
       "ticker": "MRO",
       "name": "Melrose Industries",
       "price": 684.2,
-      "d1": 2.7327327327327398
+      "d1": 2.7327327327327398,
+      "note": "Still rising on an £8.8bn takeover approach"
      }
     ],
     "losers": [
@@ -659,19 +671,22 @@
       "ticker": "ITH",
       "name": "Ithaca Energy",
       "price": 227.2,
-      "d1": -6.270627062706277
+      "d1": -6.270627062706277,
+      "note": "Fell with oil"
      },
      {
       "ticker": "BP",
       "name": "BP",
       "price": 541.3,
-      "d1": -5.051745307840742
+      "d1": -5.051745307840742,
+      "note": "Fell with oil"
      },
      {
       "ticker": "SHEL",
       "name": "Shell plc",
       "price": 3591.5,
-      "d1": -4.936474325039703
+      "d1": -4.936474325039703,
+      "note": "Fell with oil"
      },
      {
       "ticker": "CCC",
@@ -693,192 +708,498 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
-    "summary": "",
+    "headline": "AI funding fears and an oil slump whipsaw markets",
+    "summary": "The S&P 500 sank 2.9% on Thursday as investors questioned who will pay for the AI build-out and bet on more Fed rate rises. Brent then settled 6% lower on Friday at $84.77, its lowest since August, after the US House voted to curb the Iran war and Netanyahu left office.",
     "sources": [
      {
-      "source": "WSJ",
-      "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5"
+      "source": "Reuters",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+     },
+     {
+      "source": "Boston Herald",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5"
+     },
+     {
+      "source": "The Eastern Herald",
+      "title": "S&P 500 Today, Dec 12, 2026: Index Ends Week Down 3.2% at 7,066",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UWmE4TlhWZUNiWkJ0c1J6eHRIeUtvMU14WXFPTTZRUlBMcGZCRHNDRTEzNDhxMGxMeEVUUTI3aTE2cXZ0VmNnZF9XVjQ5ajVaZ1lWSjdzSjA0bFluU3h2MnR4UWU0QVhwc2Z5dkR3UzE?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "title": "Oil prices slump 6% to lowest since August on easing Iran war concerns",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5"
+     },
+     {
+      "source": "OilPrice",
+      "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+      "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+     },
+     {
+      "source": "BBC",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONnd4TTZnbktDWlp3Q2dwX2VodkNMQlRuNndVbzNlQXR3Y3BaVVRWM0pVek9PX0c3UTNwU011cjRkdFhrdXRZWVBjcWhET21qblJaeUt4Y2s5MjM0d0E?oc=5"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
+     },
+     {
+      "source": "www.thenationalnews.com",
+      "title": "Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlczQjAwX0Z1MVBXREFUa0RQMllFd3VEZ3B6UHJRYTNNOE05R1p0SWhhTm8wWjF3TEJyYkFNWUNqMk1HV0pXRUtrUGpaM2JLeGtQeVJYTS16TUp1ZDV4anIwcklVcUp3d0t5Q3IteWhyUDhwZGRvNXFNbG1VdEJycFdQYXZOSjVlNE5TOF9SY2VYa0MtekRUT3AwQ0phOGJTRjRYRjVfRVdVS0Z4VG5SU19RclVIeTg?oc=5"
      }
     ]
    },
    {
-    "category": "markets",
-    "headline": "Tired of AI Stock Volatility? These 3 Dividend Stocks Offer Stability and Rising Cash Returns",
-    "summary": "",
+    "category": "economy",
+    "headline": "Bank of England now expected to raise rates on Thursday",
+    "summary": "Most economists in a Reuters survey now expect a rise to 4.25% on 17 December, having previously leaned towards a hold. Markets put the chance at about 87%, even though the UK economy did not grow in October.",
     "sources": [
      {
-      "source": "Yahoo Finance",
-      "title": "Tired of AI Stock Volatility? These 3 Dividend Stocks Offer Stability and Rising Cash Returns",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0NIckNCRnRYUnk4UFA4bGZvQ3R4SXpJcGVBWDdQc0JiVXowSGlEeUpFTllDd1pVSlloNFlPNkMyUmNINEpWSmFkdDQzR0tjeGlNMmRLU0ZwSlVpcDdLakxmcHZsMXNoODdaNFB4M3F0bXdTZHFRbk1jbU93M3dxZFduTmFvSTF2S2JRa0stWC0xMkwyQi1J?oc=5"
+      "source": "Reuters",
+      "title": "BoE to hike rates to 4.25% on December 17, majority view flips from hold",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5"
+     },
+     {
+      "source": "London Insider",
+      "title": "Markets Price 87% Chance Of Bank Of England Hike As Stagnant Economy Weighs On FTSE 100 (IMB.L, BA.L)",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOck5hQkN5bUtzLV91V0pWV1dYQlJhcXIyZ1RkbVc0R1ZSaEtZd0ZPQjdLcDQtanJWUmVrU1duU29QZUFYd3hBWHFxOUtXcl9vUFFLYTg3T0xtakgzUUtTbjVQLVVRUGgwZXV5QkZmbDY2Mzg5TFY2SXdiRXpiazBYMm9mZjVRZzBSa2pwUkdBM0xuSnFNZE5LLWFENG0tT2VCV0hKVzh0blFwNnFXbkwyNDNSSTdsN1Y4Mm9sMGlLWHE5SmVp?oc=5"
      }
     ]
    },
    {
-    "category": "markets",
-    "headline": "The Debt Markets Are Pushing Back On The AI Build - TalkMarkets",
-    "summary": "",
+    "category": "companies",
+    "headline": "Nvidia to keep ownership of some AI systems sent abroad",
+    "summary": "Jensen Huang told a House committee that Nvidia will lease rather than sell some systems to overseas cloud firms, to stop chips being diverted to China. Lawmakers from both parties said his testimony left them unsatisfied, and Nvidia takes on the risk of ageing hardware.",
     "sources": [
      {
-      "source": "Howl.Link",
-      "title": "The Debt Markets Are Pushing Back On The AI Build - TalkMarkets",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xSGgzdERzUGdSMDFOYnBCc3BCRGVRRXJQcnlBN1BiWmk2S0xJUF9saDZHT3NvVDZEMm9V?oc=5"
+      "source": "The Verge",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanRDaFVEX2xDQkVOdzdrQ0g5MlotUUxZWHpLQXY4S05MWHlUdGhRUlJuZWwzS3VxZkFVaVo0UEpnS3ZPUlVWU1BGMGRPZ3A4OFBmN0RTTWNvQ0VWOTZEUVVleVVBM0tkUURFXzY4MjRwOFJJZTdzWkluUWN1VkpJQnV6amVHbVBnTndNYg?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+     },
+     {
+      "source": "AP News",
+      "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
      }
     ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Mon 14",
+    "event": "G20 summit in Miami: Trump due to sign a Vietnam trade deal"
+   },
+   {
+    "when": "Mon 14",
+    "event": "Israel's new PM due to set up an inquiry into the 7 October failures"
+   },
+   {
+    "when": "15–16 Dec",
+    "event": "Russia and Ukraine due to swap 3,404 prisoners"
+   },
+   {
+    "when": "Thu 17",
+    "event": "Bank of England rate decision"
+   },
+   {
+    "when": "Thu 17",
+    "event": "Burnham publishes his 10-year plan"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+    "category": "political",
+    "headline": "Shutdown averted as the House votes to end the Iran war",
+    "summary": "Trump signed a stopgap bill on Saturday that funds most federal agencies until 19 March. Days earlier the House backed a resolution seeking to end the Iran war, a fight that also ran through the funding talks.",
     "sources": [
      {
-      "source": "NPR",
-      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-      "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing"
+      "source": "CNBC",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+     },
+     {
+      "source": "AP News",
+      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+     },
+     {
+      "source": "Reuters",
+      "title": "US House backs resolution seeking to end Iran war",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "US inflation stuck at 3.7% as the Fed signals more rises",
+    "summary": "Prices dipped 0.1% in November but the annual rate held at 3.7%, a day after the Fed raised rates to 4–4.25%. Fed governor Christopher Waller argued for further rises, while Chicago's Austan Goolsbee said inflation was getting worse in some areas.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+     },
+     {
+      "source": "BBC Business",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CNBC Finance",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+     },
+     {
+      "source": "Reuters",
+      "title": "Fed policymakers express concerns about inflation path",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-    "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+    "headline": "Gunman kills one in attack on Milwaukee mosque",
+    "summary": "A 19-year-old who livestreamed the attack killed one person and injured another at the Milwaukee Islamic Dawah Center on Friday, before an armed bystander shot him dead. Police called it a targeted attack and recovered body armour marked with a swastika.",
     "sources": [
      {
-      "source": "NPR",
-      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
-    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
-    "sources": [
+      "source": "BBC",
+      "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "source": "NPR",
-      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison"
+      "source": "NPR Politics",
+      "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+     },
+     {
+      "source": "Reuters",
+      "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Gunman bearing swastika kills one in ‘targeted attack’ on Milwaukee mosque",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEIzOFdRUmxNTzk3WXVfd2owN0l6SEktd2RQdlhVR05wV0UtUXNESHE0Q0RHZDFyQXhNZmNTYzlKTGNLNlN3a1dhYUR2MFZKSFdldzRuQnFBbmlZY2lTUlRBTjJTcGNpU3RWUHhfS25GRVAwRzhxWnczSGZCS3hwQ3Y5NUZ3NUY2LVI0S19vRUZZb25zMUUzVl9aeWpJeEl2bUdCRURUdngtZGUz0gGyAUFVX3lxTFBVNnJEWFh2T1daQXEyanYyY0ZWanhBLWVKbndid2k3Zi00eVkyTUxxNGNWWXZvTGxBVUVnSGx4TDVBNEJEWkx6RGw2dG81VE1VMzdleFRQN1ZzcTVGc3Zuc282V0VldGlyLVA0SVZhSzdGUGFDOGp6WkswNEc0TkdsRGVHTmFYNm5oU2JDSHdvR2QwbEFsaFpfZFhNVktCVGRGbWdSTGxGcHpPV3lscU9PM2c?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Gunman kills one after opening fire at Milwaukee Islamic centre in live-streamed shooting",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/11/milwaukee-shooting/"
+     },
+     {
+      "source": "Arab News",
+      "title": "US gunman wearing swastika armor kills one in targeted attack on Milwaukee mosque",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGVfczJ4dUZfUEpaNFBuUGVSS1FETmJVd3RqREQ1WVNHYV9JS1BwcXR5Y0t2RkJrVVZxYlE3SW9qRGpaODZnSFRidS1OQWd4a1lZeTRhR0Z2bFllV1lRbHVTZWd4M2VFMTl5dU92b2dUMlE2V2NhLVBBaV9qdmRHdGlqZlJlM1ZULXZsXzdzZTI0emNrdWRVbTFrZkx6Z19zZ3V6ZFZJWEJxZGNYT2FYOGxzb3NYQTZWalF5NA?oc=5"
      }
     ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
-    "summary": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+    "category": "political",
+    "headline": "Burnham's 10-year plan lands Thursday amid Man City questions",
+    "summary": "Andy Burnham says the plan will undo austerity, with every area promised a youth club, library and green space by 2036. He has also published 54 events and meetings involving Manchester City figures from his time as mayor, after pressure from opposition parties.",
     "sources": [
      {
       "source": "BBC",
-      "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
-      "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss"
+      "title": "Burnham says plan will address 'social vandalism' of austerity",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXhoY2ItQ3c5RGNybEUtMnp0NktQSE1PMUp6Q3g5a183Zkc1U05kOFY2MllhMXdySU1EemxWdllHdUFMSW1LcDdCNk1LZlZDdXB2b2IxeWg1Z0RUN3JBbFNGYkNVT1lUOTdaYXhnS295dVZwUUhKZFpLalZxYkk4Ylh6SmhvdUlMWFhXTTFwanVjVUhqUmJIalB6SFhZZ3k4Um5oWVpDRzdlWl83ZTdrTC12Ung2ZmJOV2VEOWFZdHNUVDJlZmJrc3NB?oc=5"
+     },
+     {
+      "source": "BBC Politics",
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "UK economy failed to grow in October",
+    "summary": "Output was flat when analysts had expected 0.1% growth, as a fall in services cancelled out gains in production and construction. Growth over the three months to October was firmer at 0.6%, with computer programming among the biggest contributors.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "UK economy stalls in October but overall growth robust",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Guardian",
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN292VkpNVXA3LVRJLXpmOElMNXV3QzlBR2Y3T3g1TkZIakt5Q196ZVdhSWpBS3F4ZEgxTFJndDRSVHprWERLemFHbTZiN3djTXFPTEFOOTZndEhHSjJhdzFfSmNuLTkyNkpOSWJQemw0LWxSeGs3TmJSVTNOcTNOS0FsRURQSFlSdkdyMUlKV2hGbUtYX0xNNEhMOA?oc=5"
+     },
+     {
+      "source": "Financial Times",
+      "title": "UK economy unexpectedly failed to grow in October",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhMb3hGMmVTcklQRUlPNDU0c3ZhY0NwU0xiM2pCMzIta3NPRVdKVXp0aUdKeEpZUGF6MjBkdW1JaW5STnZvY0JzSkpqdlhQZi1SQnE3UWpGcWg5UmVLREhrdFVrWnVuQlA2dnJqajRfckoyclZSVFJGMGJFRG9uRjB6UXk?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-    "summary": "Lucy Matthews works and gets Universal Credit, but says she cannot afford to have her tooth fixed.",
+    "headline": "Cyber incident forces UK fusion agency to halt some work",
+    "summary": "The UK Atomic Energy Authority suspended some operations and shut some Microsoft services after finding a breach on Wednesday; it says its sites remain safe. Labour's campaign systems are also offline this weekend after a separate hack.",
     "sources": [
      {
-      "source": "BBC",
-      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-      "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
-    "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.",
-    "sources": [
+      "source": "The Guardian",
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5"
+     },
      {
-      "source": "BBC",
-      "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss"
+      "source": "The i Paper",
+      "title": "Cyber breach at UK nuclear agency raises fears for critical infrastructure",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHV4ZzkyNkNab3dIbjVCNVZQYVIxZ1h4LTl1VTE4WlBYM1gtTXNTV1d1U1YyRmhrZ1pyTVNOZDBZSXhZWHEzUy1Nc1ZXUnV6Y1J3UUtTSlJQLWtqdzVGTmVBM2xRWmtMTndteExIQVlvRXI1VFBxZGNia3had1A1c0pB?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "UK Atomic Energy Authority hit by cyber incident",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDV5ZmNfc2x4MGtnM2dYSVdzWWZFWEtlUFZ4VWF5T2xWcHZHYVl3U0JCa25ucHU4N1ZaMk90UDFUMk00Y0E0VmZxRDFMVUJQb2ZBcHBqT1FIN3pmbGhhVDRhalV5U0xZaUpjMzJwWEUxQndmM0dRRWtQakpCSW1qWGRuQ1hTZERSNUZUZWFwU09BYzFnd3RtZFA1SGRHX2PSAaQBQVVfeXFMTXNKcjN0dThHOXVLS0FhVlBVQmZ1QlFuOHl6V1FhcTJ3TUI3clpNaU9hMVRYSE1mY0FWTHNQTGQ4RXd2eURnQkdzbFh4bUFzWHRJaFFBOHZvQ3E2VUpxTzY3Tzg5Q2tJVjZHYzJoenBMSlctTXZwVm1SdHlWd25IbklqTHR2TWpKMGhoeFZsZVJwTmZHZWpoNUJidTRjZnRkZHdEMXk?oc=5"
+     },
+     {
+      "source": "BBC Politics",
+      "title": "Labour Party systems offline over weekend after data hack",
+      "link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "AI on the battlefield: Inside a German-Ukrainian drone project",
-    "summary": "AI is making weapons systems faster and more precise, but it also brings new risks. A representative of the company behind BARS, a Ukrainian missile-drone being developed at a secret site in Germany, explains why fully a",
+    "category": "political",
+    "headline": "Putin agrees to holiday ceasefires in Ukraine",
+    "summary": "Trump said Putin had agreed to two holiday truces and a swap of 3,404 prisoners, and Zelensky backed the idea. Russian strikes on buses killed at least 25 people around the same time, and Trump has since pressed Zelensky to go to Moscow for talks.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "AI on the battlefield: Inside a German-Ukrainian drone project",
-      "link": "https://www.euronews.com/2026/12/13/ai-on-the-battlefield-inside-a-german-ukrainian-drone-project"
+      "source": "AP News",
+      "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+     },
+     {
+      "source": "France24",
+      "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+      "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "category": "notable",
-    "headline": "One dead and several injured after Flixbus coach crashes on way to Hamburg",
-    "summary": "At the time of the incident, large parts of northern Germany were experiencing wintry road conditions, with snow and ice causing traffic disruption across the region. It is unclear whether this played a role in the crash",
+    "category": "financial",
+    "headline": "Belgium's government falls over its budget",
+    "summary": "Prime Minister Bart De Wever resigned on Saturday after months of failed talks within his five-party coalition, and stays on as caretaker. The EU has its own budget trouble: leaders have pushed their showdown back to January after Spain said it could not agree a deal this month.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "One dead and several injured after Flixbus coach crashes on way to Hamburg",
-      "link": "https://www.euronews.com/2026/12/13/one-dead-and-several-injured-after-flixbus-coach-crashes-on-way-to-hamburg"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Trump plays down reports of possible US military action against Cuba",
-    "summary": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.",
-    "sources": [
+      "source": "BBC",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+      "link": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
+     },
+     {
+      "source": "Reuters",
+      "title": "Belgium in crisis as government collapses amid months-long budget spat",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
+      "link": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
      {
       "source": "DW",
-      "title": "Trump plays down reports of possible US military action against Cuba",
-      "link": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf"
+      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+      "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Explosives factory blast near Belgrade kills at least 13",
+    "summary": "Explosions at the Prva Iskra plant on Saturday injured more than 1,700 people and wrecked nearby homes. Serbia has begun three days of mourning, and prosecutors are investigating the cause.",
+    "sources": [
+     {
+      "source": "AP News",
+      "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJ1SVYtampGd2pZXzFUNWpRejcxUUV3RUswNG5nN25QdUtHdU9qQWZBX3diLWhaaEQ4LVRFX2RyQlhfYk04MFRpZEFUbm9uRmhLbUlvQ29MUWJoV2FtSThMNS1pQk96RlhJOEJwTnVwNkhSMU9NTE1ETERJeURKa2ZLdU5CakNINTUzdGZRdU1pcm0xdnN6RldGOXM2QmtNS1dvQjBNUXFLaGc?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+      "link": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+     },
+     {
+      "source": "DW",
+      "title": "Serbian prosecutors probe deadly blast at explosives factory",
+      "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Reuters",
+      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Saudi Arabia executes man convicted of terrorism-related crimes",
-    "summary": "",
+    "category": "political",
+    "headline": "Eisenkot replaces Netanyahu as Israel's prime minister",
+    "summary": "Gadi Eisenkot took office on Thursday night at the head of a minority coalition spanning right-wing, ultra-Orthodox, centrist and left-wing parties. Rival rallies followed at the weekend, while Israeli strikes on Gaza have continued.",
     "sources": [
      {
-      "source": "The National",
-      "title": "Saudi Arabia executes man convicted of terrorism-related crimes",
-      "link": "https://www.thenationalnews.com/news/gulf/2026/12/13/saudi-arabia-executes-man-convicted-of-terrorism-related-crimes/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "'Getting the win for the UAE': Zamzam Al Hammadi maintains perfect PFL record",
-    "summary": "",
-    "sources": [
+      "source": "BBC",
+      "title": "Eisenkot replaces Netanyahu as Israel's PM",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwdXh1eUstdXFRQ1k0OVFJU05vV0FSTmdHQXo2dVRqU3pSd0ZrUUE3ak12UzE4U3NXNEFycndXX3JVVk9YLVFTR2p4RnVGTzA5N1J4Rzg2UUtjbjU1dUE?oc=5"
+     },
      {
-      "source": "The National",
-      "title": "'Getting the win for the UAE': Zamzam Al Hammadi maintains perfect PFL record",
-      "link": "https://www.thenationalnews.com/sport/combat-sports/2026/12/13/getting-the-win-for-the-uae-zamzam-al-hammadi-maintains-perfect-pfl-record/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Escaped tiger captured after eight-day hunt in India",
-    "summary": "Escaped tiger captured after eight-day hunt in India",
-    "sources": [
+      "source": "Reuters",
+      "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
+     },
+     {
+      "source": "France24",
+      "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+      "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+     },
      {
       "source": "Al Jazeera",
-      "title": "Escaped tiger captured after eight-day hunt in India",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss"
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmNlaVNxNkFLdDNCY0VobmliUFRWWHFVLTF1ZHZDOU9ybmJFYlA3OUt3X0N0WloxbVg2bDZWczZlZ3VoWkF3eWdyWE9oZzJnS2Q1eEo3VU1kX25pZzAzUWdUdDJKMjBWeFZ6eGh5em1KMU1jTkFEYTN0UUdwNExYWjJKUW5yeFJpLXRZYlcwR1ZERDQxNEJiMktwLTRLX01mck9jdG8wSktRNWxI0gGyAUFVX3lxTFBCMTB3TlRCbkFYMGMzXzAxaFZNTHBzeDBOcGJtT0RzMk42ajhMWGZXQzQ5R1hGUFV0cDFaa3ZsNWFScGttYWNTVGh1d1VONkRncWtRX2hSX1duSjR0Vmd1VnRuZENQLWpJVW8weHBaRmZYSmtHOHZMbUtTMHR5eEUxM2x6Mnc1S1FCT3QxUWE3WDZvcVNTTjZ4WGp6clNBbTM0NVY4RFNWVzVlczIzWlpGbFE?oc=5"
+     },
+     {
+      "source": "Arab News",
+      "title": "New Israel PM says to establish inquiry on October 7 attack failures Monday",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWp4OHY4UUdEckk2YVhUYVRMWHBmc0hvWWswRWtmN25WdnBPd3VHOFB0aDdvRDFybW9mNmFiQU00eWh0anNjWFViNHJIaTRCSlRWcVBac0VKMGlwZlNkRkFLZlY1R0pCVVQxRVlON0NTUkZ1Qzd1b1NqSHBnWi1Oam5lallSMTBMNDJUcUx1WHNHMkV5SkFnR2xpcEJwT3I2RTdkODJiT3ZQUWZGZFlZX18zVi1GMV8tYTR1bA?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Israeli strikes kill at least 10 in Gaza on Eisenkot's first full day as PM",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Dubai approves a record budget while Qatar plans a deficit",
+    "summary": "Dubai will spend Dh403.5bn ($110bn) over 2027–2029, up from Dh302.7bn in the previous cycle, with over half of 2027 spending going to the economy, infrastructure and transport. Qatar forecasts a $5.4bn deficit for 2027 as the Iran war cuts its revenue.",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Dubai approves its largest ever budget with spending of Dh403.5bn",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/13/dubai-approves-its-largest-ever-budget-with-spending-of-dh4035bn/"
+     },
+     {
+      "source": "Reuters",
+      "title": "Dubai ruler says he approved record $110 billion budget for 2027-2029",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2ZVZkt2Mmp3SURxbEUzTll6N1Y5YjBGaTN6b2ZsbFpvWmo2Y1NGOEw5MlhoUUJxaFpqcU9wM2NkMzUtaVNIaXVLdWVUcGtlNDF0dVcybnRuLTVjRjJZOU5fVFZiUDFITWVLZF95bkVjNjU5dV8xcERJY1RCOWZMT0JEUmZwaGUxMXFWUkJPRjZQaFYwNEtCOWFaUk1VdXZLakR4T3d0cjh0Z09RMVJlYWVOONIBuAFBVV95cUxPTi02U2NKVlNnZTJZTWpyVWV4aC11am1ydk1kbzFoR252LWcyQmtMMFYyYVlScEltYm1RV0VWT28tV1l1YVRsS2xhZklTajFycXdDNk1RUWhfQlBxNkVqQlEzSUVNTmxUbUU3a0lEOE53Z0tQUmItZGtMRGxsQnVVelNXN3doZ3hGMHQxUTNVb2dTUE1ZS0ZWZEhzRWJrNENmVEdKZXdOQjBLbVQwQnJnLU5UekdnYjBO?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Houthis say they hit Saudi oil pipeline, Riyadh and Jeddah port",
+    "summary": "The group claimed strikes on Saturday after a Saudi-led air raid on a prison in Saada that it says killed 57 people. The coalition said it intercepted drones and missiles aimed at Riyadh and the west of the kingdom.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+     },
+     {
+      "source": "Reuters",
+      "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+     },
+     {
+      "source": "Arab News",
+      "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGtCazhtNzdLU2oza3djeTNaV3M1VUhlTWFyOTg2RDhpZUtTZ0JxUTlnYjJ0bUszTENpMXBsODEzaG1uanpQQ0hXQUM5ZmR1LTFOVUZpdHZ3X0NQODZ2R1U3QkRtYUFPcG9mVkk2Y1k0dWRkQjVVd1lneGRMVVBFVWFfNDVBMlowYVZTOXNIU1ptRUVPRWIyOEdyYWJaME1oY1B5SDMycS1ob21CdmZvV0tXM0tBVWd1Y2ljc0lRdl9UTDFOclBza0NJd25tb28?oc=5"
+     },
+     {
+      "source": "Anadolu Ajansı",
+      "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5"
      }
     ]
    }
@@ -888,37 +1209,87 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Hyundai E&C, Westinghouse advance Bulgarian nuclear project",
-    "summary": "",
+    "headline": "Balfour Beatty wins £400m SSEN substation contract",
+    "summary": "It will design and build a 400kV and a 132kV substation at the Netherton Hub near Peterhead, with completion due in 2031. The hub will help move Scottish renewable power south to where demand is.",
     "sources": [
      {
-      "source": "KED Global",
-      "title": "Hyundai E&C, Westinghouse advance Bulgarian nuclear project",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Pc0RMU0R4aDlkTXRobWlLNzZXS2xyajdQdElOVWtxUzNLWTFSMG1lWWo0UEdtNVEtNmpVcHd2dlJtR3R1MXVHQWdpM0JWbU1qb000NDY0a0VRSi04T0N6TW8wN2JsVFcxOWowWFRMQmp4S1lXSFdDQmxjLWQ?oc=5"
+      "source": "Balfour Beatty",
+      "title": "Balfour Beatty strengthens UK energy position with c.£400 million SSEN Transmission contract",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFBpTElRdUdzWGc3UHlhLUhDaE9xUHBMaWIxMEpEcEhnVjQzSWYwZ2lad0tlQWhUNEowSXI4X0FTVkp4ZW9uNDk5X002djBJeTdfRl90TlBDZEpLeGhBMlB1R21GeDBOaXc1WXRIZS1EeTFKaHlHWjk1WmpaTmtXVHhrR0h3WHhGaDJWamhuVDhhcXlyM3JQOWVDd3M5RmtFZ1ExMERMVV9Rb0VVY3pUR2JLYlJyYmJORlB4NGpHNUM1cTZwcVBVSnB4YXQyT1U3ajZ3YVFtMUZYQQ?oc=5"
+     },
+     {
+      "source": "New Civil Engineer",
+      "title": "Balfour Beatty awarded £400M SSEN Transmission contract to deliver two substations",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFUzOUk1VFBhRFlxREhkdERJaWZOSmg2NHY3UlRkcDZyS2hmcEdsbGwyZlJIdGJTZEZwQUUtc2NKaFBYenNCOE1yUlhqQlVvaktMN1pGVk1tODhYRWNvZGtsdzl5TmdRcE05MHZSTW5Na0dOVnpXQTdaenZnWTdnWEkzcVBQWVM4SExoTG00UVFaRU1HdjVlQTQyNm5aZkVFdlZOX3I5TjU4UXVGZzJLcW96N3kyWTFCdXlTQnB5U0tpNUJob0tRWUc0UWFJZw?oc=5"
+     },
+     {
+      "source": "Construction News",
+      "title": "Balfour Beatty wins £400m substations contract",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRHJCR1NfbUJnYzBZX3R2UTN3NTh2azF4RnEwR1dLbUJ2RGF6eXlxN19tdm9SYU0zeWhfYnd3eXZNSGpMb1pfV09ZUmYxVGliTW55dGgxclpScC1QVnBjNlJEaXZ1WWloRFgtQnN3cjdjNVk1MmZzX3pQNERORmJxODV2ME0ya1ljczFEclNtYkg2SjVNQUxXTHhpeHZYZlczOElOdw?oc=5"
+     },
+     {
+      "source": "World Construction Network",
+      "title": "Balfour Beatty wins $516m SSEN Transmission substation contract",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNTF0SFJjT1NNQ1BZaUdpYVVfSndqejZqSGJpNENNYVZaWk5ubTdMdjNfMUktZkwyNDZoZFRRUTd0SUh4bmxwdWVsWk8wVzMyVDNRV3Y4bnoyOTN2eVVIYTFFQ2pjWG9peXJENVl3bmQyNWRXc2dYaGJneHc5TmpXUWZnRTJUTXA3UXM4d0Vta0NQTzk5UXc?oc=5"
+     },
+     {
+      "source": "Construction Review",
+      "title": "Netherton Hub Substations in Scotland Advance After £400M Balfour Beatty Contract Award",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWZNOWJFUkpLVHBKV2xTOExYTHRJbGFJYzlHdGJMRl9GOGxNRmVNLUFfYzVoQ3VGeTI3TGJ4V3pVWmgxU2p2R2dTRWkxRm9hSHRKcUQ4R09WLVAyRzhNV3VDZ0xXc3BYdFpVSlJKLW53MXlJWGd1WGxYcF9yNUo4cElLOS0tbTN5dzJpd2FPT0pFTDhTNkp5MU5zLXlrWDlNRWttc2t6YXBXQXFtX0tlNUVqNWduczc2RDN1ZVRsbVg5dw?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Propel Ireland has selected Insight Marine to lead Propel4Offshore",
-    "summary": "",
+    "headline": "UK data centre grid queue hits 75.8GW, with little being built",
+    "summary": "Ofgem counts 373 data centre projects waiting for a connection, but only eight, totalling 1.7GW, are under construction. Separately, NESO says the first projects fast-tracked under its reformed queue have started exporting power.",
     "sources": [
      {
-      "source": "Ocean Energy Resources",
-      "title": "Propel Ireland has selected Insight Marine to lead Propel4Offshore",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS3c4STZvbS1HazNpdmVyWjhyZkN2TU1OUWE5d3Vhb1BQUXlXUC0zZlUwd0NHR2NzVFFvMnk5M1ZIWWdrZUhBNHpydHdzS25aNlFUWlJ1UXY5bTRyQU1nbHctS0VFTmNQZDRCSE5taF9FZ0pKZUhFcDNUWkJjSXUtNGk3WXNEdXRJUVpCcl9Na2pNLUJnYlM0TzdnYzhCb2NoOTV6bU4xeHlhR2lmcG53TmhR?oc=5"
+      "source": "Data Center Dynamics",
+      "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjE4dlhQTHplZC1BYzNQN3UtMmhidkpjdjJ1Z3hmZVFiNEI1WkxaWko5QTF0Q21kVkQ3T3lla0pDSTJUcUp3YjJKMnZ1eTJMbVVCaXoxVy1NanZpR2JzM0ZmY1BXVkFYUVgxVkZsV0FGNWNTNXFjNjBzcFAyT2tXQ3BWWjBwZ0hnVEh3ZVczeDJmeWlUSHQ3elBHVUQ5TUFONmRXQ01IWnVRZVJoSlpBMlRIRi1DeUt2?oc=5"
+     },
+     {
+      "source": "Crypto Briefing",
+      "title": "Ofgem data shows UK data center grid queue at 75.8GW, with only 8 projects under construction",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRnhmd1pLSGpSOTMyWmI2b2Z4SXpMR29hZUU1Y29VZ2M1VkhTU1hGcV9lNm9NRHh0VzJnZlJ2MXJSRmVtN3ZfaU9FYWZJVkg1T19HT3N1c202NkFoYUs0THR3VEFrY1pPTG4wSw?oc=5"
+     },
+     {
+      "source": "BusinessGreen",
+      "title": "NESO: First projects fact-tracked under revamped grid connection regime start exporting power",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSktGT2hISjlyOU5iOWFGdEFtaE1pQ0h6elVLakQ0cm90QlhEOFNPYmpmdW5yZ3hLYU41Zi1PREpwZW9pcjcwRVNpd0hkVl9LM2tGejZSa2tsZVU0RVFmS3BaUjlCUGkteGFKUHlvR3RsQUhSaE1yMnBSaGhZS2ptaTdBS1NkaDJXMzV5R1J5c2dxcXlCTlJIME1ueFpzWFhBSEZVbEpCYVA0eEw2emczNGFfNUpmMU41RVE?oc=5"
+     },
+     {
+      "source": "TradingView",
+      "title": "NESO Says First Energy Projects Connect to UK Grid After Reforms",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnJKWTUxeS1hX1d3b05pdVVJWUZSbDFOVEp2aHd5VEZKNTdkVGZ4WG5UMEh1RU5SVzlrdDRjMDBsQ0NmRFlWMEJ0N1lNU3pDQTVVbGRlbGZsMk5KSDQweWVLdVY0NHBrRFBwZVN0cTU2amZNMG5OTzRWbkpEU3ZxUzNMVUxQcFo0S2ttU3JMeS1IcF81ckNRZ3JGdjg2Q25kRUpfSlFwX3dPN1RTTEdfVnlYZTlYQnkxdWZlcmFkLUJ2NnRGbHRBUGJNVWhrclU?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Woodside Struggles to Sell LNG Volumes at Louisiana LNG Plant, Sources Say",
-    "summary": "",
+    "headline": "EDF approves six new French reactors at about €100bn",
+    "summary": "EDF's board gave the final go-ahead for six EPR2 reactors at Penly, Gravelines and Bugey, and will study eight more. The European Commission still has to approve the state support.",
     "sources": [
      {
-      "source": "EnergyNow.com",
-      "title": "Woodside Struggles to Sell LNG Volumes at Louisiana LNG Plant, Sources Say",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTlwcGJmZ3FSQnlEM0ItU0ZDT3JnVjNjbUhGMFhXXzR4NFo0c2xaQjVRbFJCV1BVYjlpWmMwWVVxVUVUNlB1Zkx4TFhrdjB5b19OUWdBX1lvcjZjUWRZalFKekxGU0xxT1JBTl9rSm5sSmVPRlZmeld1dXZJeGc2WnpOdmVBOTUwY1FMUGFOQmFvNXdndDIwLTRhY2ItZEVhVjRJYUJ6Zw?oc=5"
+      "source": "Reuters",
+      "title": "France's EDF approves €100 billion plan to build six nuclear reactors",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5"
+     },
+     {
+      "source": "The Guardian",
+      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlY2T2pZbXJvS2R3RnN3TXFiSk9nRWtDTnRMQ2ZWcl9GLVc2bm9XU0ZoeGhzWGhlTWt1enVGY2lhOUs3YU1wLXU3bERiM1RfNjhsOXZMWGdZczJrcThFMUgtZUNucE9CU0FXdm1GSjQ4ZDJvMUxMRUc1d25wTUd4TGtCa3k1VlM2emxJNlBRMHFCSTZfVG9selFWRUhoMDdkZVpjNUQ1UFVsYjVGcFE?oc=5"
+     },
+     {
+      "source": "World Nuclear News",
+      "title": "EDF takes EPR2 programme final investment decision",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWR3S25qcWhQbkx2UGkweUhCRW05cmY1cmRSWkc5dGx1RmhlcVBwSFdRdmxkV0tHdXhKOUo4d0F6OWpveFlDZ0Z6elVoUjA5bG1mZzJHYjFsdVYxZEdJNms4SE1scGpPQXU2SnpkaEdRc3JtXzlkSEd5ODl4UVNuOFFCbDZHSDlGXzB3T09xbFdxYWplaml1aTRn?oc=5"
+     },
+     {
+      "source": "BusinessGreen",
+      "title": "Global Briefing: EDF touts plan for 14 new French nuclear power reactors by 2050",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaENOcTVmTzRJRXlsT2RGUHFVcXZXMmZKbFpxVWNwaERaQmtwR1hRbFZiUkxJYldEb1FuUEV1OVFmOU5ORy1oN2pERkdWSG5MX0o4NVE0eDdRRmRvZVZhamZmV292NEZBZWsxdTM5cmV3d2ZoUXV2dmRqeGJ3U3ZjRXRlN2QxYnI1XzVWejlaZDlKMl9RRExhQmV6UzN5bi1rV0JaLXhoWldhcnN2RXFBVmRPdk5UZURTUlNSeg?oc=5"
      }
     ]
    }
@@ -926,37 +1297,92 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "Artificial intelligence in Mirage 2000D: Thales flight AI",
-    "summary": "",
+    "headline": "OpenAI launches GPT-6.3 Astra as revenue lags",
+    "summary": "OpenAI says the model is easier to work with than last month's poorly received 6.2 and can take in audio and video directly. It came as reports said the company missed its product revenue goal by 42%.",
     "sources": [
      {
-      "source": "KarloBag.eu",
-      "title": "Artificial intelligence in Mirage 2000D: Thales flight AI",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWFyM2ltX2k0dS16ZkRkRHV0QU5nN2txcDhpOG1oSlZRbGpZZGpiQnZpSzV6V29vQzFvMDk2Ql9JVkdQdmVxeVlDZE1HekdVb2ZsZmxMY0dZRk5pSUFUaC1tOWU1VDV0WGR3bGhJRzN0UmZ4Zm9hUm5VOEVoRDBETFBuRzZ2TGRqaXBQNHRycTBHOWdWbzJVcXVMT0I3WFpUU243a0JGajlzMmRjQkV0eExxX2xwWEdoaEIyMEdR?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "I’m an investor who passed on Anthropic before its colossal IPO. Here’s why I still wouldn’t buy the stock.",
-    "summary": "",
-    "sources": [
+      "source": "CNBC",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+     },
      {
-      "source": "Business Insider",
-      "title": "I’m an investor who passed on Anthropic before its colossal IPO. Here’s why I still wouldn’t buy the stock.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUZzU2Q2Tzh5ZElsaUxRd1FzQ3R6OGpLcWQ4a19xSEVRVEd3OGNya1FNMWRIcklCd3l3N0JIOS1DTWJaWlJUdUFhN2hxSmFQSHFCVlZ6YmdEUHBMLU8weEZjVGNnNnN0VVo3NVNZR2lPcm9XemhWbEotU2lybzdWSWswanFNU0JHTXl3a25BMnRkNjhabnFreGFB?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "OpenAI Reportedly Misses Revenue Target by 42%",
-    "summary": "",
-    "sources": [
+      "source": "Reuters",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
+     },
+     {
+      "source": "The Verge AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5"
+     },
+     {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+     },
      {
       "source": "Gizmodo",
       "title": "OpenAI Reportedly Misses Revenue Target by 42%",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI claims AI proofs of famous maths problems",
+    "summary": "It posted 12 AI-written papers, including claimed proofs of the Riemann hypothesis and the abc conjecture. Outside mathematicians have not yet confirmed them, and the claims follow a rival proof announced by Anthropic in November.",
+    "sources": [
+     {
+      "source": "The Defiant",
+      "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdObFpYUjF4WGFwRy1OdTZRb195YnpvWnhWWmhUVkdaZzZnaHQ3dmo1R0N3UFNvMERMazJ5WHZHeUxJLUNLdGtfZ3ZUb1Bhbk5PZzFaYmFIOG1YSGdINlFMamhoR0ZIZUItNVhVdHY2aW5oQS1icURNX3hEcW1YYU44cE5yalk0clkzeEE4NW9fLWdM?oc=5"
+     },
+     {
+      "source": "The Verge",
+      "title": "OpenAI keeps chipping away at long-standing math problems.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeno2czB3cVpZa0lnZV8wTjhLc1hiNURRcWRKcFZMc3MwS1pRR2Qzc01tRlZvSG1ZYTRnUUM2ZWJYcFJ6SURGQ0podXM2Q1Q1NU5MMkFnNkx6VDBJZXVmZ19CUm5yZ2h2LTNwSXdQRnotd0ZOb1lmTzFMeXgxMXdmb0Fka2t6aWpvSzkteV9JQ0ctcFVlazZPcEJpbnB4WXloSlJiYS1GbGN1QmxHbkxoS0VmYmw5R3It?oc=5"
+     },
+     {
+      "source": "Scientific American",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5"
+     },
+     {
+      "source": "AI Weekly",
+      "title": "OpenAI Posts 12 Preprints Claiming abc, Schanuel, Riemann Proofs",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYUVjU2x1VDdSd0hNMlVXR3M0UnBNSFNCak9zeTg0NjdrQl9WbDVQamIxdnJibXJNOHhLRjJLSDlWUXVYZlpBVGdoeGE2UUJpd3A3cWNxVGlZSThDak9pME5mbEh5RVN2V0hGWVZCbUliS1B5V1JlQ1FQMm1VQWZ6R2dJbWxrWThfNlZsZmdvWkFKWXc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic raises its assessment of catastrophic AI risk",
+    "summary": "The company now rates the risk from AI automating its own research as \"uncertain\", up from \"low\". It still rates misalignment risk as low, but says it has grown since August.",
+    "sources": [
+     {
+      "source": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5"
+     },
+     {
+      "source": "The Independent",
+      "title": "Anthropic upgrades ‘catastrophic risk’ assessment for AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUZpbHM2YUg4WHctUFhNOXJSVnJjU2hhVmZWUnF5amhaa3lxMUlubHNHWGJmRXRlR0UyQTlrUWhGVmI0ZmJCaEs5ak5kRmFHdnVTNmtvWVdnZ0ljUVJVRUp4YUxHM2ZLRWhXdVkyS1RqT0p2X1h3OGZsU0xUMUxVd0lVWFZnVG90LUhLdw?oc=5"
      }
     ]
    }
@@ -964,45 +1390,100 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "headline": "Wave of cyberattacks hits airlines, pensions and US states",
+    "summary": "Ryanair and Jet2 said about 575,000 passengers' data was exposed through a payments supplier, and US pension provider Principal has been offline for days. Maryland declared a state of emergency, and a critical Windows flaw is being widely exploited.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+      "source": "BBC Business",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
+     },
+     {
+      "source": "AP News",
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+     },
+     {
+      "source": "Reuters",
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "headline": "Researcher exposes passport data of royals and world leaders",
+    "summary": "Eaton Zveare says flaws in six countries' immigration systems let him see millions of people's details, including those of Harry and Meghan, Tony Blair and Boris Johnson. The flaws are now fixed, and the Home Office is reviewing the matter.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+      "source": "BBC Tech",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Passport hack has 'implications for British security', Andy Burnham says",
+      "link": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
+     },
+     {
+      "source": "Ars Technica",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+     },
+     {
+      "source": "The Verge",
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmUzZGlUdlN3Ri1kWmE5YXVoTHNpWE8wV2tERVRQREEzVjRvNTBtZFVWX0FwQXdxeGhSRDlUSDZuX2F1SjVFRzJqem1EM0p4MDhWRW84aXZTS1h0VWZtTWg0aGhncU1DUUoxVnEtU3NnWWJ4U2J5YWxLNk1nYzRQcmcxcDRjZFRab0ZRRWlNQUlQTXRMTVY1SnE1QXY?oc=5"
+     },
+     {
+      "source": "Reuters",
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "headline": "Nscale pauses Anthropic data centre over funding",
+    "summary": "The British firm has stopped work on its West Virginia campus because project financing is not yet in place. The pause fed Thursday's sell-off, as investors worry about how AI data centres are being paid for.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+      "source": "TechCrunch AI",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+     },
+     {
+      "source": "The Guardian",
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5"
+     },
+     {
+      "source": "Around Prague",
+      "title": "Nscale Pause on Anthropic Data Center Adds to Wall Street’s Rout: What We Know",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeU9lM1ZHdHh0NTA4aFhhbTQ1R202REJhWDg3SEZITm1pazJ1WUlybTBHbnB2M2txOVNoSDdlb1FXd01YbVRyUGotMWdDM0RzQkptX3ZaWXF6eXl1Z21wUl9oSkpBQ09CTXd2Tm96NzRSRTlEUjVld1JfRmVnb2ppVnkyYmRoNUI3UVFsU09Ic00yUlNJVVVsUWhXWFpvX00xYkJuSFoyNzhqRmkyd0ZuYg?oc=5"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 280,
-  "feeds": 45,
-  "feedsFailed": 7
+  "headlines": 2529,
+  "feeds": 89,
+  "feedsFailed": 9
  }
 }
