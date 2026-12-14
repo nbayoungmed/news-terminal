@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "Monday, 14 December 2026",
+ "generatedAt": "2026-12-14T06:57:32.452Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1BauuKT2ADXXAZ85TcD\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7066.169921875,
+    "asOf": "2026-12-11",
+    "d1": 0.2781509038466536,
+    "w1": -3.1642824846954367,
+    "m1": -7.260564106869241,
+    "ytd": 3.223576391425024,
+    "spark": [
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 52.41999816894531,
+    "asOf": "2026-12-11",
+    "d1": 0.5755933292566134,
+    "w1": -3.6397119510955824,
+    "m1": -9.213722471202306,
+    "ytd": 2.6434276134485892,
+    "spark": [
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23587.9609375,
+    "asOf": "2026-12-11",
+    "d1": 1.0869006599213102,
+    "w1": -2.475808589580875,
+    "m1": -7.375381067835884,
+    "ytd": 1.488558852474294,
+    "spark": [
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 48993.87890625,
+    "asOf": "2026-12-11",
+    "d1": -0.3147820476474441,
+    "w1": -3.480856363510159,
+    "m1": -6.6543018772465325,
+    "ytd": 1.9361759502973048,
+    "spark": [
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10790.900390625,
+    "asOf": "2026-12-11",
+    "d1": -0.7943093930836287,
+    "w1": -1.6890884666189967,
+    "m1": -0.6646281572129846,
+    "ytd": 8.65436863074564,
+    "spark": [
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6075.43017578125,
+    "asOf": "2026-12-11",
+    "d1": -0.7438340627419585,
+    "w1": -2.0335249387556047,
+    "m1": -5.056271556952093,
+    "ytd": 4.817104088323993,
+    "spark": [
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 10110.56,
+    "asOf": "2026-12-13",
+    "d1": -0.34831803979932924,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3730.699951171875,
+    "asOf": "2026-12-14",
+    "d1": -0.34725005127429254,
+    "w1": -1.4294043795788058,
+    "m1": -3.9791031764169698,
+    "ytd": -14.060955351246765,
+    "spark": [
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3730.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.29999923706055,
+    "asOf": "2026-12-14",
+    "d1": 0.018477825463941455,
+    "w1": -2.9887522237231035,
+    "m1": -13.351478565419782,
+    "ytd": -38.26104659789544,
+    "spark": [
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     43.3
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 83.97000122070312,
+    "asOf": "2026-12-14",
+    "d1": -0.9437247304984001,
+    "w1": -6.585825129760818,
+    "m1": -12.366936455710697,
+    "ytd": 37.99507531033833,
+    "spark": [
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     83.97
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 78,
+    "asOf": "2026-12-14",
+    "d1": 1.0362734240704246,
+    "w1": -4.400044734679589,
+    "m1": -12.102770027397556,
+    "ytd": 35.8411746557405,
+    "spark": [
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     78
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.409999847412109,
+    "asOf": "2026-12-14",
+    "d1": 0.38968099248669563,
+    "w1": -1.0788081320224279,
+    "m1": -12.494946258735203,
+    "ytd": -3.907642318949678,
+    "spark": [
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.41
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.937999963760376,
+    "asOf": "2026-12-14",
+    "d1": -0.8310247478007522,
+    "w1": 13.258555246494435,
+    "m1": 17.90419356162746,
+    "ytd": 6.836675192858051,
+    "spark": [
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.938
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2915725708007812,
+    "asOf": "2026-12-14",
+    "d1": 0.062007158991564476,
+    "w1": -0.5347047666610972,
+    "m1": -2.3855346201503465,
+    "ytd": -4.094925566764721,
+    "spark": [
+     1.3231,
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2916
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0786322355270386,
+    "asOf": "2026-12-14",
+    "d1": 0.22651209478659964,
+    "w1": -0.32575094786244324,
+    "m1": -2.3880991500163438,
+    "ytd": -8.18035256130216,
+    "spark": [
+     1.105,
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0786
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.882999897003174,
+    "asOf": "2026-12-11",
+    "d1": -0.9332522771417476,
+    "w1": -2.767820460074762,
+    "m1": -2.3009252625037138,
+    "ytd": 17.295214309833497,
+    "spark": [
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "price": 113.19,
+      "d1": 10.807635829662253,
+      "shariah": false
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 350.8,
+      "d1": 8.721254571375436,
+      "shariah": true
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 255.83,
+      "d1": 6.956812575776586,
+      "shariah": true
+     },
+     {
+      "ticker": "LUV",
+      "name": "Southwest Airlines",
+      "price": 43.74,
+      "d1": 6.839276990718135,
+      "shariah": false
+     },
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 225.77,
+      "d1": 6.7773363601967525,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "price": 300.8,
+      "d1": -8.845722597654474,
+      "shariah": false
+     },
+     {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "price": 89.64,
+      "d1": -8.633166853531748,
+      "shariah": false
+     },
+     {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "price": 39.98,
+      "d1": -8.260670032124832,
+      "shariah": false
+     },
+     {
+      "ticker": "HAL",
+      "name": "Halliburton",
+      "price": 27.82,
+      "d1": -7.972213033410521,
+      "shariah": true
+     },
+     {
+      "ticker": "CF",
+      "name": "CF Industries",
+      "price": 107.03,
+      "d1": -7.389460932768014,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "SN",
+      "name": "Smith & Nephew",
+      "price": 1236,
+      "d1": 4.171934260429835
+     },
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 115.5,
+      "d1": 3.680430879712741
+     },
+     {
+      "ticker": "IAG",
+      "name": "International Airlines Group",
+      "price": 470.6,
+      "d1": 3.3831282952548407
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3666,
+      "d1": 3.209459459459459
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 684.2,
+      "d1": 2.7327327327327398
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 227.2,
+      "d1": -6.270627062706277
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 541.3,
+      "d1": -5.051745307840742
+     },
+     {
+      "ticker": "SHEL",
+      "name": "Shell plc",
+      "price": 3591.5,
+      "d1": -4.936474325039703
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4366,
+      "d1": -4.043956043956045
+     },
+     {
+      "ticker": "PRU",
+      "name": "Prudential plc",
+      "price": 920.2,
+      "d1": -4.025865665415093
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Morning Wrap: Oil rebounds after attacks in the Gulf; stocks recover ahead of Oracle's earnings",
+    "summary": "",
+    "sources": [
+     {
+      "source": "XTB.com",
+      "title": "Morning Wrap: Oil rebounds after attacks in the Gulf; stocks recover ahead of Oracle's earnings",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFY4U005N2NtaE5POXdldkpaT28wc2RxZmp0MmpiTlNVUEZjOF9tb3hHczMxU2gweVRWZHFhcjV1VmJOM0hMa05CdzZiNzhPdGVQOFlCazQ4R3lhbFBfbUNyOFo2OWJfMEtjb1lMN2NWaXctR3FmU2lHQlk4ckhkY2FZdVB2SzM3cVB1Z1FYcEhyZ3l1bzNlUHpmQkZaMnJfUHdseS1jcjlPbUhyNmZiTzFOWEZVbWlqeFBNOWdCelZHclIxbDlHcm9wajN3WUFfM1l5MEQ1Q0RNam4xUnpCWDRFeUc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+    "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "We have no money to keep national theatre going, says Michael Sheen",
+    "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "We have no money to keep national theatre going, says Michael Sheen",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "I paid £19,000 for a new garden office but all I've got is screws in the ground",
+    "summary": "Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "I paid £19,000 for a new garden office but all I've got is screws in the ground",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Watch Joanne Young in BBC interview: 'I could have died'",
+    "summary": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+      "link": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "India news: Modi arrives in Miami for G20",
+    "summary": "Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "India news: Modi arrives in Miami for G20",
+      "link": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Deadly earthquake jolts northwest China",
+    "summary": "Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Deadly earthquake jolts northwest China",
+      "link": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Why earthlings want new rules to keep companies from cluttering space",
+    "summary": "As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Why earthlings want new rules to keep companies from cluttering space",
+      "link": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/14/award-winning-dubai-restaurant-on-mission-to-tell-uaes-story-in-miami/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
+    "summary": "Iran’s Revoloutionary Guards on Monday said it had targeted a US drone communications centre in Kuwait. This is the first time in weeks that Iran has conducted an attack on Kuwait. Follow our live blog for all the latest",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
+      "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+    "summary": "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Sembcorp Shares Jump 3% on $441 Million Thailand Power Deal",
+    "summary": "",
+    "sources": [
+     {
+      "source": "ChemAnalyst",
+      "title": "Sembcorp Shares Jump 3% on $441 Million Thailand Power Deal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzFKejFLOXMtbTAyQ1g4alZETFM2NmtaaVlubXhvSl9Ub0d6ZHNtQmg2dkRkRDN2WEtfY0hzVzRfQzlVU09VclRkSmZTeUpWbFBKX0xDTXJqcHI3UHhjTkNIVTJzeFIxSm5YMWtxbnRlY3BaMG5rNEhJUlYtRS02cFRpQWVrWnREX1ROTFBIQW9CSWdmY3JyVUx3WUxLeFB5SXZhQk5YVjhWVzZ0UlRoeA?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "SK Innovation E&S Partners With Financial Institutions for Sinan Offshore Wind Complex",
+    "summary": "",
+    "sources": [
+     {
+      "source": "조선일보",
+      "title": "SK Innovation E&S Partners With Financial Institutions for Sinan Offshore Wind Complex",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVVQYzVERTk4ZkJ4ZUppXzJSaDRaWmpiNHNmbDFONE5SVW8yOUpvWkpaVmlIWlRfT1cyaHh5aXROaElRT252XzAtMXNwbGo3WDBnZjNkLXNuMDd6aGo3dHZFVVAwaDhoMTgxZXpyZjMzTEQ2b2JWbnF5RFZqbmNId1JVSTV3YWdYampvNVRB?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+    "summary": "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi targets. News of protests in Israel may now contribute to the upwar",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic’s Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Forbes",
+      "title": "Anthropic’s Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic CEO: \"we don't know how\" AI models work",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Українські Національні Новини (УНН)",
+      "title": "Anthropic CEO: \"we don't know how\" AI models work",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81RmVFUkJ2TzlWSTlqR04tSVBYM0pmSWlsMjZDQ3RmN3lHR3VsQmRLVEZlbUdmSERMVkFrdjB5aXpldkw3WUtIZHNIc0I2eU9HMzNxOVZnVDBramFqMVV6TFNWZ2lmdUotbXNFbkdYcjhMRG5KYlZr0gF2QVVfeXFMTXc3bmdOUEcwRld5a3FNbU44RUNRTGRzOHAtaGZJQTZBMFJ6NEJYUTlaSGdEQVdsdkhKMGc2emRXRXkzeWZXcm01M0tQc0RVMEw0dmdINXJSUU1QblN3YVFvVHI5RURmNF9xRlNRNk5HblVINHp2UQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI chief says no evidence links company’s models to Australian cyberattacks",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Anadolu Ajansı",
+      "title": "OpenAI chief says no evidence links company’s models to Australian cyberattacks",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTU5UXA3dlFlSm9mTWpLY2RPb3h6eWNnUG1rLThJNmF6aGh6MDJ3MWtabHdQU3NMRTVOZ1BkMnZHMWp3NzdLcWhPSkZPWWVRVktTRDk4U3VPYWNZNVM4T2RvdEphTzhTMWFOdVNhVWFJWDI1UGZjcFVYWVJvZFRkSUtPX0xxc3hLeDBDdGpGU1hiZmlOWjdxanZQeW0wTXktMHVVQ0V6Z01Pd3JINnByN0U0WUZrUWFPWVJrU293?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "The best apps to make new friends right now",
+    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "The best apps to make new friends right now",
+      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Justice made more music for GTA VI than the rest of their albums combined",
+    "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, score",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 245,
+  "feeds": 45,
+  "feedsFailed": 9
+ }
+}
