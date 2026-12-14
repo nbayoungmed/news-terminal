@@ -1,13 +1,13 @@
 {
  "date": "2026-12-14",
  "dateLabel": "Monday, 14 December 2026",
- "generatedAt": "2026-12-14T06:57:32.452Z",
- "mode": "fallback",
- "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1BauuKT2ADXXAZ85TcD\"}",
- "headlineOfDay": "",
+ "generatedAt": "2026-12-14T07:00:04.268Z",
+ "mode": "ai",
+ "model": "claude-opus-5-5 (via Claude Code)",
+ "error": null,
+ "headlineOfDay": "Iran strikes a Kuwaiti airbase as Trump talks of an offensive, BP quits the North Sea, and an earthquake in China kills at least 61.",
  "markets": {
-  "summary": "",
+  "summary": "Wall Street's last session was Friday, when the S&P 500 rose 0.3% but still lost 3.2% on the week. Asian shares started this week higher, with the Nikkei up 2.0%, and oil has steadied after Friday's slump. Oracle and Micron results and a run of central bank decisions are the week's main tests.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -41,7 +41,8 @@
      7258.0698,
      7046.5698,
      7066.1699
-    ]
+    ],
+    "note": "Down 3.2% on the week despite Friday's bounce"
    },
    {
     "symbol": "SPUS",
@@ -110,7 +111,8 @@
      24063.3809,
      23334.3398,
      23587.9609
-    ]
+    ],
+    "note": "Tech rebounded Friday after Thursday's AI-led rout"
    },
    {
     "symbol": "^DJI",
@@ -178,7 +180,8 @@
      10978.2002,
      10877.2998,
      10790.9004
-    ]
+    ],
+    "note": "Oil and bank shares fell; UK GDP was flat in October"
    },
    {
     "symbol": "^STOXX50E",
@@ -231,12 +234,12 @@
     "symbol": "GC=F",
     "label": "Gold",
     "unit": "$/oz",
-    "price": 3730.699951171875,
+    "price": 3729.60009765625,
     "asOf": "2026-12-14",
-    "d1": -0.34725005127429254,
-    "w1": -1.4294043795788058,
-    "m1": -3.9791031764169698,
-    "ytd": -14.060955351246765,
+    "d1": -0.3766288350969842,
+    "w1": -1.4584641317832994,
+    "m1": -4.007411247912162,
+    "ytd": -14.086291176058054,
     "spark": [
      3885.3,
      3886.3,
@@ -259,19 +262,19 @@
      3801.8,
      3745.8,
      3743.7,
-     3730.7
+     3729.6001
     ]
    },
    {
     "symbol": "SI=F",
     "label": "Silver",
     "unit": "$/oz",
-    "price": 43.29999923706055,
+    "price": 43.2599983215332,
     "asOf": "2026-12-14",
-    "d1": 0.018477825463941455,
-    "w1": -2.9887522237231035,
-    "m1": -13.351478565419782,
-    "ytd": -38.26104659789544,
+    "d1": -0.07392011340820451,
+    "w1": -3.0783720573460958,
+    "m1": -13.431525222406956,
+    "ytd": -38.31808157949587,
     "spark": [
      49.972,
      49.031,
@@ -294,19 +297,19 @@
      45.467,
      43.903,
      43.292,
-     43.3
+     43.26
     ]
    },
    {
     "symbol": "BZ=F",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "price": 83.97000122070312,
+    "price": 83.94999694824219,
     "asOf": "2026-12-14",
-    "d1": -0.9437247304984001,
-    "w1": -6.585825129760818,
-    "m1": -12.366936455710697,
-    "ytd": 37.99507531033833,
+    "d1": -0.9673230238251861,
+    "w1": -6.608079298852782,
+    "m1": -12.387813383830764,
+    "ytd": 37.962200580736734,
     "spark": [
      95.82,
      95.84,
@@ -329,19 +332,19 @@
      89.7,
      90.18,
      84.77,
-     83.97
+     83.95
     ]
    },
    {
     "symbol": "CL=F",
     "label": "WTI crude",
     "unit": "$/bbl",
-    "price": 78,
+    "price": 78.01000213623047,
     "asOf": "2026-12-14",
-    "d1": 1.0362734240704246,
-    "w1": -4.400044734679589,
-    "m1": -12.102770027397556,
-    "ytd": 35.8411746557405,
+    "d1": 1.049229559596148,
+    "w1": -4.387785711907916,
+    "m1": -12.091498744468495,
+    "ytd": 35.85859391131247,
     "spark": [
      88.74,
      88.56,
@@ -364,19 +367,19 @@
      82.01,
      81.91,
      77.2,
-     78
+     78.01
     ]
    },
    {
     "symbol": "HG=F",
     "label": "Copper",
     "unit": "$/lb",
-    "price": 5.409999847412109,
+    "price": 5.4120001792907715,
     "asOf": "2026-12-14",
-    "d1": 0.38968099248669563,
-    "w1": -1.0788081320224279,
-    "m1": -12.494946258735203,
-    "ytd": -3.907642318949678,
+    "d1": 0.42679978820608,
+    "w1": -1.0422323059318928,
+    "m1": -12.462591516872052,
+    "ytd": -3.8721124461610206,
     "spark": [
      6.1825,
      6.0795,
@@ -399,19 +402,19 @@
      5.5785,
      5.475,
      5.389,
-     5.41
+     5.412
     ]
    },
    {
     "symbol": "NG=F",
     "label": "US natural gas",
     "unit": "$/MMBtu",
-    "price": 3.937999963760376,
+    "price": 3.937000036239624,
     "asOf": "2026-12-14",
-    "d1": -0.8310247478007522,
-    "w1": 13.258555246494435,
-    "m1": 17.90419356162746,
-    "ytd": 6.836675192858051,
+    "d1": -0.8562054965239578,
+    "w1": 13.229796905358384,
+    "m1": 17.874255611135005,
+    "ytd": 6.809547480127204,
     "spark": [
      3.34,
      3.23,
@@ -434,7 +437,7 @@
      3.648,
      3.974,
      3.971,
-     3.938
+     3.937
     ]
    }
   ],
@@ -442,12 +445,12 @@
    {
     "symbol": "GBPUSD=X",
     "label": "GBP/USD",
-    "price": 1.2915725708007812,
+    "price": 1.291605830192566,
     "asOf": "2026-12-14",
-    "d1": 0.062007158991564476,
-    "w1": -0.5347047666610972,
-    "m1": -2.3855346201503465,
-    "ytd": -4.094925566764721,
+    "d1": 0.06458386398987347,
+    "w1": -0.5321434276407956,
+    "m1": -2.3830209420022377,
+    "ytd": -4.092455907283849,
     "spark": [
      1.3231,
      1.3216,
@@ -476,12 +479,12 @@
    {
     "symbol": "EURUSD=X",
     "label": "EUR/USD",
-    "price": 1.0786322355270386,
+    "price": 1.078515887260437,
     "asOf": "2026-12-14",
-    "d1": 0.22651209478659964,
-    "w1": -0.32575094786244324,
-    "m1": -2.3880991500163438,
-    "ytd": -8.18035256130216,
+    "d1": 0.21570101333950095,
+    "w1": -0.3365024586369772,
+    "m1": -2.3986282025418597,
+    "ytd": -8.190256823818697,
     "spark": [
      1.105,
      1.1025,
@@ -504,7 +507,7 @@
      1.0866,
      1.0892,
      1.0762,
-     1.0786
+     1.0785
     ]
    },
    {
@@ -540,7 +543,8 @@
      4.937,
      4.929,
      4.883
-    ]
+    ],
+    "note": "Bonds gained as falling oil eased inflation worries"
    }
   ],
   "movers": {
@@ -551,7 +555,8 @@
       "name": "United Airlines Holdings",
       "price": 113.19,
       "d1": 10.807635829662253,
-      "shariah": false
+      "shariah": false,
+      "note": "Airlines jumped as oil fell"
      },
      {
       "ticker": "AVGO",
@@ -572,7 +577,8 @@
       "name": "Southwest Airlines",
       "price": 43.74,
       "d1": 6.839276990718135,
-      "shariah": false
+      "shariah": false,
+      "note": "Airlines jumped as oil fell"
      },
      {
       "ticker": "TER",
@@ -595,21 +601,24 @@
       "name": "Principal Financial Group",
       "price": 89.64,
       "d1": -8.633166853531748,
-      "shariah": false
+      "shariah": false,
+      "note": "Suspected cyber incident has locked customers out of retirement accounts"
      },
      {
       "ticker": "APA",
       "name": "APA Corporation",
       "price": 39.98,
       "d1": -8.260670032124832,
-      "shariah": false
+      "shariah": false,
+      "note": "Fell with oil"
      },
      {
       "ticker": "HAL",
       "name": "Halliburton",
       "price": 27.82,
       "d1": -7.972213033410521,
-      "shariah": true
+      "shariah": true,
+      "note": "Fell with oil"
      },
      {
       "ticker": "CF",
@@ -651,7 +660,8 @@
       "ticker": "MRO",
       "name": "Melrose Industries",
       "price": 684.2,
-      "d1": 2.7327327327327398
+      "d1": 2.7327327327327398,
+      "note": "Still rising on an £8.8bn takeover approach"
      }
     ],
     "losers": [
@@ -659,19 +669,22 @@
       "ticker": "ITH",
       "name": "Ithaca Energy",
       "price": 227.2,
-      "d1": -6.270627062706277
+      "d1": -6.270627062706277,
+      "note": "Fell with oil"
      },
      {
       "ticker": "BP",
       "name": "BP",
       "price": 541.3,
-      "d1": -5.051745307840742
+      "d1": -5.051745307840742,
+      "note": "Fell with oil"
      },
      {
       "ticker": "SHEL",
       "name": "Shell plc",
       "price": 3591.5,
-      "d1": -4.936474325039703
+      "d1": -4.936474325039703,
+      "note": "Fell with oil"
      },
      {
       "ticker": "CCC",
@@ -693,73 +706,125 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+    "headline": "Asian shares rise ahead of rate decisions and AI earnings",
+    "summary": "Tech stocks led gains in Asia on Monday and Wall Street was set to open higher, at the start of the last full trading week of 2026. Confidence in AI shares is still fragile: the main US chip index closed on Friday about 37% below its June peak.",
     "sources": [
      {
-      "source": "CNBC",
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "Morning Wrap: Oil rebounds after attacks in the Gulf; stocks recover ahead of Oracle's earnings",
-    "summary": "",
-    "sources": [
+      "source": "Reuters",
+      "title": "Asia stocks rally into rate decisions, Nvidia test",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
+     },
+     {
+      "source": "France 24",
+      "title": "Asian stocks start week on front foot as tech leads gains",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTdpNlN2V1RLdmVNc3RtWGlxOVN2Z1dTLWJuWGhvRmVyM1BzeTREeDV5WnBNQzk3YzR1bDRiVnp2U2E1eEc2M2p0cnhuTUYxN1hIdGpLRTZObjJHUmQtVTVVQ09hUzNfLTd0cVhuUFhaSmd5X2JxU2w3TXItVlp1bzg0V1dELWxSUHd1NGdvbTQyeW1HQWdOb0JRU2hXbXBBenhUZ28xdw?oc=5"
+     },
+     {
+      "source": "FT",
+      "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+      "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1"
+     },
+     {
+      "source": "WSJ",
+      "title": "Nikkei Rises 2.0%; Tech Stocks Advance",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazhLTlV1aG5abUs3eVlmd3Z6UjZ5LWZtc1RzME03eE5yOUNVVjhBRWNjTGJscWpkUWNJU2Frd1A3dGtyRXZ3M0l1TG5ueVlvTjZMOXFuZUYybnFpNVVVWTdWSWg2T2lKZVc3OFZxQzB5ZWNZSjBVeFI2Mm1fNU9oU2VVcWZ0cmM?oc=5"
+     },
      {
       "source": "XTB.com",
       "title": "Morning Wrap: Oil rebounds after attacks in the Gulf; stocks recover ahead of Oracle's earnings",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFY4U005N2NtaE5POXdldkpaT28wc2RxZmp0MmpiTlNVUEZjOF9tb3hHczMxU2gweVRWZHFhcjV1VmJOM0hMa05CdzZiNzhPdGVQOFlCazQ4R3lhbFBfbUNyOFo2OWJfMEtjb1lMN2NWaXctR3FmU2lHQlk4ckhkY2FZdVB2SzM3cVB1Z1FYcEhyZ3l1bzNlUHpmQkZaMnJfUHdseS1jcjlPbUhyNmZiTzFOWEZVbWlqeFBNOWdCelZHclIxbDlHcm9wajN3WUFfM1l5MEQ1Q0RNam4xUnpCWDRFeUc?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market this week",
+      "link": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5"
      }
     ]
    },
    {
-    "category": "markets",
-    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+    "category": "economy",
+    "headline": "Japanese firms at their most upbeat in three decades",
+    "summary": "The Bank of Japan's quarterly survey shows business confidence at its strongest in about 30 years, the FT reports. It is also the longest run of optimism in 25 years.",
     "sources": [
      {
-      "source": "CNBC",
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+      "source": "FT",
+      "title": "Japan Inc reports most bullish sentiment in three decades",
+      "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "companies",
+    "headline": "Debt backed by AI chips passes $200bn",
+    "summary": "The FT says loans secured on AI chips have topped $200bn and could outgrow data centre debt, leaving lenders exposed if the chips lose value quickly. SoftBank, which has bet heavily on AI, is also under pressure from falling share prices and warning signs in credit markets.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Chip-backed AI debt deals surpass $200bn",
+      "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
      }
     ]
    }
   ],
-  "calendar": []
+  "calendar": [
+   {
+    "when": "Mon 14",
+    "event": "G20 summit opens in Miami (two days)"
+   },
+   {
+    "when": "Mon 14",
+    "event": "White House hearing on Fed governor Lisa Cook"
+   },
+   {
+    "when": "Mon 14",
+    "event": "EU foreign ministers due to approve the 22nd Russia sanctions package"
+   },
+   {
+    "when": "Mon 14",
+    "event": "Israel's cabinet due to vote on a 7 October inquiry"
+   },
+   {
+    "when": "Tue 15",
+    "event": "US producer prices; Trump and Xi due to dine in Florida"
+   },
+   {
+    "when": "Wed 16",
+    "event": "US retail sales for November"
+   },
+   {
+    "when": "Thu 17",
+    "event": "Bank of England rate decision; Micron results"
+   }
+  ]
  },
  "world": {
   "us": [
    {
-    "category": "notable",
-    "headline": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-    "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "category": "political",
+    "headline": "Trump says US may go on the 'offensive' against Iran",
+    "summary": "Trump said on Sunday he would have to veto a defence bill that limits military action against Iran, because the US might \"go offensive and just finish it all up\". He has not announced new strikes, and the House voted 213–208 on Thursday for a resolution telling him to withdraw US forces from the fighting.",
     "sources": [
      {
-      "source": "NPR",
-      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      "source": "CNBC",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+     },
+     {
+      "source": "Iran International",
+      "title": "Live - IRGC claims attack on US base in Kuwait, Trump warns of new Iran strikes",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qb2NPX3VidElzVlRuRXVqRE9nLTFYLXIwVjExYzZmRDBzdk5uczBBNU41N0xqb1VCckVFREo0U1EzZmIxeXFpYWFDblJuSmxFRVBienhJVTVLak8yY0E?oc=5"
      }
     ]
    },
    {
-    "category": "notable",
-    "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
-    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
-    "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+    "category": "financial",
+    "headline": "White House hearing weighs case against Fed's Lisa Cook",
+    "summary": "A three-member panel meets today to hear mortgage fraud allegations against the Fed governor, who denies intending to defraud lenders and has not been charged. If Trump fires her again, Fed chair Kevin Warsh must choose between enforcing that and letting her stay while she challenges it.",
     "sources": [
      {
       "source": "CNBC Economy",
@@ -767,118 +832,245 @@
       "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
      }
     ]
+   },
+   {
+    "category": "notable",
+    "headline": "G20 opens in Miami under the shadow of two wars",
+    "summary": "Leaders meet for two days at Trump's Doral resort, and he is due to dine with Xi Jinping on Tuesday with trade high on the agenda. Putin is expected to join by video, while Ukraine and South Africa's president were not invited.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "World leaders prepare for G20 summit in Miami",
+      "link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+      "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
+     },
+     {
+      "source": "NPR Politics",
+      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
+     }
+    ]
    }
   ],
   "uk": [
    {
-    "category": "notable",
-    "headline": "We have no money to keep national theatre going, says Michael Sheen",
-    "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+    "category": "political",
+    "headline": "Burnham says he will confront Putin if he joins the G20 call",
+    "summary": "The prime minister says he would demand an immediate ceasefire in Ukraine rather than walk out, despite the UK's policy of not engaging with Russia. A UK assessment says Moscow is \"highly likely\" to intensify the war next year and will probably step up cyberattacks and sabotage against NATO allies.",
     "sources": [
      {
       "source": "BBC",
-      "title": "We have no money to keep national theatre going, says Michael Sheen",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss"
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Burnham says he will try to confront Putin over video call at G20",
+      "link": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "Sky News",
+      "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+      "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "BP sells up in the North Sea after 60 years",
+    "summary": "BP has agreed to sell its remaining North Sea assets to UK-based Serica Energy for up to $3.6bn (£2.8bn), subject to regulatory approval. The business employs about 1,100 people, and the sale is likely to reopen the argument over the future of UK oil and gas.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "BP strikes deal worth up to $3.6bn to exit North Sea",
+      "link": "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589"
+     },
+     {
+      "source": "The Telegraph",
+      "title": "This is BP’s chance to set the tone for Big Oil",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0lUdXNJdFduTVM5QXg5QlY0anpwYmpDZHpUT3lDd0t5Nko1cjJubHM4M2lpbDd2MGkwT28xbHhYVkFJaW1hNmJsNWxsYUNjb0lJdXhiR1htbm5oQ0I4b09hdXY2ZDhPQjNvWERnWmNzcHpiS0x2SHM1ZmRWZjh6c05iRlN2ZVE0MHpaeTdLTlpzdWs?oc=5"
+     },
+     {
+      "source": "City AM",
+      "title": "FTSE 100 Live: Stocks to extend losses; BP exits North Sea",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXBDUVRGZTdOYkNwemJoMmlsMEQyb2ZiSVZDSU5sbkNSVVlmUTd3dmJzQzB5RHJ1TnZRTWVLZ3VaemhQekZkX2tDNThVNzZFcnBjeVFicnhQMGtocXBucWtXY3RYQkJ5bWJPcU1zREtvSjN5VkN4VTEtSXlvQktsUi1iekNRQjg?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "I paid £19,000 for a new garden office but all I've got is screws in the ground",
-    "summary": "Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.",
+    "headline": "Grooming gangs inquiry begins public hearings",
+    "summary": "The national inquiry, chaired by Baroness Anne Longfield, starts a week of hearings with evidence from survivors about how services failed them. Some victims are refusing to take part, saying they doubt it will change anything.",
     "sources": [
      {
       "source": "BBC",
-      "title": "I paid £19,000 for a new garden office but all I've got is screws in the ground",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Watch Joanne Young in BBC interview: 'I could have died'",
-    "summary": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Watch Joanne Young in BBC interview: 'I could have died'",
-      "link": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss"
+      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "India news: Modi arrives in Miami for G20",
-    "summary": "Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.",
+    "category": "political",
+    "headline": "French Greens back Mélenchon for president",
+    "summary": "Green members voted to support the hard-left veteran, which he says opens a \"path to victory\" in next year's election. The deal improves his chances of reaching the run-off, though far-right leader Marine Le Pen still leads the polls.",
     "sources": [
      {
+      "source": "Politico Europe",
+      "title": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
+      "link": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
       "source": "DW",
-      "title": "India news: Modi arrives in Miami for G20",
-      "link": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"
+      "title": "France's hard left hails Greens' backing of Melenchon for president",
+      "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Xi warns the EU against cutting China out of trade",
+    "summary": "Meeting EU leaders in Miami on Sunday, Xi warned against \"de-Sinicising\" trade but made a rare admission that it is unbalanced, the FT reports. Ursula von der Leyen and António Costa also pressed him to help bring peace in Ukraine.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+      "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1"
+     },
+     {
+      "source": "DW",
+      "title": "World leaders prepare for G20 summit in Miami",
+      "link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Deadly earthquake jolts northwest China",
-    "summary": "Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.",
+    "headline": "Meloni blocks a deal on the EU carbon market",
+    "summary": "Italy persuaded Romania and Greece to reject a compromise on Friday, creating a big enough bloc to stop it. The deal would have eased the rules for industry, and talks on reforming the EU's main climate policy now run well into 2027.",
     "sources": [
      {
-      "source": "DW",
-      "title": "Deadly earthquake jolts northwest China",
-      "link": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Why earthlings want new rules to keep companies from cluttering space",
-    "summary": "As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?",
-    "sources": [
-     {
-      "source": "DW",
-      "title": "Why earthlings want new rules to keep companies from cluttering space",
-      "link": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf"
+      "source": "Politico Europe",
+      "title": "Meloni torpedoes deal on EU carbon market as right’s anti-green push gains momentum",
+      "link": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami",
-    "summary": "",
+    "category": "political",
+    "headline": "Iran attacks Kuwaiti airbase in first strike there for weeks",
+    "summary": "Iran's Revolutionary Guards say they hit a centre at Ali Al Salem airbase used to guide US drones; Kuwait said its air defences were intercepting hostile drones. Iran also accuses the US of a failed strike on its Hengam Island late on Sunday.",
     "sources": [
      {
-      "source": "The National",
-      "title": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/14/award-winning-dubai-restaurant-on-mission-to-tell-uaes-story-in-miami/"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
-    "summary": "Iran’s Revoloutionary Guards on Monday said it had targeted a US drone communications centre in Kuwait. This is the first time in weeks that Iran has conducted an attack on Kuwait. Follow our live blog for all the latest",
-    "sources": [
+      "source": "Al Jazeera",
+      "title": "Iran claims drone attack on Kuwaiti airbase",
+      "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+     },
      {
       "source": "France24",
       "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
       "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say"
+     },
+     {
+      "source": "Euronews",
+      "title": "Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks",
+      "link": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-"
+     },
+     {
+      "source": "Arab News",
+      "title": "Kuwait military says intercepting drone attacks",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZm5rSGhoSWFMbUxERWZFVVVOR0ZNMW9CdzYwTGhUSVU5bFdIYmlIMVdxWmFrQ3BYdWJMcklJOWN4bXIxN0RKMGpBUVJteHhPX0R2VG56QUoxWXhqWXlxaVRibVUyU0ZTQnEtTzQ2YlNXSFNnalFxaW1BaFhvT2VnR3gtR1c0YllHREJaMkVGbjY1TDlzMVZR?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Middle East latest: Kuwait air defences respond to drone attacks",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/14/live-latest-kuwait-drone-iran-war/"
+     },
+     {
+      "source": "upi",
+      "title": "Iran claims attack on U.S. drone facility in Kuwait amid war stalemate",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdCMDdLdG5NZWIzWVQtN05GZ0tzX2VLTW9YZ1BTRXVFdjFEM3FLaFd4QmhET1FtZXlNeTZiWE5BLVNEX1owcFp4SktFekRzV2diV21vbGxNU3h6eHlsbk1WeWFQQS1aRjdiWHQ4bF9aU2wwaVlZd25xanpLQ2RMQk9ONmJSMEdWWlJNdC1FY3dlV2PSAZgBQVVfeXFMTzlkdVJENkozYVN0STUyM3ZlSzVfQXNKSWcwVlN5VUtWYVEySWV3YmlLcFJCM3E3a0VKVzFDOXkzSzhoQVRWT3NhT1g5MU8yS2swUGx5YzhLU01LSnJpUDRxWm10UktWZmJDVmJBWlppcVpHQlV3NGxWWDZvTllZNEhQU19JX0tuak9VemRaUy1mbl9OaVFvYmg?oc=5"
+     },
+     {
+      "source": "The Jerusalem Post",
+      "title": "Iran claims drone strike on Kuwait, says it targeted US asset",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5"
+     },
+     {
+      "source": "Arabian Business",
+      "title": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+     },
+     {
+      "source": "The New Region",
+      "title": "Iran says struck Kuwait airbase guiding American drones",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3M1p5RjY1ZFB4REFkX2hoTFNGNDhKdkNYNGsyNDBHSlNRWXBrdXVFbjN1M1NWQWhQYWdEb2ZUVmpYeHZIanA0MmdfMA?oc=5"
+     },
+     {
+      "source": "TRT World",
+      "title": "Iran says it targeted US drone communications hub in Kuwait",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JcEZfM2Q5U2hUblUwcUpBRXo4b2hUZVhNNGxuRTJ1MGZWVDduM01tUUFPWTJmbi1ESUd0aXJrN2tTTlQ2Y0VfbV9PTGpFWEoyUHdwaFppRTE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "financial",
+    "headline": "Kingdom Holding looks at $3.8bn Riyad Bank stake",
+    "summary": "The Saudi investment company is exploring the purchase of a stake in Riyad Bank from the Public Investment Fund, the kingdom's sovereign wealth fund, Arab News reports. The stake is valued at $3.81bn.",
+    "sources": [
+     {
+      "source": "Arab News",
+      "title": "Kingdom Holding explores $3.81bn purchase of Riyad Bank stake from PIF",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzdQMGpmM3k3ZkFXeW10bHJubEZrVk1kUldUaHZVaE8wRElhTy0xaU5WZUVBZHp6MTFVRERCNmdBNG04NUczUklxNmNqNFZGZk9IOE9SU3U1R2hVV0pwR2N1RHNYNGJXOVRiQ1hBdVVScTZ2MjVBOVVTX2JaTGdWanNNd1Y3YWpDTlNRLXVJTnY0Z0l2a2tQN2NJUFNtN3A0SkllQnBfOHZ5RWhtSGc?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-    "summary": "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
+    "headline": "Israel's new government moves to reset relations abroad",
+    "summary": "Foreign minister Yair Lapid has promised to repair diplomatic ties and address Palestinian suffering, and the EU says it is ready for a reset. Prime Minister Eisenkot is due to meet Trump in Florida next week, while Gaza's civil defence says Israeli attacks have killed at least 24 people since Friday.",
     "sources": [
      {
-      "source": "Al Jazeera",
-      "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss"
+      "source": "BBC",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+      "link": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month"
+     },
+     {
+      "source": "DW",
+      "title": "Foreign Minister Lapid says Israel will reset international relations",
+      "link": "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Politico Europe",
+      "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+      "link": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     },
+     {
+      "source": "Arab News",
+      "title": "New Israel FM reaches out to world, vows to address Palestinian suffering",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnRkZ3VtYTYzVHJ2UXZfUWJTWGhjSU5nVlg4MlBYeF9rQ0pucDdndEttLWk0ZFNVa3FObnVfRGZwY1FENjlsSXB1ZXB4bi1ZTV9xS1M4U2F4alUwcWctby1FQWJ6cXNBNjZPNVBQRWpvWHllR3o1bm8zYlVDbW1KSnowalJ4WW5PcWN5c045eEFyWGtFeXAtTkplTmVhbXdtaDRmMGZ4dlFDQ2JacVd4bEhFX2dLMnd0?oc=5"
+     },
+     {
+      "source": "Euronews",
+      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+      "link": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
      }
     ]
    }
@@ -888,37 +1080,37 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Sembcorp Shares Jump 3% on $441 Million Thailand Power Deal",
-    "summary": "",
+    "headline": "Power plants face new delays in the grid queue",
+    "summary": "The Times reports further delays for power plants waiting for a grid connection. Connection times largely decide how quickly new generation can come online.",
     "sources": [
      {
-      "source": "ChemAnalyst",
-      "title": "Sembcorp Shares Jump 3% on $441 Million Thailand Power Deal",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzFKejFLOXMtbTAyQ1g4alZETFM2NmtaaVlubXhvSl9Ub0d6ZHNtQmg2dkRkRDN2WEtfY0hzVzRfQzlVU09VclRkSmZTeUpWbFBKX0xDTXJqcHI3UHhjTkNIVTJzeFIxSm5YMWtxbnRlY3BaMG5rNEhJUlYtRS02cFRpQWVrWnREX1ROTFBIQW9CSWdmY3JyVUx3WUxLeFB5SXZhQk5YVjhWVzZ0UlRoeA?oc=5"
+      "source": "The Times",
+      "title": "Power plants face new delays in the queue for a grid connection",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMFBtOExlMjE5SXlkanFIbm1WWjNyYkhVd3JsNEYxLTY1ODNUamFmVms1WXRDVlcyblowVWZtNzhMdGVHZUZxSjk1OW9BcWRQQVJTdXlCT0ZKbURzeERkbU1HT1VKRFA4NkxvLXYyc0ZVR0lWT1BENDRLUW1ReVNMQjktcFYxQ1ZNZUJSX3dTRWd3ZGJnam55cFM3T3ZfRzA?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "SK Innovation E&S Partners With Financial Institutions for Sinan Offshore Wind Complex",
-    "summary": "",
-    "sources": [
-     {
-      "source": "조선일보",
-      "title": "SK Innovation E&S Partners With Financial Institutions for Sinan Offshore Wind Complex",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVVQYzVERTk4ZkJ4ZUppXzJSaDRaWmpiNHNmbDFONE5SVW8yOUpvWkpaVmlIWlRfT1cyaHh5aXROaElRT252XzAtMXNwbGo3WDBnZjNkLXNuMDd6aGo3dHZFVVAwaDhoMTgxZXpyZjMzTEQ2b2JWbnF5RFZqbmNId1JVSTV3YWdYampvNVRB?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "energy",
-    "headline": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-    "summary": "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi targets. News of protests in Israel may now contribute to the upwar",
+    "headline": "UK storage push raises questions over Chinese batteries",
+    "summary": "Britain has approved support for several energy storage projects linked to China, despite concerns about foreign interference in energy systems. Several rely on lithium-ion batteries, and China makes about 80% of the world's batteries.",
     "sources": [
      {
       "source": "OilPrice",
-      "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html"
+      "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+      "link": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Europe heads for Russian LNG ban with gas stores low",
+    "summary": "EU gas storage was 58.85% full on 10 December, and Germany's just 46%, with the ban on Russian LNG starting on 1 January. Weak wind has left Germany burning more coal and oil, and its gas-fired generation rose 14% in the first 11 months of the year.",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+      "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html"
      }
     ]
    }
@@ -926,37 +1118,72 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "Anthropic’s Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
-    "summary": "",
+    "headline": "Australia presses AI bosses after wave of cyberattacks",
+    "summary": "Anthony Albanese met the heads of OpenAI, Anthropic and Alphabet on Sunday and asked for closer work with Australia's security agencies. Officials and experts worry AI may have played a part in recent attacks on companies, banks and government; OpenAI says it has found no evidence its models were involved.",
     "sources": [
      {
-      "source": "Forbes",
-      "title": "Anthropic’s Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "Anthropic CEO: \"we don't know how\" AI models work",
-    "summary": "",
-    "sources": [
-     {
-      "source": "Українські Національні Новини (УНН)",
-      "title": "Anthropic CEO: \"we don't know how\" AI models work",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81RmVFUkJ2TzlWSTlqR04tSVBYM0pmSWlsMjZDQ3RmN3lHR3VsQmRLVEZlbUdmSERMVkFrdjB5aXpldkw3WUtIZHNIc0I2eU9HMzNxOVZnVDBramFqMVV6TFNWZ2lmdUotbXNFbkdYcjhMRG5KYlZr0gF2QVVfeXFMTXc3bmdOUEcwRld5a3FNbU44RUNRTGRzOHAtaGZJQTZBMFJ6NEJYUTlaSGdEQVdsdkhKMGc2emRXRXkzeWZXcm01M0tQc0RVMEw0dmdINXJSUU1QblN3YVFvVHI5RURmNF9xRlNRNk5HblVINHp2UQ?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "OpenAI chief says no evidence links company’s models to Australian cyberattacks",
-    "summary": "",
-    "sources": [
+      "source": "Al Jazeera",
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
+     },
      {
       "source": "Anadolu Ajansı",
       "title": "OpenAI chief says no evidence links company’s models to Australian cyberattacks",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTU5UXA3dlFlSm9mTWpLY2RPb3h6eWNnUG1rLThJNmF6aGh6MDJ3MWtabHdQU3NMRTVOZ1BkMnZHMWp3NzdLcWhPSkZPWWVRVktTRDk4U3VPYWNZNVM4T2RvdEphTzhTMWFOdVNhVWFJWDI1UGZjcFVYWVJvZFRkSUtPX0xxc3hLeDBDdGpGU1hiZmlOWjdxanZQeW0wTXktMHVVQ0V6Z01Pd3JINnByN0U0WUZrUWFPWVJrU293?oc=5"
+     },
+     {
+      "source": "The Guardian",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXBBZlRsR2VfSEN2VF9rNjFhcFVTYkpKd25ZSjd5X29ZaVZGWkloYU0zZm9STmtRbXRzNGR4RThaaENqa25jTkNXcEhMUnlxMEUxbW4tMWVselhwYjNUNndJaVc2Snd5NDR2LVpTa1hPQmYzUHJtV1lNRHoyVEZWUnlVWmktblRpNDlyay1GcFBtVG0wVzVqMm1ybGg0SmJObVJ6U3MwUXV2N0swRFl4LW5IWDVIUW4xclZKZUhFQnRqUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic chief says 'we don't know how' AI models work",
+    "summary": "Dario Amodei told CBS's 60 Minutes that building AI is more like growing a plant than designing a bridge, and that tech leaders need to take safety more seriously. He put the risk of AI causing human extinction at \"much lower\" than 10%.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CBS News",
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5"
+     },
+     {
+      "source": "CNBC",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+     },
+     {
+      "source": "Forbes",
+      "title": "Anthropic’s Billionaire CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+     },
+     {
+      "source": "Українські Національні Новини (УНН)",
+      "title": "Anthropic CEO: \"we don't know how\" AI models work",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81RmVFUkJ2TzlWSTlqR04tSVBYM0pmSWlsMjZDQ3RmN3lHR3VsQmRLVEZlbUdmSERMVkFrdjB5aXpldkw3WUtIZHNIc0I2eU9HMzNxOVZnVDBramFqMVV6TFNWZ2lmdUotbXNFbkdYcjhMRG5KYlZr0gF2QVVfeXFMTXc3bmdOUEcwRld5a3FNbU44RUNRTGRzOHAtaGZJQTZBMFJ6NEJYUTlaSGdEQVdsdkhKMGc2emRXRXkzeWZXcm01M0tQc0RVMEw0dmdINXJSUU1QblN3YVFvVHI5RURmNF9xRlNRNk5HblVINHp2UQ?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "US–China AI talks stall before Trump meets Xi",
+    "summary": "The FT says dialogue between the two countries on AI has stalled ahead of the leaders' meeting in Miami. US rules on access to chips and a scandal involving Nvidia are complicating the talks.",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1"
      }
     ]
    }
@@ -964,45 +1191,43 @@
   "tech": [
    {
     "category": "tech",
-    "headline": "The best apps to make new friends right now",
-    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "headline": "Instagram, WhatsApp and Facebook hit by global outage",
+    "summary": "Feeds stopped loading and messages failed to send early on Monday, with problems reported in Europe, the US, India and Australia. Meta had not explained the cause when the reports were published.",
     "sources": [
      {
-      "source": "TechCrunch",
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+      "source": "Euronews",
+      "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
+      "link": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage"
+     },
+     {
+      "source": "CNBC",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+     },
+     {
+      "source": "The National",
+      "title": "Meta platforms WhatsApp and Instagram hit by service disruption",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/14/meta-platforms-whatsapp-and-instagram-hit-by-service-disruption/"
      }
     ]
    },
    {
     "category": "tech",
-    "headline": "Justice made more music for GTA VI than the rest of their albums combined",
-    "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, score",
+    "headline": "Microsoft cloud failure grounds hundreds of Indian flights",
+    "summary": "IndiGo, India's largest airline, cancelled more than 250 Monday flights after an Azure outage that began on Sunday evening; it says its systems are now back. Microsoft says it was not a cyberattack and points to a possible software or configuration change.",
     "sources": [
      {
-      "source": "The Verge",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-    "sources": [
-     {
-      "source": "TechCrunch",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+      "source": "CNBC",
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 245,
+  "headlines": 272,
   "feeds": 45,
-  "feedsFailed": 9
+  "feedsFailed": 7
  }
 }
