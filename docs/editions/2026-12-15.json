@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-15",
+ "dateLabel": "Tuesday, 15 December 2026",
+ "generatedAt": "2026-12-15T01:30:43.641Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2eUSE9yEgzASdkGpnLS\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 6984.580078125,
+    "asOf": "2026-12-14",
+    "d1": -1.1546544259772094,
+    "w1": -3.294685244394819,
+    "m1": -8.005635003908553,
+    "ytd": 2.031700797969469,
+    "spark": [
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 52.41999816894531,
+    "asOf": "2026-12-11",
+    "d1": 0.5755933292566134,
+    "w1": -3.6397119510955824,
+    "m1": -9.213722471202306,
+    "ytd": 2.6434276134485892,
+    "spark": [
+     57.74,
+     57.6,
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23308.75,
+    "asOf": "2026-12-14",
+    "d1": -1.1837010339291858,
+    "w1": -2.1711080937249263,
+    "m1": -8.110591172793278,
+    "ytd": 0.2872377320177255,
+    "spark": [
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 48499.55078125,
+    "asOf": "2026-12-14",
+    "d1": -1.0089589475981255,
+    "w1": -3.810066196269569,
+    "m1": -7.261473007094757,
+    "ytd": 0.9076817822074118,
+    "spark": [
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10790.900390625,
+    "asOf": "2026-12-11",
+    "d1": -0.7943093930836287,
+    "w1": -1.6890884666189967,
+    "m1": -0.6646281572129846,
+    "ytd": 8.65436863074564,
+    "spark": [
+     10863.0996,
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6075.43017578125,
+    "asOf": "2026-12-11",
+    "d1": -0.7438340627419585,
+    "w1": -2.0335249387556047,
+    "m1": -5.056271556952093,
+    "ytd": 4.817104088323993,
+    "spark": [
+     6398.98,
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9992.91,
+    "asOf": "2026-12-14",
+    "d1": -1.163634853064515,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3694.5,
+    "asOf": "2026-12-15",
+    "d1": -1.314206582086637,
+    "w1": -2.3858604857100523,
+    "m1": -4.910818892499014,
+    "ytd": -14.894844235574018,
+    "spark": [
+     3885.3,
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3694.5
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.130001068115234,
+    "asOf": "2026-12-15",
+    "d1": -2.6840957999030377,
+    "w1": -5.610068257562582,
+    "m1": -15.692786029774364,
+    "ytd": -39.929279016043765,
+    "spark": [
+     49.972,
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     42.13
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 84.3499984741211,
+    "asOf": "2026-12-15",
+    "d1": -0.4954561585200504,
+    "w1": -6.163089279278958,
+    "m1": -11.970362405796047,
+    "ytd": 38.619557254375806,
+    "spark": [
+     95.82,
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.35
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 77.2699966430664,
+    "asOf": "2026-12-15",
+    "d1": 0.0906731834084776,
+    "w1": -5.294766379120425,
+    "m1": -12.925401731822737,
+    "ytd": 34.56983473896495,
+    "spark": [
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.27
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.2729997634887695,
+    "asOf": "2026-12-15",
+    "d1": -2.152536218034479,
+    "w1": -3.583838071014473,
+    "m1": -14.710879723503087,
+    "ytd": -6.341036300096062,
+    "spark": [
+     6.1825,
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.273
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.884000062942505,
+    "asOf": "2026-12-15",
+    "d1": -2.1908812427498026,
+    "w1": 11.705495112830548,
+    "m1": 16.287430022539123,
+    "ytd": 5.371675213879764,
+    "spark": [
+     3.34,
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.884
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.284438967704773,
+    "asOf": "2026-12-15",
+    "d1": -0.563864775815324,
+    "w1": -1.1842495398156767,
+    "m1": -2.8154915352965144,
+    "ytd": -4.624627692194389,
+    "spark": [
+     1.3216,
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2844
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0744600296020508,
+    "asOf": "2026-12-15",
+    "d1": -0.3739228674796091,
+    "w1": -1.1668664918497862,
+    "m1": -2.542177060449705,
+    "ytd": -8.535515761933596,
+    "spark": [
+     1.1025,
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0745
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.859000205993652,
+    "asOf": "2026-12-14",
+    "d1": -0.4914948088418091,
+    "w1": -2.8976813651111684,
+    "m1": -4.781500101805618,
+    "ytd": 16.71871442048079,
+    "spark": [
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "price": 113.19,
+      "d1": 10.807635829662253,
+      "shariah": false
+     },
+     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 350.8,
+      "d1": 8.721254571375436,
+      "shariah": true
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 255.83,
+      "d1": 6.956812575776586,
+      "shariah": true
+     },
+     {
+      "ticker": "LUV",
+      "name": "Southwest Airlines",
+      "price": 43.74,
+      "d1": 6.839276990718135,
+      "shariah": false
+     },
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 225.77,
+      "d1": 6.7773363601967525,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "price": 300.8,
+      "d1": -8.845722597654474,
+      "shariah": false
+     },
+     {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "price": 89.64,
+      "d1": -8.633166853531748,
+      "shariah": false
+     },
+     {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "price": 39.98,
+      "d1": -8.260670032124832,
+      "shariah": false
+     },
+     {
+      "ticker": "HAL",
+      "name": "Halliburton",
+      "price": 27.82,
+      "d1": -7.972213033410521,
+      "shariah": true
+     },
+     {
+      "ticker": "CF",
+      "name": "CF Industries",
+      "price": 107.03,
+      "d1": -7.389460932768014,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "SN",
+      "name": "Smith & Nephew",
+      "price": 1236,
+      "d1": 4.171934260429835
+     },
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 115.5,
+      "d1": 3.680430879712741
+     },
+     {
+      "ticker": "IAG",
+      "name": "International Airlines Group",
+      "price": 470.6,
+      "d1": 3.3831282952548407
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3666,
+      "d1": 3.209459459459459
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 684.2,
+      "d1": 2.7327327327327398
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 227.2,
+      "d1": -6.270627062706277
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 541.3,
+      "d1": -5.051745307840742
+     },
+     {
+      "ticker": "SHEL",
+      "name": "Shell plc",
+      "price": 3591.5,
+      "d1": -4.936474325039703
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4366,
+      "d1": -4.043956043956045
+     },
+     {
+      "ticker": "PRU",
+      "name": "Prudential plc",
+      "price": 920.2,
+      "d1": -4.025865665415093
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+    "summary": "Russian president’s hardline comments condemned by European leaders",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+      "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+    "summary": "The final tally of his estate reads much like his investment decisions.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+    "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+    "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
+    "sources": [
+     {
+      "source": "NPR Politics",
+      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Killer whales spotted off Welsh coast 'truly remarkable'",
+    "summary": "It is the first time two sightings have been reported there within a week, a wildlife charity says.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+      "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Brazil declares three days of national mourning for Amazon activist chief Raoni",
+    "summary": "Raoni spent decades battling against illegal miners and loggers threatening the Amazon. Brazil's president said his voice had \"transcended Brazil’s borders and resonated with the entire world.\"",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Brazil declares three days of national mourning for Amazon activist chief Raoni",
+      "link": "https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+    "summary": "The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+      "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Securing EU budget deal will be ‘a challenge,’ says Lithuania",
+    "summary": "Incoming Lithuanian presidency faces unenviable task of guiding countries toward a deal despite huge political flux.",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Securing EU budget deal will be ‘a challenge,’ says Lithuania",
+      "link": "https://www.politico.eu/article/eu-budget-talks-challenges-lithuanian-council-presidency/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+    "summary": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+      "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Is US political rhetoric fuelling anti-Muslim violence?",
+    "summary": "Following the deadly attack on Milwaukee’s Muslim community, Al Jazeera examines rising Islamophobia in the US.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Is US political rhetoric fuelling anti-Muslim violence?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+    "summary": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+      "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+    "summary": "China's oil demand peaked in 2025, the biggest Chinese and Asian refiner said last week, confirming that this year's Middle East crisis accelerated the shift toward electric vehicles. The supply disruption and the result",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Key EU offshore wind market rebounds from auction flop",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Upstream Online",
+      "title": "Key EU offshore wind market rebounds from auction flop",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakdwcFpQZ2dXQ3JKdjFxc2Z5RjZodDZSNlZRZ0NOT0plSG9GY3I5T2g5VU52LTV6TUtEVnh3U055N250alBhSnZYV3VNbTR2LTBFSnhzeXdtek9ldVR2dUtFR3pqb2trLVNuWGN5RzNTRzBqZVptTklSRU1yRXk4Z1h1TG95cFZXVGxzYXNNU3dnaTdENDJkaEd6RHJQaHRVRGVsNnd1OU93OUlUbWZfcDMyZzRIdw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+    "summary": "Trinidad and Tobago no longer produces enough natural gas to run both its LNG export terminal and the ammonia and methanol plants on which its economy was built. Output has fallen to 2.4 billion cubic feet a day from a p",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Register",
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTmYyWWF3N2RkZVZocG85QVhuaUNwb25zN0wwb3VSZ0xpR3JsX1haaFg0cjNPU1lHODBJdWtpYWpGWDROMEloRDNxY3FGcEpoSTZyWTA2cThEY2Vmb3hhRV95eG9FbFo0V21TbzA5OU1BUXRvU3JpQnE5bW5URGdKZHhKZ0xpbFN3b1JtX2tzR0gtVThRcF8wdl9FLUNRLS00ekd0X0tZVkFFQ0dHODc3LVNlOTJkYzRoWFBNNG5jei1vNF9NS3MzZ1lSa1E?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+    "summary": "",
+    "sources": [
+     {
+      "source": "SiliconANGLE",
+      "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnRWMS16am5iRjdUdHd2NVhJNDBDLVRhcHVrdUNvWHZ6eTBsdWxka3ViYVc5YUhVSXpMXzZnc3lJdl94dTNYUEtYUXlrc21HTHZPNjBvWXoyODhzMF81RHdTU3lDSHZwS0hNeFJEOTAyaWMxOEk5c2M3bl9oNjBWVGNXdm5yMFhRS1pPYTlOb2pTcUQ3TUdLVlJrN3FPVnF4MXlqOThFSUNqdW52MlZiZERB?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+    "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "State AGs sue to block federal rule governing sports betting on prediction markets",
+    "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Mond",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+    "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 335,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
