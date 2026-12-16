@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-16",
+ "dateLabel": "Wednesday, 16 December 2026",
+ "generatedAt": "2026-12-16T00:27:49.459Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4TUyPcTaNbpZJDGmvfo\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 6893.4599609375,
+    "asOf": "2026-12-15",
+    "d1": -1.3045897701549591,
+    "w1": -5.01055677039529,
+    "m1": -8.836804143016732,
+    "ytd": 0.7006056670440435,
+    "spark": [
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 51.119998931884766,
+    "asOf": "2026-12-15",
+    "d1": -1.217393368338617,
+    "w1": -5.069637176588398,
+    "m1": -10.3786849379784,
+    "ytd": 0.09790334317470956,
+    "spark": [
+     57.04,
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23106.427734375,
+    "asOf": "2026-12-15",
+    "d1": -0.8680099345739261,
+    "w1": -3.8278425619004324,
+    "m1": -8.075350219934,
+    "ytd": -0.5832654546059592,
+    "spark": [
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4277
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 47713.51171875,
+    "asOf": "2026-12-15",
+    "d1": -1.6207141093848725,
+    "w1": -5.96247647937703,
+    "m1": -8.852446758903252,
+    "ytd": -0.7277432538900125,
+    "spark": [
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10757.7001953125,
+    "asOf": "2026-12-14",
+    "d1": -0.3076684438802152,
+    "w1": -1.996922514662805,
+    "m1": -1.3290354525897008,
+    "ytd": 8.320073425571554,
+    "spark": [
+     10902.5996,
+     10881.5996,
+     10689.9004,
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6075.14990234375,
+    "asOf": "2026-12-14",
+    "d1": -0.00461322786026356,
+    "w1": -1.8298819543242792,
+    "m1": -4.88048849685202,
+    "ytd": 4.812268636475869,
+    "spark": [
+     6386.8599,
+     6348.3501,
+     6212.1099,
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9906.55,
+    "asOf": "2026-12-15",
+    "d1": -0.8642127268233235,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3708,
+    "asOf": "2026-12-16",
+    "d1": 0.4986963859698019,
+    "w1": -2.3465301246929675,
+    "m1": -4.587912579778538,
+    "ytd": -14.583863154827029,
+    "spark": [
+     3886.3,
+     3853,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3708
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.584999084472656,
+    "asOf": "2026-12-16",
+    "d1": 2.0488846192556376,
+    "w1": -5.20657268503859,
+    "m1": -13.146783419078636,
+    "ytd": -39.28052377759338,
+    "spark": [
+     49.031,
+     46.785,
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.585
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 81.68000030517578,
+    "asOf": "2026-12-16",
+    "d1": -3.656521017641378,
+    "w1": -9.99449002184487,
+    "m1": -14.774620799016713,
+    "ytd": 34.23172120524125,
+    "spark": [
+     95.84,
+     92.44,
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     81.68
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 75.87999725341797,
+    "asOf": "2026-12-16",
+    "d1": -2.115582379601565,
+    "w1": -7.789529214721236,
+    "m1": -14.317977252411668,
+    "ytd": 32.14907640741871,
+    "spark": [
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     75.88
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.295000076293945,
+    "asOf": "2026-12-16",
+    "d1": 1.1461306828899993,
+    "w1": -3.771012789981333,
+    "m1": -12.904023299174971,
+    "ytd": -5.950266986455284,
+    "spark": [
+     6.0795,
+     5.9975,
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.295
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.871000051498413,
+    "asOf": "2026-12-16",
+    "d1": -1.7263224589884016,
+    "w1": 7.319099826126961,
+    "m1": 19.84520212506981,
+    "ytd": 5.018989075500616,
+    "spark": [
+     3.23,
+     3.122,
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.871
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2837135791778564,
+    "asOf": "2026-12-16",
+    "d1": -0.08857762445889203,
+    "w1": -1.3774192987067462,
+    "m1": -2.6354575335217656,
+    "ytd": -4.678491053990474,
+    "spark": [
+     1.3185,
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2837
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.076310396194458,
+    "asOf": "2026-12-16",
+    "d1": 0.185118546108699,
+    "w1": -0.94715570241841,
+    "m1": -2.137556259752377,
+    "ytd": -8.378001455804815,
+    "spark": [
+     1.0998,
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.0763
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.8389997482299805,
+    "asOf": "2026-12-15",
+    "d1": -0.41161673010429184,
+    "w1": -3.2973707539315478,
+    "m1": -6.111759198891339,
+    "ytd": 16.23828066476344,
+    "spark": [
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 108.32,
+      "d1": 9.858012170385395,
+      "shariah": true
+     },
+     {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "price": 187.03,
+      "d1": 6.267045454545456,
+      "shariah": false
+     },
+     {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 206.54,
+      "d1": 5.2004278510670705,
+      "shariah": true
+     },
+     {
+      "ticker": "ILMN",
+      "name": "Illumina, Inc.",
+      "price": 210.68,
+      "d1": 4.899422425811593,
+      "shariah": true
+     },
+     {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "price": 74.68,
+      "d1": 4.38915292144255,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "price": 2954.18,
+      "d1": -5.701909787060182,
+      "shariah": true
+     },
+     {
+      "ticker": "JKHY",
+      "name": "Jack Henry & Associates",
+      "price": 145.03,
+      "d1": -5.357608979378757,
+      "shariah": false
+     },
+     {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "price": 599.195,
+      "d1": -5.120105141481787,
+      "shariah": true
+     },
+     {
+      "ticker": "NVR",
+      "name": "NVR, Inc.",
+      "price": 4943.94,
+      "d1": -4.956033942488479,
+      "shariah": false
+     },
+     {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "price": 228.86,
+      "d1": -4.934784414721274,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 119.75,
+      "d1": 3.67965367965368
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 700,
+      "d1": 2.3092662964045534
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4464,
+      "d1": 2.244617498854787
+     },
+     {
+      "ticker": "AAF",
+      "name": "Airtel Africa",
+      "price": 289.8,
+      "d1": 2.1141649048625792
+     },
+     {
+      "ticker": "LSEG",
+      "name": "London Stock Exchange Group",
+      "price": 10565,
+      "d1": 1.1973180076628354
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2275,
+      "d1": -4.652137468566639
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3498,
+      "d1": -4.321663019693654
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3341,
+      "d1": -3.9942528735632186
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 457.25,
+      "d1": -3.5744411640657927
+     },
+     {
+      "ticker": "MTLN",
+      "name": "Metlen Energy & Metals",
+      "price": 38.98,
+      "d1": -3.4192269573835548
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Tesco plans grocery deliveries by drone",
+    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Tesco plans grocery deliveries by drone",
+      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Stocks fall with energy shares, US Treasury yields dip - Euronext Markets: Real-time Stock Market Data | live",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Google News (Markets)",
+      "title": "Stocks fall with energy shares, US Treasury yields dip - Euronext Markets: Real-time Stock Market Data | live",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1NGcGV0U1pna3lOTVlSMm5OczNuam5hLVZMWHFHSThxX19RVW1ra1BwVHo0eTdTZmMtdEt1MkNUS0dZUDFBNUhxTEZSdFRJdjVNTE1lT0JQakIzQWhyYW1IWVRmNWJJdEZYZnlzZXhfeHRLdUFIUlBVci1BaVpVcGg0M1FvRXpGRXZ1MDBMZ0U4OV9JeVow?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+    "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "BBC lawyers to question Trump under oath next month in defamation case",
+    "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+    "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+    "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+      "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+    "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Trump questions Zelenskyy's interest in peace deal with Russia",
+    "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+      "link": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+    "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+      "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Germany: Success of AfD puts democracy to the test",
+    "summary": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Germany: Success of AfD puts democracy to the test",
+      "link": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+    "summary": "",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jRjBvMHdPNDdKcllVVHB5VVNLc0N5cHR6QzVmR2swR05kUldvRDd4c2pRYi1Sb0RmMGtCMmlwWFYyM0hJTjVqVGE1NWl0SWVrY3FmYkpzMm9acDJwb2NabnJXRQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Saudi Fashion Awards 2026 reveals award winners - FashionNetwork",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The World's Fashion Business News",
+      "title": "Saudi Fashion Awards 2026 reveals award winners - FashionNetwork",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU092R2xBOEtlT2JKU0JwaUotbTVPV0tON1RPcW1uamVkbGZ0T3FYM3VyNW1RUUxTNnZsa3BqTTNGblk4Ulh3NDFEX3p2QTZVYjdQUlAtVTlZYkVxS0JGX2lmZlVxeGQ4UjJRUm5PLTNDNUs2VFpDLTlFU2ZILUVEWWhNR0VROFUzQk9pdEtOMlRZNFczNUdzQ1pibw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Cartoon for December 16, 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Cartoon for December 16, 2026",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/16/g20-us-miami-trump/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+    "summary": "Five years ago, BP was the most ambitious Big Oil major in energy transition plans. As these failed to generate the returns promised, BP began to pivot back to its traditional business of producing, refining, and selling",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+      "link": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "North Sea offshore wind developments: first power from East Anglia THREE, 10-year extension for Nysted wind farm",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Offshore Magazine",
+      "title": "North Sea offshore wind developments: first power from East Anglia THREE, 10-year extension for Nysted wind farm",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbXNHSm5lY0F2Qy1IaF9NZkFPVkllY2FCektQMG9vUW5WanhIdWRGVHVWTTFqUUxBc0dyd2kxVEVRVm9WSHk3eWFPdzI1aEd4Z3NVZ292RmR6Qko0aWNuVko3ck9LVWloOW10OG9qWjZhcWk3RThUMDcyQ2s5NHJyTGRrOVM2N05EUWtsTUg3N1h4dFJoVURvM3d4ZDB6U2hBUmF1ZnNYcGwzeE9WeG1BM2NpWUtNamZxeHJSeTNvVUhsb0FacDRlOFpkdkNWdkhoTkhqVThIWEJQVElGR2hxM3pTdExGd0VENE5LSGFJRU1JMG5KZ19ieGl2VTE1SUE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "On nuclear power, Labour dithers and leaves us in the dark",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Times",
+      "title": "On nuclear power, Labour dithers and leaves us in the dark",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU21JUmNVQ1hFaXpBNmNlZ19DWmFYaXo4LXM2OGJ6YS03SElUcTRRQ3lNV0xkbDdYMU1wWUJ1YUVpeXBGR0JWOFVYM05YcndQRU00VGJCRlZjRm5MWTN6SF9zdkpEX0hSZ05yZnhNTjBKYjR0ZkNSZkVKRWdTODNQbDZrcFhUckdDSkdNUkxIeWxLM2hlUF9Odjg0elhjZW5STWVhTWV3?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "sources": [
+     {
+      "source": "TechCrunch AI",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Forbes",
+      "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "FDA approves unproven blood test for multiple cancers; experts wary",
+    "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Watch: Trying out South Korea's free official AI chatbot",
+    "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tech Life",
+    "summary": "A music streaming platform is banning fully AI-generated content.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 365,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
