@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-17",
+ "dateLabel": "Thursday, 17 December 2026",
+ "generatedAt": "2026-12-17T09:09:38.137Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci735kPrFgRzCibN9qftx\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 6974.080078125,
+    "asOf": "2026-12-16",
+    "d1": 1.1695159998657014,
+    "w1": -3.912744751312975,
+    "m1": -5.9664856079092115,
+    "ytd": 1.878315362281791,
+    "spark": [
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 51.93000030517578,
+    "asOf": "2026-12-16",
+    "d1": 1.5845097617672257,
+    "w1": -3.6370367538900856,
+    "m1": -6.90211286908462,
+    "ytd": 1.683964392971635,
+    "spark": [
+     55.78,
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 23448.5,
+    "asOf": "2026-12-16",
+    "d1": 1.4804118036680132,
+    "w1": -2.5552554853714367,
+    "m1": -4.329947644421303,
+    "ytd": 0.8885201462634263,
+    "spark": [
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 47916.421875,
+    "asOf": "2026-12-16",
+    "d1": 0.4252677049764549,
+    "w1": -5.555810487731791,
+    "m1": -7.153421378578913,
+    "ytd": -0.3055704059474966,
+    "spark": [
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10525.83984375,
+    "asOf": "2026-12-17",
+    "d1": 0.27856863615988736,
+    "w1": -3.231132424850887,
+    "m1": -0.24035513584290294,
+    "ytd": 5.985454515418957,
+    "spark": [
+     10551.2002,
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10525.8398
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6019.0498046875,
+    "asOf": "2026-12-17",
+    "d1": 1.182264206480205,
+    "w1": -1.664937475500023,
+    "m1": -2.199086002425701,
+    "ytd": 3.844394822562083,
+    "spark": [
+     6154.3901,
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6019.0498
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9844.4,
+    "asOf": "2026-12-17",
+    "d1": 0.9668589034197539,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3697,
+    "asOf": "2026-12-17",
+    "d1": 1.599427019646718,
+    "w1": -1.3027937474503508,
+    "m1": -4.3268969847476235,
+    "ytd": -14.837255146546797,
+    "spark": [
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3697
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.38999938964844,
+    "asOf": "2026-12-17",
+    "d1": 4.8548823026571055,
+    "w1": -1.1684861847883397,
+    "m1": -8.243103870399674,
+    "ytd": -38.13272060887209,
+    "spark": [
+     47.288,
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.39
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 86.02999877929688,
+    "asOf": "2026-12-17",
+    "d1": -0.17405607489873434,
+    "w1": -4.601908972981808,
+    "m1": -7.633670449800074,
+    "ytd": 41.380445253231336,
+    "spark": [
+     93.14,
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     86.03
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 79.36000061035156,
+    "asOf": "2026-12-17",
+    "d1": 1.302022364235921,
+    "w1": -3.1131765813086085,
+    "m1": -7.731660691446128,
+    "ytd": 38.20968850756973,
+    "spark": [
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     79.36
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.451499938964844,
+    "asOf": "2026-12-17",
+    "d1": 4.38487502620436,
+    "w1": -0.429223124695227,
+    "m1": -8.776772220883489,
+    "ytd": -3.170518150048031,
+    "spark": [
+     5.976,
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4515
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.8919999599456787,
+    "asOf": "2026-12-17",
+    "d1": -0.12830675764626479,
+    "w1": -2.0634126230099485,
+    "m1": 21.32169660388038,
+    "ytd": 5.588709852165608,
+    "spark": [
+     3.208,
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.892
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2778899669647217,
+    "asOf": "2026-12-17",
+    "d1": -0.48049134222484313,
+    "w1": -2.0803986747987135,
+    "m1": -3.226671936377807,
+    "ytd": -5.110920462447721,
+    "spark": [
+     1.3205,
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.2779
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0699764490127563,
+    "asOf": "2026-12-17",
+    "d1": -0.5563809027667369,
+    "w1": -1.7654632490022353,
+    "m1": -2.666379511430524,
+    "ytd": -8.917185042168716,
+    "spark": [
+     1.0993,
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.07
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.894999980926514,
+    "asOf": "2026-12-16",
+    "d1": 1.157258798403921,
+    "w1": -0.8507153861555342,
+    "m1": -4.413197430237772,
+    "ytd": 17.58346998159544,
+    "spark": [
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "price": 287.42,
+      "d1": 20.988381882471803,
+      "shariah": true
+     },
+     {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "price": 279.42,
+      "d1": 13.682411814964004,
+      "shariah": true
+     },
+     {
+      "ticker": "P",
+      "name": "Everpure",
+      "price": 121.16,
+      "d1": 11.884753901560615,
+      "shariah": true
+     },
+     {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 92.01,
+      "d1": 11.866261398176297,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 567.56,
+      "d1": 11.135914155358426,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 34.24,
+      "d1": -6.088864509051012,
+      "shariah": false
+     },
+     {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "price": 35.46,
+      "d1": -4.420485175202158,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 86.57,
+      "d1": -4.130675526024367,
+      "shariah": false
+     },
+     {
+      "ticker": "PFE",
+      "name": "Pfizer",
+      "price": 25.5,
+      "d1": -4.099285445656261,
+      "shariah": false
+     },
+     {
+      "ticker": "HSY",
+      "name": "Hershey Company (The)",
+      "price": 167.28,
+      "d1": -3.540537423595887,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4761.394,
+      "d1": 4.692040457343893
+     },
+     {
+      "ticker": "PCT",
+      "name": "Polar Capital Technology Trust",
+      "price": 571,
+      "d1": 4.292237442922374
+     },
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 2880,
+      "d1": 3.004291845493562
+     },
+     {
+      "ticker": "BGEO",
+      "name": "Lion Finance Group",
+      "price": 12520,
+      "d1": 2.875924404272802
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3568,
+      "d1": 2.7945836934600976
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BNZL",
+      "name": "Bunzl",
+      "price": 2832,
+      "d1": -3.278688524590164
+     },
+     {
+      "ticker": "TSCO",
+      "name": "Tesco",
+      "price": 532.6,
+      "d1": -2.3469013568023387
+     },
+     {
+      "ticker": "DGE",
+      "name": "Diageo",
+      "price": 1915.5,
+      "d1": -1.9452265165088305
+     },
+     {
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1293.5,
+      "d1": -1.8588770864946889
+     },
+     {
+      "ticker": "UU",
+      "name": "United Utilities",
+      "price": 1534,
+      "d1": -1.540436456996149
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Indonesia central bank hikes key interest rate anew to support rupiah",
+    "summary": "",
+    "sources": [
+     {
+      "source": "ICIS",
+      "title": "Indonesia central bank hikes key interest rate anew to support rupiah",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVZrZ1htRm92OW1ubXFsdDdVc3dTM2ZoVmJUZXU4bWxOUmZnTmVxbm5TUTJlbERSZXo1QWpETER0azVNTjlOQlJPdVoyZWtNTXlNb2pMamZpYi1QbWZReEFaN1NZMnlXS2VjMEQwYVpYMk5RNWlFamZxaTVzMXRsNmdyamtoTnI1UWtUV1ZVeUZReHV1aGxScGMwS1JsOEVQYjk2Y3ZvYWN4TnA5T3BrT09rR0VKUmZyVnZidlBiM1MzMWMtVWFjbGhfVFFVZw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Imperial Brands rejects £28.8bn bid from rivals",
+    "summary": "London-listed cigarette maker says approach from Altria and Japan Tobacco ‘significantly undervalues’ the company",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Imperial Brands rejects £28.8bn bid from rivals",
+      "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Nasdaq-100 futures rally on outside range day as chip stocks rebound.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "CME Group",
+      "title": "Nasdaq-100 futures rally on outside range day as chip stocks rebound.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWhvcWl5UnQyYWdRN1ZhaTcyT3VITndqaDI2X1owMXhXeDBVQVg1WXFickd1cVVocXFzNGpLN1Bid1I1cmNPTU5CRmtkMDd5MjIyeDFRdk1rdGFHcjZBVXhTMFhKTkZMUFVwdWFod3VjWmZQT0RFdHdER2lUVDNGOFNiMktnRS1nVEo3Wlp5Uk1HTWVvZ05fX0txUGRwU1Q1UVZpdXU2SXRiaGhvbHBlaEJ3?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+    "sources": [
+     {
+      "source": "CNBC Economy",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Trump vetoes Epstein files bill minutes before deadline",
+    "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "At a glance: What's in Andy Burnham's 10 year plan?",
+    "summary": "Prime Minister Andy Burnham's 10 year plan includes announcements on transport, water and housing.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "At a glance: What's in Andy Burnham's 10 year plan?",
+      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Poundland saved in last-minute rescue deal",
+    "summary": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Poundland saved in last-minute rescue deal",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Hype or hope? Burnham's 10-year plan",
+    "summary": "👉Listen to Politics at Sam and Anne's on your podcast app👈",
+    "sources": [
+     {
+      "source": "Sky Politics",
+      "title": "Hype or hope? Burnham's 10-year plan",
+      "link": "https://news.sky.com/story/hype-or-hope-burnhams-10-year-plan-13624472"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Madrid-Andalusia high-speed line resumes after Urda crash with 60% of trains",
+    "summary": "For now, traffic is flowing normally on the oldest high-speed line in the country, reopened after two fatal crashes last year. Remaining services will be gradually restored over the next two months.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Madrid-Andalusia high-speed line resumes after Urda crash with 60% of trains",
+      "link": "https://www.euronews.com/2026/12/17/madrid-andalusia-high-speed-line-resumes-after-urda-crash-with-60-of-trains"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Europeans keen to travel more in 2027 with demand rising for short breaks",
+    "summary": "A new survey reveals a growing appetite for travel among Europeans in 2027, with British holidaymakers leading the way in demand for short trips.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Europeans keen to travel more in 2027 with demand rising for short breaks",
+      "link": "https://www.euronews.com/2026/12/17/europeans-keen-to-travel-more-in-2027-with-demand-rising-for-short-breaks"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+    "summary": "Russian strikes on Zaporizhzhia killed one person and injured 23 others, including two children, one aged three, local authorities said on Thursday 17 December 2026. The attacks affected three districts, damaging a five-",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+      "link": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals'",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals'",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/17/lionel-messi-has-two-or-three-years-left-as-cristiano-ronaldo-rivalry-drives-two-animals/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/live-iran-war-saudi-arabia-jazan-attack/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Dubai's 20kph speed buffer to be removed from March 1",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Dubai's 20kph speed buffer to be removed from March 1",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/17/dubais-20kph-speed-buffer-to-be-removed-from-march-1/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Orsted reveals key details of huge offshore wind project in new documents",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Trending Now Sustainable Construction",
+      "title": "Orsted reveals key details of huge offshore wind project in new documents",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSjgzaDR3WGFFZ0YtUHMtR2FHWUdnVk1OaHVGYktMZGpKUC0tOVIxT3p6dEFqMFU0QWxrQjhxdmJDWXB5MDlPZWRfSF94Ym4zMDFIVHBBNzdNZW43N29PS1QzUExVSVNZMkp3NzJ3V2hOYTZ6N1FWQVVmMnZZcWxwWGp1SEdIcUpJQlh5a0p3cWxtdURGVFNnVzFGR2J1YUVucWIxcE54cWhKT2staWtqekpuWm1YOEk1WVhtRThJTWpKRTE1Ync5WlcteUJnYkVzWHdSLWhTT2ItVmE0UExiNEF1aGJuaExOMjctRmU0LUpwZmxEcHR0QVhSTm1HNDQ4TVZxM0VObXZhUHRFMjYtcmdnaEFxWE96NjlnSGh4UWptM3VJSXNUeW01UmZUcHBZY042NWRDanAzN2twZ3pFM3BHR0xwdWg5?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Dogger Bank A Joint Venture Completes EUR 1+ Billion Transmission Asset Sale",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Offshore Wind",
+      "title": "Dogger Bank A Joint Venture Completes EUR 1+ Billion Transmission Asset Sale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYk5fdy1rX3oybEtqX01TS3Yyb2dNZ2JtRExGZWRod3JkeVdublVTTG15T1EwRUhtWDI3M1BFOS10dDI5UmVSSFBFNmdLV1RYMmF0VVV3NW5Ob05hMmVUNEJYc2dXNzhlclZUZVBrVkZ6QzVITlQwZjl6ZnEwTzdyWHVsLWxodC1lTTl0V29BUVZkX2tQSUZxRGNZYWRSSDdyTXdSajhXeDdNdzc2X3RpMVpKMldDUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "U.S. LNG Attracts Another Japanese Energy Giant",
+    "summary": "Japanese oil trading major Idemitsu is interested in expanding its presence in liquefied natural gas in the United States, seeing the commodity as a long-term growth area, Bloomberg reported today, citing unnamed sources",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "U.S. LNG Attracts Another Japanese Energy Giant",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Telefónica",
+      "title": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjJSX3BPX0hTbzlqWXAtOUNHdHBSSTN5NGZobXVjUDNISnZzZEVDOG1VRVJMM1ZxNGZfSjNFU01FcUd5b05acHRTYlVxNnBST2QzRlhKeFNRcXRrb3VWS2VSZGRlZFdoWjhTa0YtcDRlR2RKa25MTExiZE5aN2JkZHRTQ3BXUFdBdmp1TDRTNWpXY2YwTkhzbVJib0lWUThEaDRjSXJCSQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Fortune",
+      "title": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "A fired OpenAI researcher is calling for a decades long pause on training superintelligence",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Business Insider",
+      "title": "A fired OpenAI researcher is calling for a decades long pause on training superintelligence",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1FQWFNXZTRIWjZWeHk0b2lFSzhPT2tDbUtqRFpqZC1XUmFIYlhFV2FQcWNxbzgzWmd3UW5oVUlaeUQyNWw4c1hyNUhJaDFwQms3TTJzNXpINUlPVjB0LVFRTXVGTFRXdGtVTzFUQlJ2aDZ6UmFQakpwWXVUWTJlX3JVc2FVVkZzZm1QY184LVBMV2c0d1lTTUprVVdSWVY1SVVBSl8tSDBhSXBwNHNnOWNn?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+    "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+    "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
+    "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 362,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
