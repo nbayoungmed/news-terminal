@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-18",
+ "dateLabel": "Friday, 18 December 2026",
+ "generatedAt": "2026-12-18T10:37:13.903Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci93aCG8fFzKPUdAuRyCY\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7196.60009765625,
+    "asOf": "2026-12-17",
+    "d1": 3.190671988829172,
+    "w1": 2.129124910135036,
+    "m1": -1.9607534021733601,
+    "ytd": 5.1289182332371634,
+    "spark": [
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 53.939998626708984,
+    "asOf": "2026-12-17",
+    "d1": 3.870591776855564,
+    "w1": 3.4919411590985687,
+    "m1": -2.4945789510630605,
+    "ytd": 5.619735557146735,
+    "spark": [
+     55.32,
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24420.1796875,
+    "asOf": "2026-12-17",
+    "d1": 4.143888468345523,
+    "w1": 4.65339860060724,
+    "m1": 0.3773322550959042,
+    "ytd": 5.0692278984888866,
+    "spark": [
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 48973.7890625,
+    "asOf": "2026-12-17",
+    "d1": 2.2066906211368686,
+    "w1": -0.3556577753415007,
+    "m1": -3.5178352048557486,
+    "ytd": 1.894377221700359,
+    "spark": [
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10627.83984375,
+    "asOf": "2026-12-18",
+    "d1": 0.2976514410110177,
+    "w1": -1.511093059636293,
+    "m1": 1.6755445498766064,
+    "ytd": 7.012500007374809,
+    "spark": [
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10627.8398
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6074.4501953125,
+    "asOf": "2026-12-18",
+    "d1": 0.38290098919383736,
+    "w1": -0.016130223546252553,
+    "m1": -0.6445955394796898,
+    "ytd": 4.800196855119838,
+    "spark": [
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6074.4502
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9831.03,
+    "asOf": "2026-12-17",
+    "d1": 0.8297325266432496,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3664.10009765625,
+    "asOf": "2026-12-18",
+    "d1": -1.8877523203687643,
+    "w1": -2.1262348626713043,
+    "m1": -2.079152481838701,
+    "ytd": -15.595125308571225,
+    "spark": [
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3664.1001
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.685001373291016,
+    "asOf": "2026-12-18",
+    "d1": -1.470378199394502,
+    "w1": -1.4021030355974382,
+    "m1": -5.142334602497174,
+    "ytd": -39.137936323592314,
+    "spark": [
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.685
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 87.19000244140625,
+    "asOf": "2026-12-18",
+    "d1": -2.75485291079344,
+    "w1": 2.854790485045729,
+    "m1": -5.176720679518124,
+    "ytd": 43.28677835298107,
+    "spark": [
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     87.19
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.30000305175781,
+    "asOf": "2026-12-18",
+    "d1": -1.4844792697347047,
+    "w1": 4.015552106296049,
+    "m1": -3.5551273222759345,
+    "ytd": 39.84675306936318,
+    "spark": [
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     80.3
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.445000171661377,
+    "asOf": "2026-12-18",
+    "d1": 0.6190556165804515,
+    "w1": 1.0391581616401004,
+    "m1": -3.7900865055634796,
+    "ytd": -3.2859669452762037,
+    "spark": [
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.445
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.5769999027252197,
+    "asOf": "2026-12-18",
+    "d1": -0.8317218983194697,
+    "w1": -9.921935476162615,
+    "m1": 6.0794758298214555,
+    "ytd": -2.9571406071264903,
+    "spark": [
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.577
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2786742448806763,
+    "asOf": "2026-12-18",
+    "d1": 0.20586194600449298,
+    "w1": -0.9372648987576587,
+    "m1": -2.7376428268957516,
+    "ytd": -5.052684298560055,
+    "spark": [
+     1.3147,
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2787
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0722709894180298,
+    "asOf": "2026-12-18",
+    "d1": 0.47822565781022225,
+    "w1": -0.3645749217913519,
+    "m1": -2.2721558802215127,
+    "ytd": -8.721859996145861,
+    "spark": [
+     1.0972,
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0723
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.9710001945495605,
+    "asOf": "2026-12-17",
+    "d1": 1.5526090688290817,
+    "w1": 0.8521057938086046,
+    "m1": -2.5867130166448216,
+    "ytd": 19.40908159997361,
+    "spark": [
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "price": 72.43,
+      "d1": 12.120743034055748,
+      "shariah": false
+     },
+     {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "price": 137.77,
+      "d1": 11.75373134328359,
+      "shariah": true
+     },
+     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 507.18,
+      "d1": 11.60303663769392,
+      "shariah": true
+     },
+     {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "price": 1539.97,
+      "d1": 11.377345117382433,
+      "shariah": true
+     },
+     {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "price": 630.78,
+      "d1": 11.138910423567557,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LEN",
+      "name": "Lennar",
+      "price": 66.09,
+      "d1": -5.491205491205496,
+      "shariah": false
+     },
+     {
+      "ticker": "TKO",
+      "name": "TKO Group Holdings",
+      "price": 210.54,
+      "d1": -4.857878801572597,
+      "shariah": false
+     },
+     {
+      "ticker": "FICO",
+      "name": "Fair Isaac",
+      "price": 633.13,
+      "d1": -3.7810975517089402,
+      "shariah": true
+     },
+     {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "price": 213.98,
+      "d1": -3.1326392032594006,
+      "shariah": true
+     },
+     {
+      "ticker": "GDDY",
+      "name": "GoDaddy",
+      "price": 98.83,
+      "d1": -2.7359511859069,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4840,
+      "d1": 1.8518518518518516
+     },
+     {
+      "ticker": "SHEL",
+      "name": "Shell plc",
+      "price": 3636.5,
+      "d1": 1.4365411436541142
+     },
+     {
+      "ticker": "BBOX",
+      "name": "Tritax Big Box REIT",
+      "price": 142.311,
+      "d1": 1.4333570919458272
+     },
+     {
+      "ticker": "CNA",
+      "name": "Centrica",
+      "price": 160.65,
+      "d1": 1.164987405541558
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 466.3,
+      "d1": 1.149674620390458
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1275.5,
+      "d1": -2.559205500381971
+     },
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2236.066,
+      "d1": -1.797716293368476
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3508,
+      "d1": -1.2665353222628766
+     },
+     {
+      "ticker": "BAB",
+      "name": "Babcock International",
+      "price": 1173,
+      "d1": -1.2626262626262625
+     },
+     {
+      "ticker": "BA",
+      "name": "BAE Systems",
+      "price": 2008,
+      "d1": -1.2297097884899164
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+    "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+    "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+    "summary": "Plus: How well do you know the Ten Commandments?",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+      "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+    "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+    "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+      "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Flood of console sales for GTA 6 drives up UK retail activity",
+    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "US politicians call for transparency on criteria for vote on Irish unity",
+    "summary": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "US politicians call for transparency on criteria for vote on Irish unity",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+    "summary": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Russia plans limit on foreign mobile traffic as VPN curbs tighten",
+    "summary": "A draft law would cap foreign mobile traffic at 50 GB per month and charge subscribers extra for more. The ministry said it would keep costs down for most users, but experts said it would make VPNs more expensive. Separa",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Russia plans limit on foreign mobile traffic as VPN curbs tighten",
+      "link": "https://www.euronews.com/2026/12/18/russia-plans-limit-on-foreign-mobile-traffic-as-vpn-curbs-tighten"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "14 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
+    "summary": "The vessel is believed to have departed from Zuwarah in northwestern Libya with 49 people on board.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "14 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
+      "link": "https://www.euronews.com/2026/12/18/14-migrants-dead-after-vessel-hits-rocks-off-italys-lampedusa-island"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Europe faces 'tsunami of cocaine' as traffickers grow more sophisticated",
+    "summary": "Despite record cocaine seizures last year, authorities are struggling to keep pace with the scale of trafficking, warns Paulo Gomes da Silva, head analyst at MAOC-N.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Europe faces 'tsunami of cocaine' as traffickers grow more sophisticated",
+      "link": "https://www.euronews.com/video/2026/12/18/europe-faces-tsunami-of-cocaine-as-traffickers-grow-more-sophisticated"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Israel’s new govt vows to protect journalists after attacks during right-wing protests",
+    "summary": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called on by ousted prime minister Benjamin Netanyahu.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Israel’s new govt vows to protect journalists after attacks during right-wing protests",
+      "link": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+    "summary": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "News quiz of the week: December 18, 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "News quiz of the week: December 18, 2026",
+      "link": "https://www.thenationalnews.com/news/2026/12/18/news-quiz-of-the-week-december-18-2026/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "All foundations installed at 795-MW OranjeWind offshore wind project",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Renewables Now",
+      "title": "All foundations installed at 795-MW OranjeWind offshore wind project",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW8zOEFzWHA1bUZPT2hEQkVSeUhjby1vUV84RmVYNlM4a2F1Yl9yeG1mOEFFNkpQQzJYSlFxR0NOT09uZURQTkhsQl9Nb1lZSTR1cWZ2b3lLVFliaVNGbzRBakRqNXRDdklzVVQ5cTMxcmpua3pPbTRiY0c4NGZ4M3BRcmltYzlleE1NSU1jc0taTWt3R0g3MjhqZWRmUVJ6ODNsM0dRcDZxT1ZU?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "First power generated at Hornsea 3 offshore wind farm",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Windtech International",
+      "title": "First power generated at Hornsea 3 offshore wind farm",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0R0YkpRZk1PeXUxYU83YloyV3pfM1E4M014aFA2ejMxeUJ4eFc5UlNLdWdib2M5S3laQ3NvdW5NOGxYVml1MXAxZHFQUzBqdWtnNkJyQkVZc0tMcUhTbDZETXZlR3FWY25VMUxrSDU3dWtVdERrSkwxUm5yTGVRUXkxakFzaVVEdkV5U1VrTGM5U2JGQ3A0VUdndng0TFJpT0FacW5iRC0xdm5GdFI3Z3k4QXd1QQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+    "summary": "South Korea has approved a $7.6-billion tranche for the investment vehicle developing a major gas power plant in Texas, the South Korean Ministry of Finance and Economy said on Friday. The $22.3-billion Project Star in E",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI GPT-6.3 Astra: Persistent Mode and Cryptography",
+    "summary": "",
+    "sources": [
+     {
+      "source": "AI Magazine",
+      "title": "OpenAI GPT-6.3 Astra: Persistent Mode and Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0pJS3FBOVhvUVkzczBvVzg2SEFSa2NWT3RTV21zS1RwNmlLVkVPMjBScFBaeGlTUDVkbTlFX3FqbGVLbEQ3bE9WT2UwOVh6eGNwVVhjLVBwREJHNHdFQkhnYkRZMTlnV2JpTE1Eam91c1dQenVmYnI2SU5aZk0zTUV2TklGcklFd3E2c181anBILVZtYmhEOW8xb2hiRUtQeEtiQTlfaFRzWXFFcjEwRw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Tech Xplore",
+      "title": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVl3U3piem0wZ2ExY0JpU21kVW1kMmxkbXA2dWdJaEpVdjZkYjI2a3RTb0FGd1VrOHU5U0M4UlotdW1RMEt6NmFOTmM3MUEteEJvN3diOEVaUHVOVHlnTTBYS2h0cW5wVlZZQ2k1WmNzbGltM2g5a0ZhYU9VNHNjcHNlaURxX2xBRkE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Why people aren’t always onboard with longevity research",
+    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
+    "sources": [
+     {
+      "source": "MIT Tech Review",
+      "title": "Why people aren’t always onboard with longevity research",
+      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "summary": "Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR represen",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 376,
+  "feeds": 45,
+  "feedsFailed": 7
+ }
+}
