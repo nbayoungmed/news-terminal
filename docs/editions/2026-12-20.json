@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-20",
+ "dateLabel": "Sunday, 20 December 2026",
+ "generatedAt": "2026-12-20T10:12:29.281Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCoJWxE2qyn3xBFe4Pg4\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7301.330078125,
+    "asOf": "2026-12-18",
+    "d1": 1.4552702532805442,
+    "w1": 3.3279719968522996,
+    "m1": -0.3044911477549462,
+    "ytd": 6.6588281078810905,
+    "spark": [
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.70000076293945,
+    "asOf": "2026-12-18",
+    "d1": 1.4089769291431635,
+    "w1": 4.349490029827702,
+    "m1": -1.0313003258608657,
+    "ytd": 7.107893263768951,
+    "spark": [
+     55.27,
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24888.1796875,
+    "asOf": "2026-12-18",
+    "d1": 1.916447814835515,
+    "w1": 5.512213427201839,
+    "m1": 1.8759765172949143,
+    "ytd": 7.082824820614024,
+    "spark": [
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 49574.62890625,
+    "asOf": "2026-12-18",
+    "d1": 1.2268600311550582,
+    "w1": 1.1853521561566245,
+    "m1": -1.242162703260795,
+    "ytd": 3.1444786098277646,
+    "spark": [
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10684.7998046875,
+    "asOf": "2026-12-18",
+    "d1": 0.8351972068669682,
+    "w1": -0.9832412690017867,
+    "m1": 2.220475140759177,
+    "ytd": 7.5860340377948186,
+    "spark": [
+     10452.7002,
+     10346.2998,
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6120.58984375,
+    "asOf": "2026-12-18",
+    "d1": 1.1453785158598537,
+    "w1": 0.7433163852128848,
+    "m1": 0.11007744075341111,
+    "ytd": 5.596226797518149,
+    "spark": [
+     6113.8599,
+     5941.9502,
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9962.35,
+    "asOf": "2026-12-20",
+    "d1": 1.3357705143815013,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3677.89990234375,
+    "asOf": "2026-12-18",
+    "d1": -1.5182400747026101,
+    "w1": -1.757620794570566,
+    "m1": -1.7103610911642346,
+    "ytd": -15.277238036288548,
+    "spark": [
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 43.138999938964844,
+    "asOf": "2026-12-18",
+    "d1": -0.4224150850756238,
+    "w1": -0.35341374521114155,
+    "m1": -4.133426493135342,
+    "ytd": -38.490606143808655,
+    "spark": [
+     44.999,
+     44.318,
+     41.035,
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     43.139
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 87.80000305175781,
+    "asOf": "2026-12-18",
+    "d1": -2.0745042765792405,
+    "w1": 3.57438542961089,
+    "m1": -4.5133159697877625,
+    "ytd": 44.28924445922261,
+    "spark": [
+     91.95,
+     91.98,
+     92.57,
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     87.8
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.69000244140625,
+    "asOf": "2026-12-18",
+    "d1": -1.0060111315587075,
+    "w1": 4.520732682805538,
+    "m1": -3.086715864622693,
+    "ytd": 40.525957879681975,
+    "spark": [
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     80.69
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.449999809265137,
+    "asOf": "2026-12-18",
+    "d1": 0.7114447439001588,
+    "w1": 1.1319330300829478,
+    "m1": -3.701745883672462,
+    "ytd": -3.1971634372454365,
+    "spark": [
+     5.6595,
+     5.625,
+     5.477,
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.45
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.571000099182129,
+    "asOf": "2026-12-18",
+    "d1": -0.9980596680978171,
+    "w1": -10.073025972495346,
+    "m1": 5.901545711778097,
+    "ytd": -3.119913351731106,
+    "spark": [
+     3.372,
+     3.268,
+     3.411,
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2772045135498047,
+    "asOf": "2026-12-19",
+    "d1": -0.1583734842809541,
+    "w1": -1.1239273243006438,
+    "m1": -2.4024162442799937,
+    "ytd": -5.16181846250154,
+    "spark": [
+     1.3086,
+     1.3095,
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2772
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.066894292831421,
+    "asOf": "2026-12-19",
+    "d1": -0.5750583068063378,
+    "w1": -1.0754330719627705,
+    "m1": -2.7419153797009392,
+    "ytd": -9.17955666856735,
+    "spark": [
+     1.097,
+     1.0972,
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0669
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 4.979000091552734,
+    "asOf": "2026-12-18",
+    "d1": 0.16093133554782985,
+    "w1": 1.9660085311178976,
+    "m1": -1.7173291245661308,
+    "ytd": 19.601248229757847,
+    "spark": [
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "price": 491.71,
+      "d1": 9.249466761464628,
+      "shariah": false
+     },
+     {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "price": 107.84,
+      "d1": 7.271461255346664,
+      "shariah": true
+     },
+     {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "price": 19.51,
+      "d1": 6.962719298245632,
+      "shariah": false
+     },
+     {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "price": 31.25,
+      "d1": 6.509884117246082,
+      "shariah": false
+     },
+     {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "price": 440.81,
+      "d1": 6.319191529389062,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "NKE",
+      "name": "Nike, Inc.",
+      "price": 31.75,
+      "d1": -6.645104381064387,
+      "shariah": true
+     },
+     {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "price": 806.37,
+      "d1": -6.2153266419325135,
+      "shariah": true
+     },
+     {
+      "ticker": "TWLO",
+      "name": "Twilio",
+      "price": 168.91,
+      "d1": -4.6675697031267696,
+      "shariah": true
+     },
+     {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "price": 92.32,
+      "d1": -4.38114966338685,
+      "shariah": true
+     },
+     {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "price": 365.1,
+      "d1": -3.9286372128516036,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 4970,
+      "d1": 4.587542087542087
+     },
+     {
+      "ticker": "BBOX",
+      "name": "Tritax Big Box REIT",
+      "price": 144.9,
+      "d1": 3.27868852459016
+     },
+     {
+      "ticker": "WPP",
+      "name": "WPP",
+      "price": 406.4,
+      "d1": 3.147208121827405
+     },
+     {
+      "ticker": "IGG",
+      "name": "IG Group",
+      "price": 962,
+      "d1": 2.7777777777777777
+     },
+     {
+      "ticker": "HSX",
+      "name": "Hiscox",
+      "price": 2086,
+      "d1": 2.455795677799607
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2245,
+      "d1": -1.4053579270970575
+     },
+     {
+      "ticker": "BBY",
+      "name": "Balfour Beatty",
+      "price": 940.5,
+      "d1": -1.3116474291710387
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3579,
+      "d1": -1.1325966850828728
+     },
+     {
+      "ticker": "HLMA",
+      "name": "Halma plc",
+      "price": 3576,
+      "d1": -0.9418282548476453
+     },
+     {
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1297.5,
+      "d1": -0.878533231474408
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Iran bans sale of GTA 6 over violence and nudity",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "French Prosecutors Value Arkea Cyber Heist at €220 Million, Report Says",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Global Banking & Finance Review",
+      "title": "French Prosecutors Value Arkea Cyber Heist at €220 Million, Report Says",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTUR4Ni1NZ3RQeTdaY24wbm9sb3B1NmVJZGJmdW0zVjhMZjBxQXp0SDRTazhZbGppSmRQQTVoZzVqYzFTVE90UGU5X195UkVWU09wWXk1NGpySlVGZ3E5enNMdFgwalpDclREMzkyWk9hVlY0LWNrOEpuTGR1NFdKUWhUVHRYY0p3X0V2Q2lnRGNRZG5xRGQxbWZYRm5OcjQ1?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "3 Dividend Stocks to Buy in December and Hold Forever",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nasdaq",
+      "title": "3 Dividend Stocks to Buy in December and Hold Forever",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjREdjlxeHBKa2ltZHR2YzdYMjBGM0tFTWJCVjRuX2V6ZEgyTlJZWDlvODNUeU9PVXByZG11Sk1nNVRzdmNyeDlDNk5PVHFEb2lCem1JSHlXdHpVLUxUSEluZ2g5eXlVem05YUlRNE03TzgycDZYS05PalZUNXRZd2dFc1dTS1NB?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "What to know about Trump Accounts — and its $1,000 gift",
+    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "4 million Americans have no vote in Congress. Who represents them?",
+    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an indu",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+    "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+    "summary": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy.",
+    "sources": [
+     {
+      "source": "BBC Politics",
+      "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+      "link": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Doctors could have saved my husband's life - but they let him die",
+    "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Doctors could have saved my husband's life - but they let him die",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+    "summary": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigat",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+      "link": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its sup",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "link": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+    "summary": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revoluti",
+    "sources": [
+     {
+      "source": "Politico Europe",
+      "title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+      "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "French foreign minister Barrot visits Israel in bid to reset strained ties",
+    "summary": "French Foreign Minister Jean-Noël Barrot is due in Jerusalem on Sunday for talks with his new Israeli counterpart, Yair Lapid, as both countries look to mend ties that soured under former prime minister Benjamin Netanyah",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
+      "link": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
+    "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Saudi Arabia unleashes video game giant while battling real-world threats - Al-Monitor",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Google News (Gulf)",
+      "title": "Saudi Arabia unleashes video game giant while battling real-world threats - Al-Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd01RTjNSX1lISmhvZXhyRjh4VjBaOHpNOUNXZjZET284WGVfVzlIY0o3OHhUeS0xclgySVFlcllRQlZMR095bHl1dV9MU3RWWE1QcVQ2Z01OTndCUUlxaWRyOThXOFdBZFlMam85T3F1THY0dUl6VjlOcjBEVHlCR2VkdHF5RlhEUElvNFNYdld5MHk4S2h4cWhSNUhQVDRXaThlQ1FpbVB4aDRoTjRzaFgwRnU5MjhaaHc?oc=5"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Cyberattack leaks personal data of 17,000 employees at Korea's nuclear operator",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Korea JoongAng Daily",
+      "title": "Cyberattack leaks personal data of 17,000 employees at Korea's nuclear operator",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW91TGNVMy1pYlgwaklibUo5MWgwM053X0VyQmtkUldfWUl1U3VVOXBvOV8ybm9sYU9yMy1yMnNFM2ZzUkV6NnFDbThIdWtSTWJkN2hGcmlFU2haSHJOb0ZOd2ZtOTlWaUczb3JZVDFaTkMzRVp5OXJJa1JMNjk3UUhhQVFPVDF5Z3pOdU5ETFdZN3c1cll5RGlaR3htSzVkS3p1R05JcC0xMGhLYTg5TFFmRVdMSTRiSGdCQXZCMTBqblFHMFJXaFR3?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Global energy construction is beginning to boom from Middle East rebuild to AI power",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Fortune",
+      "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2tLR1M0LTF2WXNWUTVMZDZQczNDODNOSjUzdEhTRjhna3JuRndxN1I2VkFYajFVSENTNkkxYXM2a2gzTXMyWGtyclowRUIxTS1XNFlDMGp1c0RZOWctaUZRbUNiMkg3UDladDR1TDcyQUpFUUFWMllIMzduaGNyWjhITjZHTUVVRkM3NzQ5V21IRXYxUThn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "title": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0J0c0NwbThzZ29VS092TGpoVWxkRFpsMEZtTC15azFOZkdPX2pOZVVGOHVUbFB2VkFNM3dPaVJROW9vd0kza2tjdHd5RE1nUDd6UlVfSmY2Ym5mUlhISHJ6eEhESlhWYTRuM1FHOHM3dlFWbS1pZkd4cE5COURIRTktektLckpzQlZ3OHFuWTlna0tVMnlF?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Gizmodo",
+      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc29pZUlvc1hrWG05SzBValB6clJMcmZFY1lkX1pEcENaUVlyN3pyTjRqemg5emVxaUVEWGFuSnFNQ2JSd05rb1prTlA5bHVVMGZUbldiM19fSERxcGpvZGx3X09sUGxJMjBhRVRtN2NXQ0dXa2VMSklFZTJCaEpnSTdia2UtQ1Q3R3VsUlZkWWlDbEx1VU9LYUxIN0lDNlBwTWV3VDU4SjRZTnNtMjVR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic to Limit Claude’s AI Development Capabilities due to Risk of Losing Human Control",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Incrypted",
+      "title": "Anthropic to Limit Claude’s AI Development Capabilities due to Risk of Losing Human Control",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGszVnUzczhzVjduVTY3dFN4ckE2V1VrRlVVOFFCZ01qTmlFUkZFR21Yak8xaWFoRDJNYkdwSTFXWW94WWs5S1BzSFJRVUhRZTEzRjlmU1VYLXhoYV8zZzZXU0lMWXN1U0M1b3ZSSlpteHR5YTY4TkNQR2ZWdmNpeEN2OUtyOUdmMXNIME1ZVXFCUDQ2dldJTWcteGlQcWdHQUR5SGY4MXBpcS1Dc3Q4OHlkMlZZa00?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Key facts: Anthropic faces safety suit; delays run at least six weeks; adds zero-data options",
+    "summary": "",
+    "sources": [
+     {
+      "source": "TradingView",
+      "title": "Key facts: Anthropic faces safety suit; delays run at least six weeks; adds zero-data options",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFloWHlUT2ZIU0w5ZXpoODJ1NkFqdGN1ZTFqZDhtOFQ0RWVPMTVRN2p5SGl4Y3RHZkhXc3ZVVnVDaFlmaGh3dnFfbk45UXRWZktkV1EwWkJIOGRIVjRORXFxVktnVWM4UmhSTURCc19KajJGd1NnalFOM19sclNvMGthTWdST3Y0dUg2Y0lzMFRoTnJ5ZUlOWm9GNEx2RGRCcmdheXpSRlpRTTYzMi1ybG9wN3RDXzUxY2JkNl9OV0E0OEl0S1lJblNNeEdIVmFpTWhWNW5JZWRwdTlHQTRqdlI1bkRUOUk?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "summary": "NYC passed a separate ban on December 12.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 254,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
