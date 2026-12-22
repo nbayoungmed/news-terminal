@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:30:44.008Z",
+ "updated": "2026-12-22T11:19:17.780Z",
  "sp500": [
   {
    "ticker": "MMM",
@@ -2539,6 +2539,11 @@
    "yahoo": "AAF.L"
   },
   {
+   "ticker": "AMC",
+   "name": "Airtel Mobile Commerce",
+   "yahoo": "AMC.L"
+  },
+  {
    "ticker": "ALW",
    "name": "Alliance Witan",
    "yahoo": "ALW.L"
@@ -2747,11 +2752,6 @@
    "ticker": "ICG",
    "name": "ICG",
    "yahoo": "ICG.L"
-  },
-  {
-   "ticker": "IGG",
-   "name": "IG Group",
-   "yahoo": "IGG.L"
   },
   {
    "ticker": "IHG",
