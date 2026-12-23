@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "Wednesday, 23 December 2026",
+ "generatedAt": "2026-12-23T11:34:09.768Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJaxWr5wWFrmRDj5dkFz\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7349.16015625,
+    "asOf": "2026-12-21",
+    "d1": 0.655087191144807,
+    "w1": 5.219785213241781,
+    "m1": 2.4154707711569734,
+    "ytd": 7.357536429040976,
+    "spark": [
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.97999954223633,
+    "asOf": "2026-12-21",
+    "d1": 0.511880759399515,
+    "w1": 6.2415450091523255,
+    "m1": 1.6078338977477846,
+    "ytd": 7.656157961184354,
+    "spark": [
+     54.11,
+     51.62,
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25017.279296875,
+    "asOf": "2026-12-21",
+    "d1": 0.5187185683967069,
+    "w1": 7.329991084356732,
+    "m1": 4.7659892934406995,
+    "ytd": 7.6382833165222666,
+    "spark": [
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 49799.828125,
+    "asOf": "2026-12-21",
+    "d1": 0.45426304486488767,
+    "w1": 2.681009046072833,
+    "m1": 1.431388257013551,
+    "ytd": 3.613025858970781,
+    "spark": [
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10884.33984375,
+    "asOf": "2026-12-23",
+    "d1": 1.2167186846143117,
+    "w1": 2.635003091325889,
+    "m1": 3.8502790491429693,
+    "ytd": 9.595217347440263,
+    "spark": [
+     10480.7998,
+     10467.0996,
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10884.3398
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6235.77001953125,
+    "asOf": "2026-12-23",
+    "d1": 1.225764120006861,
+    "w1": 3.7859331630935653,
+    "m1": 2.655372386111025,
+    "ytd": 7.58338690379363,
+    "spark": [
+     6074.4702,
+     6003.7598,
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6235.77
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9802.49,
+    "asOf": "2026-12-23",
+    "d1": -0.8833298786129272,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3623.800048828125,
+    "asOf": "2026-12-23",
+    "d1": 0.4574058097928456,
+    "w1": -0.4122238045157427,
+    "m1": -0.7558704675954362,
+    "ytd": -16.523462548476907,
+    "spark": [
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3623.8
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 41.6349983215332,
+    "asOf": "2026-12-23",
+    "d1": 1.60577180427067,
+    "w1": 0.6138029519585618,
+    "m1": -3.504301712878403,
+    "ytd": -40.6350746752498,
+    "spark": [
+     43.147,
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.635
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 88.37999725341797,
+    "asOf": "2026-12-23",
+    "d1": -5.878598703685452,
+    "w1": 2.5527929223157133,
+    "m1": -1.1077603924566573,
+    "ytd": 45.242398471061776,
+    "spark": [
+     89.37,
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     88.38
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 81.55999755859375,
+    "asOf": "2026-12-23",
+    "d1": -3.2961808157536416,
+    "w1": 4.110290236439174,
+    "m1": 1.7338149200393376,
+    "ytd": 42.041100939470546,
+    "spark": [
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.56
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.4629998207092285,
+    "asOf": "2026-12-23",
+    "d1": 1.3825666536642969,
+    "w1": 4.605073821424685,
+    "m1": -2.9145199672493285,
+    "ytd": -2.9662573772127403,
+    "spark": [
+     5.627,
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.463
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.178999900817871,
+    "asOf": "2026-12-23",
+    "d1": -11.176308907342108,
+    "w1": -18.42443315020315,
+    "m1": -0.15703876937675107,
+    "ytd": -13.754752928567246,
+    "spark": [
+     3.184,
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.179
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2758032083511353,
+    "asOf": "2026-12-23",
+    "d1": -0.1570382289617938,
+    "w1": -0.6430039194264406,
+    "m1": -2.1229262924944448,
+    "ytd": -5.265871678263739,
+    "spark": [
+     1.3035,
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2758
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.068376064300537,
+    "asOf": "2026-12-23",
+    "d1": -0.21367542779343798,
+    "w1": -0.7051206697754479,
+    "m1": -2.056625645041729,
+    "ytd": -9.05341939082088,
+    "spark": [
+     1.0908,
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0684
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.010000228881836,
+    "asOf": "2026-12-21",
+    "d1": 0.6226177296460736,
+    "w1": 3.1076356552099487,
+    "m1": -0.8313502872915537,
+    "ytd": 20.34590680611433,
+    "spark": [
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "CSGP",
+      "name": "CoStar Group",
+      "price": 33.13,
+      "d1": 8.765594221930407,
+      "shariah": true
+     },
+     {
+      "ticker": "GM",
+      "name": "General Motors",
+      "price": 91.43,
+      "d1": 7.438307873090497,
+      "shariah": false
+     },
+     {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "price": 148.9,
+      "d1": 6.463606463606457,
+      "shariah": false
+     },
+     {
+      "ticker": "TWLO",
+      "name": "Twilio",
+      "price": 178.33,
+      "d1": 5.576934462139611,
+      "shariah": true
+     },
+     {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "price": 12.5,
+      "d1": 5.396290050590224,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "price": 105.07,
+      "d1": -6.496395835187338,
+      "shariah": false
+     },
+     {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "price": 174.92,
+      "d1": -4.888260562231531,
+      "shariah": false
+     },
+     {
+      "ticker": "TGT",
+      "name": "Target Corporation",
+      "price": 159.19,
+      "d1": -4.579512078163408,
+      "shariah": true
+     },
+     {
+      "ticker": "CLX",
+      "name": "Clorox",
+      "price": 104.45,
+      "d1": -4.323532105889895,
+      "shariah": false
+     },
+     {
+      "ticker": "BBY",
+      "name": "Best Buy",
+      "price": 91.88,
+      "d1": -4.211843202668898,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3187,
+      "d1": 3.574910627234319
+     },
+     {
+      "ticker": "BGEO",
+      "name": "Lion Finance Group",
+      "price": 13900,
+      "d1": 2.658788774002954
+     },
+     {
+      "ticker": "PRU",
+      "name": "Prudential plc",
+      "price": 959,
+      "d1": 2.021276595744681
+     },
+     {
+      "ticker": "HSBA",
+      "name": "HSBC",
+      "price": 1224.8,
+      "d1": 1.9816819317235599
+     },
+     {
+      "ticker": "STAN",
+      "name": "Standard Chartered",
+      "price": 1922.5,
+      "d1": 1.9353128313891834
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 242.6,
+      "d1": -1.3821138211382138
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 561,
+      "d1": -0.9533898305084707
+     },
+     {
+      "ticker": "RKT",
+      "name": "Reckitt",
+      "price": 5012,
+      "d1": -0.5950019833399445
+     },
+     {
+      "ticker": "MRO",
+      "name": "Melrose Industries",
+      "price": 689.6,
+      "d1": -0.31801098583404624
+     },
+     {
+      "ticker": "DGE",
+      "name": "Diageo",
+      "price": 1906,
+      "d1": -0.3138075313807531
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Former Serbian central bank governor nominated as prime minister; BofA increases cyber defence spending by $200mn",
+    "summary": "",
+    "sources": [
+     {
+      "source": "TheBanker.com",
+      "title": "Former Serbian central bank governor nominated as prime minister; BofA increases cyber defence spending by $200mn",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95TDh6U3NydXoyOHJSVjFYUy1QM3h3ZjJyT29SWEZBRGN6RXVCcHpRODFEUFlYM3BGdE95dVZCeTI4OWlMNEpPQWxUbkVOSHY3QWt3THlRcTB1eHVEN1phUVlXaDY5NXVFb21oNmZ3eXZMdjRUUVhtWEhn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+    "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "‘Lawfare’ is coming",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Politico",
+      "title": "‘Lawfare’ is coming",
+      "link": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Woman, 32, charged with murder after death of 60-year-old",
+    "summary": "Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Woman, 32, charged with murder after death of 60-year-old",
+      "link": "https://www.bbc.co.uk/news/articles/cvp88ex08gl5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Love for those who died in house fire 'cannot be destroyed'",
+    "summary": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Love for those who died in house fire 'cannot be destroyed'",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Executive must agree multi-year budget spend before NI Assembly elections",
+    "summary": "Sir Chris also said the executive will have to introduce revenue-raising measures to compensate for the front-loaded budget deal.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Executive must agree multi-year budget spend before NI Assembly elections",
+      "link": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "The art of protesting: How placards became the symbol of France's student movement",
+    "summary": "With their witty slogans and creative desgins, protest placards have become the symbol of the student movement currently rocking France. Museums, publishing houses and libraries are looking to archive these fragments of ",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "The art of protesting: How placards became the symbol of France's student movement",
+      "link": "https://www.euronews.com/2026/12/23/the-art-of-protesting-how-placards-became-the-symbol-of-frances-student-movement"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Last chance: These top European attractions are set to close for renovations in 2027",
+    "summary": "Trinity College Dublin’s picture-perfect Old Library will be closing at the end of the year until 2030, while Kew Gardens’ Palm House will shut in February.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Last chance: These top European attractions are set to close for renovations in 2027",
+      "link": "https://www.euronews.com/2026/12/23/last-chance-these-top-european-attractions-are-set-to-close-for-renovations-in-2027"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Latest news bulletin | December 23rd, 2026 – Midday",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 23rd, 2026 – Midday",
+      "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Turkey, Saudi Arabia discuss joint production in defence industries",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Middle East Monitor",
+      "title": "Turkey, Saudi Arabia discuss joint production in defence industries",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczZDVHVaWU8taS1QWWtTLVVWU2VZVHhOdHBFelBUb1JyRzhOUC1ST3NqTkNHQkZWRWRuckczdEtiZXZVbkdYZFl0M1ZCQTVSdDBEX0dNX0RNcEZSY0F2OUZYbFBKRXdiVVFEV3ZuU3ZZMGxOMGRWZE9ITzVrMUl3bENsbFM5OXdQOE5sS19jMWdEb1RKSV9pX0UtdVlHdFNwbk9GUlpELVMyUW1PR0p30gG0AUFVX3lxTE9iVDNtZEtvME1Lc1BFdFg0ekVMRUFadzl4eTl2dW1sOXZKbTl2NVhLSzRabXlhLVVZVzhPT0lJOFd4SGdQUXZGaTNvbWd5Ui1RcEZnR2NzR1VqX2haR2xSeFk1RWRXbWxweG5IUE5udGhGemtFc3p3MUVNRE15TWVzNG1mQV8tQVNBblBKbGtWeERSMm9YcFRaZlM4ZlJyN21aajRGZTRTQW1NMnBGVTNLY3Z4Tw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Mers outbreak in China a mystery but does not pose wider threat, experts say",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Mers outbreak in China a mystery but does not pose wider threat, experts say",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/23/mers-outbreak-in-china-a-mystery-but-does-not-pose-wider-threat-experts-say/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Populous completes first new stadium for 2034 Saudi World Cup",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Building",
+      "title": "Populous completes first new stadium for 2034 Saudi World Cup",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1FtRkszdzI3aG0zYmppUGU1aXkza3g3SElJN1FSOWw0T3pEVDdEM3RJVk1EakVRZmZwbnU4S2xHWjJnclA0RTRGVkpCNTlkVU1IdWF1V0JrMy1WOWNLb2l3RlFPaEgxZ0RhWkw0REhfazZlUGhpQS1waVM5dFBiak9pQ0FvRDdpdWQ3VlFEQTV1bDZJZWZuZE15ejRDVmdzUVlHUW5kNTYyMWNIdkE?oc=5"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Solar Foods secures 50MW grid connection for planned Solein factory in Finland",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Protein Production Technology International",
+      "title": "Solar Foods secures 50MW grid connection for planned Solein factory in Finland",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSU9MRGNSaU80bjN3SzBCLW95TGRrN3lmR2Q0RVhFMUhzLXF2LXFRbTM4MGFQaDZuZ1laU3gwUWJKUXpSenhIZUJEbUdnc2pQY3JWaXZmdVlKQ1I0MmY0UWV6RFdOd3Q5UjY4QXZUSkx3Ny0tYlB0M3E0OG5kdWdNUDFIalR2QmZEaEFPWnBUaUdBR3dJMTdv?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Van Oord completes installation work for Baltica 2 offshore wind farm",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Windtech International",
+      "title": "Van Oord completes installation work for Baltica 2 offshore wind farm",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZxMUNNWHpPcEpUTG5iOGhONmpnU3gzQWExRHRtR3RPTDUzSTc0d1BXSDRVZWdIQnJpWl93OXlwMkFveXphTmV6S0lyZVhVNlBxdFFqV25rYUZYNEpzWmlMV3Zfb0ZDdktQa2J2SzUzSnhoLWtLOGNma2FDazdYRmdnMlBPTl9FVVRUU191eUN3RHlzMlBaeGE5U1VUVVU3ZHZfc3ZCanVUVHpyUE1zLTlkc1J5NU13TU9YM1dfUEYxeGlUTnN3ZWhSWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "WFW advises PGE on acquisition and resale of stake in Polish Baltica 3 offshore wind farm",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Energy Global",
+      "title": "WFW advises PGE on acquisition and resale of stake in Polish Baltica 3 offshore wind farm",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdIX25JeG4yWGlGUmptWHZqc1ZyQ2F5cE9SYk1pVGk2LU80YlIxZ0ZmbGl6WnRwaVNxQmVJN2lYeHdweFNLei1DWjlZbV9IMjJ6TWhZWG5DczAwVnRVU2lSZDBiOEQydFJUS0k5WDlBcDZSTE81dm5TcjZUMElqUFh0X29lcXEwbmt4cGRMUDNzWExjaTRBUU9XMTh0c252cThvRXBxVXhHa0FwdEoteFZmTlpRS1daWVJUeTB2aE5qU2pQRmhKaTUzTnF4dw?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI reveals ChatGPT water use, but the data tells a different story",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Computing UK",
+      "title": "OpenAI reveals ChatGPT water use, but the data tells a different story",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3AwRXU3MFhlSGVIMDZoV1N0OU5QcFpYSmwzb2t2V3J5bjEwTXU1ZWRjREZjRTY4cXFvSHlNX2NaQ1dsSnprRzJKSllaNFM3WlNmVjdqRnlzOEdLMUJheDhJR0pCVU1aeTN2RG9LWm1YRjRSSENmdS0yWGp4NzlpSE9fTmhJZzJs?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Engineering process plants as code in the age of agentic artificial intelligence",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nature",
+      "title": "Engineering process plants as code in the age of agentic artificial intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UY1VMdElORS1aMW8tU1JFYTBXV2M4MU1qZWFKUENPMHkyMTNxd0VERU84cGcyMEIyRzRnZkZrNlk0blVIZFpNNXZTQWZFSmFBSFJCdlNPcXlSX0hJOVJB?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Adam Tooze | Substack",
+      "title": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera.",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tSzUtUGdDSXZPS2loVlR3XzNjTVd0SWV3ODdyTTV4dUFka0QzdG1aWlh0Y0pvcWZjckt4UmRFS0FUZEhLYjdxVXRHMnBJUDJWR0xCTWdLVzJjM3gwZzljc0NkaHRRWWs5MUl4QVlGMUZRb254?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tech Life",
+    "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 338,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
