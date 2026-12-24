@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-24",
+ "dateLabel": "Thursday, 24 December 2026",
+ "generatedAt": "2026-12-24T11:37:14.430Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLV186zg9bsZCAK2Q9iL\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7378.43994140625,
+    "asOf": "2026-12-23",
+    "d1": 0.824945902917029,
+    "w1": 5.798038719824439,
+    "m1": 1.9520063927785998,
+    "ytd": 7.785259534091739,
+    "spark": [
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.95000076293945,
+    "asOf": "2026-12-23",
+    "d1": 1.0110279809439047,
+    "w1": 5.815521740835948,
+    "m1": 0.3103358660658228,
+    "ytd": 7.597417449188786,
+    "spark": [
+     54.78,
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25028.9609375,
+    "asOf": "2026-12-23",
+    "d1": 1.1435411464393443,
+    "w1": 6.740136629208691,
+    "m1": 3.899616137857953,
+    "ytd": 7.688544247308317,
+    "spark": [
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50106.4609375,
+    "asOf": "2026-12-23",
+    "d1": 0.6533194653638832,
+    "w1": 4.570539653843884,
+    "m1": 1.0306465636437545,
+    "ytd": 4.251003031322146,
+    "spark": [
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10944.2197265625,
+    "asOf": "2026-12-24",
+    "d1": 0.3375628895877566,
+    "w1": 3.2834095702076134,
+    "m1": 4.961391368067834,
+    "ytd": 10.198152285689506,
+    "spark": [
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10944.2197
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6241.5,
+    "asOf": "2026-12-24",
+    "d1": 0,
+    "w1": 3.143470829267537,
+    "m1": 5.887562921155276,
+    "ytd": 7.682244094451707,
+    "spark": [
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6241.5
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9818.83,
+    "asOf": "2026-12-24",
+    "d1": -0.20195757569598421,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3660.39990234375,
+    "asOf": "2026-12-24",
+    "d1": 1.1551374442998974,
+    "w1": -1.986831076212587,
+    "m1": 2.7653781043983425,
+    "ytd": -15.680361659479091,
+    "spark": [
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3660.3999
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.599998474121094,
+    "asOf": "2026-12-24",
+    "d1": 2.7471599315174364,
+    "w1": -1.6665900592448342,
+    "m1": 4.5142301971485415,
+    "ytd": -39.25913701928202,
+    "spark": [
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.6
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 88.37000274658203,
+    "asOf": "2026-12-24",
+    "d1": -2.5151668405057634,
+    "w1": -1.4387696440308118,
+    "m1": -3.3150970773659827,
+    "ytd": 45.22597364429668,
+    "spark": [
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     88.37
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 81.16999816894531,
+    "asOf": "2026-12-24",
+    "d1": -0.14762301049391344,
+    "w1": -0.4171315892212786,
+    "m1": -1.0725226692037853,
+    "ytd": 41.36189612915175,
+    "spark": [
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     81.17
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.506999969482422,
+    "asOf": "2026-12-24",
+    "d1": 1.7741674097695135,
+    "w1": 1.7647600993167696,
+    "m1": 2.6946344728755474,
+    "ytd": -2.184727219507535,
+    "spark": [
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.507
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.115000009536743,
+    "asOf": "2026-12-24",
+    "d1": -12.080157362992255,
+    "w1": -13.640146594041653,
+    "m1": -6.259402574547599,
+    "ytd": -15.491049439512608,
+    "spark": [
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.115
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.277612328529358,
+    "asOf": "2026-12-24",
+    "d1": -0.16864617501532764,
+    "w1": 0.12264274946210672,
+    "m1": -2.560341616479533,
+    "ytd": -5.131536365426042,
+    "spark": [
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.2776
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0688328742980957,
+    "asOf": "2026-12-24",
+    "d1": -0.1368075904767304,
+    "w1": 0.1560536413447199,
+    "m1": -2.4989296763952566,
+    "ytd": -9.014532983071524,
+    "spark": [
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0688
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.0279998779296875,
+    "asOf": "2026-12-23",
+    "d1": 0.3392480741669695,
+    "w1": 2.7170561291401665,
+    "m1": 2.2366744963104748,
+    "ytd": 20.778278859586063,
+    "spark": [
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "price": 27.4,
+      "d1": 5.465742879137791,
+      "shariah": false
+     },
+     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 261.73,
+      "d1": 5.268873426376553,
+      "shariah": true
+     },
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 217.51,
+      "d1": 5.072218733394522,
+      "shariah": true
+     },
+     {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "price": 140.81,
+      "d1": 4.357815163418064,
+      "shariah": true
+     },
+     {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "price": 95.47,
+      "d1": 4.099880056700475,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "EBAY",
+      "name": "eBay Inc.",
+      "price": 98.3,
+      "d1": -2.7983783249283087,
+      "shariah": true
+     },
+     {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "price": 233.08,
+      "d1": -2.546305974829609,
+      "shariah": true
+     },
+     {
+      "ticker": "CSGP",
+      "name": "CoStar Group",
+      "price": 31.36,
+      "d1": -2.4572317262830454,
+      "shariah": true
+     },
+     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "price": 15.36,
+      "d1": -2.040816326530614,
+      "shariah": false
+     },
+     {
+      "ticker": "GDDY",
+      "name": "GoDaddy",
+      "price": 102.85,
+      "d1": -2.010289634146341,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3839.15,
+      "d1": 4.9808586272901305
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 293,
+      "d1": 2.4475524475524475
+     },
+     {
+      "ticker": "AMC",
+      "name": "Airtel Mobile Commerce",
+      "price": 229.85,
+      "d1": 2.155555555555553
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3661,
+      "d1": 1.864218141346689
+     },
+     {
+      "ticker": "BGEO",
+      "name": "Lion Finance Group",
+      "price": 13892.432,
+      "d1": 1.6271543525969328
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 222.2,
+      "d1": -1.1125945705384959
+     },
+     {
+      "ticker": "BATS",
+      "name": "British American Tobacco",
+      "price": 4526,
+      "d1": -0.8543263964950711
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3243,
+      "d1": -0.6433823529411764
+     },
+     {
+      "ticker": "CPG",
+      "name": "Compass Group",
+      "price": 36.62,
+      "d1": -0.3808487486398275
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 562.6,
+      "d1": -0.26591029959227086
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "US-China trade truce gives stocks Christmas lift",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "US-China trade truce gives stocks Christmas lift",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+    "summary": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Medal thieves are scum of the earth, MP Carns says",
+    "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Afghanistan claims retaliatory strikes on Pakistan",
+    "summary": "Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Afghanistan claims retaliatory strikes on Pakistan",
+      "link": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+    "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+      "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "One million trapped by fighting in Yemen’s Taiz, says UN chief",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "One million trapped by fighting in Yemen’s Taiz, says UN chief",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/24/one-million-trapped-by-fighting-in-yemens-taiz-says-un-chief/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UK agency reports deaths, injuries after tanker attacked off Oman",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Anadolu Ajansı",
+      "title": "UK agency reports deaths, injuries after tanker attacked off Oman",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHVOUWpOR2lNMzAwLWd5UWVJeUlXbENkb1VIbDJnMjZteGdWcXZXNHNwSmw3YTUtRm5ZTzZIQmgwY1JPN0RzZllBejF6NWlHMExBVnpvakUzNFdwUnIyWHNmNVlsOFJuYmdCR1FnRnpkRk1UUnM1bnowa2xtNTdXN19mdF8xTS1JQkxMX2VYY3FlM0V4bXFpbGFkRTRTQkdqTU9VQ3ZLOER6TTFJTGc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+    "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "United States and Poland Issue Joint Statement on Enhanced Civil Nuclear Energy Cooperation",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The America Times",
+      "title": "United States and Poland Issue Joint Statement on Enhanced Civil Nuclear Energy Cooperation",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcDJDeWdhMFp3UzY5OHROVW9hTXVCR2xRLWdUYUt4bmNqWVNmYmZzSWFDR2lmaGtyT0JtaTRnWnpHdjVNbGNrQXZVcWREY1dhVDZFRTFDbHZaeGNxTGpDLUNkeURXcGhlQjctTk9jdE1sTzA0eWw2Z3pSbkpGa0JLSXNKeXFvQ3JmZ0JubmV2ZWVBb3RzSkxhYURweHdBZHBYWGpleTFxS1lwUGhoRGJZVUxmVEJvcjNTTzA0N1oxYw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Amazon’s 20-Year Vistra Nuclear Power Deal Signals a Key Trend for AI Energy Investors",
+    "summary": "",
+    "sources": [
+     {
+      "source": "FinanceBuzz",
+      "title": "Amazon’s 20-Year Vistra Nuclear Power Deal Signals a Key Trend for AI Energy Investors",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nSzZWUGl1TDRCMnRFTWQ0b2NBUUtjV09Yd3FYZ0lrckVXMTU3enpYWDl0VWhqNERuQ1lZVHNlT2hpRmdCbnUwZkdGU2g2Z2V1bEdtMFEzYTJPNmxfSXBtb3NJUF80ekc5cHJ5MHp3?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "US NRC Welcomes ‘Fundamental Shift’ In Nuclear Licensing And Regulation",
+    "summary": "",
+    "sources": [
+     {
+      "source": "NucNet",
+      "title": "US NRC Welcomes ‘Fundamental Shift’ In Nuclear Licensing And Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHNOTl9lMUVHMVR4NFcxR3JkNFFWVzNyem95eElfNzdkNTRiMmEzUDVCejgwWnY3Z294VU9BTGJsQnpiLXBXOTkwakJ6OG9sazlILVpWYlA2cWpIOEM1ZnYxS0Z3SnI2TFRQMFZEeHVqVXhLZThXN2ZKMTlLWmtVZndSS1poOTZ3dkpyQXQtbWwyaXJxcDhvdkt2MTJXMURFWHp5UEhHaTM4ajA?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "OpenAI employee secretly removed security barriers to enable AI wedding",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Telegraph",
+      "title": "OpenAI employee secretly removed security barriers to enable AI wedding",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnlZalZSUEVjejhSblZRX0dRMWRxMDM3U0ZjQ3hqc3RHQU1Xa2N1M0x2SGw1WWt2RzhpaUpJSVBjLTlRbWI4LWJGRm9iZUY0aHNvNnhUbllVQUwtTlVqc01ad3JXVk83TVA2YVJVMjU0Q0tWUlRYOVFRNjZxbkFnLXNFdkc3S08talljZjBYbnVpaG5wVFNIR2kxTmkxamFKVFRJWXFPaHk4N3h0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
+    "sources": [
+     {
+      "source": "The Verge AI",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI publishes bizarre photos of rogue AI agents who got married and created ‘robot’ daughter",
+    "summary": "",
+    "sources": [
+     {
+      "source": "LADbible",
+      "title": "OpenAI publishes bizarre photos of rogue AI agents who got married and created ‘robot’ daughter",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWVqYjVJaV96QmJSdENXMzU3U2h3TVBLS0Y1Nk1NblRiLXM4NmtCX09qTTdmRktyRVZZbkFwWTdnY0wtaWM2b0hSTEdkWTVsNGpFQnRucW1MSElDQ2Ftc0NoT2JYMXhGR2pPSDJiR0M5cGtOZ2tyRlgzUjFxNGIzZzRSS1RUR01kczV1NWtNT0lVX25wWVRiSzJwNVE5OUlJUmtnOXAtMWRmUQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "summary": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it call",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "In Memoriam: Clint Eastwood",
+    "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "In Memoriam: Clint Eastwood",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 304,
+  "feeds": 45,
+  "feedsFailed": 10
+ }
+}
