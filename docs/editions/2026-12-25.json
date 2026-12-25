@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-25",
+ "dateLabel": "Friday, 25 December 2026",
+ "generatedAt": "2026-12-25T11:36:49.300Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNNn5ThrnvpU7EEnpwxq\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7430.93017578125,
+    "asOf": "2026-12-24",
+    "d1": 0.7114001711992785,
+    "w1": 3.2561219873995135,
+    "m1": 3.191743708498985,
+    "ytd": 8.552044054944854,
+    "spark": [
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.040000915527344,
+    "asOf": "2026-12-24",
+    "d1": 0.16378553473759083,
+    "w1": 2.0393072243677834,
+    "m1": 1.606060136588279,
+    "ytd": 7.773646454721776,
+    "spark": [
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25187.150390625,
+    "asOf": "2026-12-24",
+    "d1": 0.6320256502857471,
+    "w1": 3.1407250599289847,
+    "m1": 6.124713740740704,
+    "ytd": 8.369163469370623,
+    "spark": [
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50539.1484375,
+    "asOf": "2026-12-24",
+    "d1": 0.8635363422288199,
+    "w1": 3.1963207359804233,
+    "m1": 1.0405093032785317,
+    "ytd": 5.15124832963568,
+    "spark": [
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10938,
+    "asOf": "2026-12-24",
+    "d1": 0.28053989290886044,
+    "w1": 3.2247124148124007,
+    "m1": 4.901740596222998,
+    "ytd": 10.135525402089373,
+    "spark": [
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6257.18994140625,
+    "asOf": "2026-12-24",
+    "d1": 0.2513809405791877,
+    "w1": 3.40275385638417,
+    "m1": 6.153744072782855,
+    "ytd": 7.952936732493115,
+    "spark": [
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6257.1899
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9829.78,
+    "asOf": "2026-12-24",
+    "d1": -0.09066238425808361,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3646.699951171875,
+    "asOf": "2026-12-24",
+    "d1": 0.776539345528265,
+    "w1": -2.3536695813706836,
+    "m1": 2.3807532820427126,
+    "ytd": -15.99594874256136,
+    "spark": [
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.42399978637695,
+    "asOf": "2026-12-24",
+    "d1": 2.3226677727120832,
+    "w1": -2.0728471421293095,
+    "m1": 4.08243752052529,
+    "ytd": -39.51008332350659,
+    "spark": [
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.80000305175781,
+    "asOf": "2026-12-24",
+    "d1": 0.16547327452176996,
+    "w1": 1.2714692650968573,
+    "m1": -0.6564534618210163,
+    "ytd": 49.219400704462075,
+    "spark": [
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.93000030517578,
+    "asOf": "2026-12-24",
+    "d1": -0.4428596460783139,
+    "w1": -0.711571360389993,
+    "m1": -1.3650246251368503,
+    "ytd": 40.943927004416864,
+    "spark": [
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.454999923706055,
+    "asOf": "2026-12-24",
+    "d1": 0.8131611643569012,
+    "w1": 0.8038426827723048,
+    "m1": 1.724936684030504,
+    "ytd": -3.1083514596383184,
+    "spark": [
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.444000005722046,
+    "asOf": "2026-12-24",
+    "d1": -2.7942415351814778,
+    "w1": -4.518993671365084,
+    "m1": 3.6412895926952507,
+    "ytd": -6.5653851291105125,
+    "spark": [
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2791650295257568,
+    "asOf": "2026-12-25",
+    "d1": 0.32491677466995494,
+    "w1": -0.005116036650205578,
+    "m1": -2.450870499208637,
+    "ytd": -5.016241330521521,
+    "spark": [
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2792
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0715816020965576,
+    "asOf": "2026-12-25",
+    "d1": 0.3857598412424542,
+    "w1": -0.1382432881905971,
+    "m1": -2.317836679969756,
+    "ytd": -8.780544781118335,
+    "spark": [
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675,
+     1.0716
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.0279998779296875,
+    "asOf": "2026-12-24",
+    "d1": 0,
+    "w1": 1.146644159109551,
+    "m1": 2.528549702253882,
+    "ytd": 20.778278859586063,
+    "spark": [
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "price": 239.55,
+      "d1": 6.409914712153521,
+      "shariah": true
+     },
+     {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "price": 129.87,
+      "d1": 5.791788856304985,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 36.61,
+      "d1": 3.9761431411530777,
+      "shariah": false
+     },
+     {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "price": 440.53,
+      "d1": 3.915740806265177,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 101.72,
+      "d1": 3.5528860836811513,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 220.35,
+      "d1": -2.667962365828876,
+      "shariah": true
+     },
+     {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "price": 267.35,
+      "d1": -2.5621400976747477,
+      "shariah": true
+     },
+     {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "price": 160.61,
+      "d1": -2.41220075343298,
+      "shariah": true
+     },
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 212.42,
+      "d1": -2.3401222932278993,
+      "shariah": true
+     },
+     {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "price": 107.11,
+      "d1": -1.8240146654445417,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3835,
+      "d1": 4.867377631938748
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 293.3,
+      "d1": 2.5524475524475565
+     },
+     {
+      "ticker": "SGRO",
+      "name": "Segro",
+      "price": 968.4,
+      "d1": 1.893939393939394
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3658,
+      "d1": 1.7807456872565388
+     },
+     {
+      "ticker": "AMC",
+      "name": "Airtel Mobile Commerce",
+      "price": 229,
+      "d1": 1.7777777777777777
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BATS",
+      "name": "British American Tobacco",
+      "price": 4520,
+      "d1": -0.9857612267250823
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 222.7,
+      "d1": -0.8900756564307966
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3236,
+      "d1": -0.857843137254902
+     },
+     {
+      "ticker": "CPG",
+      "name": "Compass Group",
+      "price": 36.5,
+      "d1": -0.7072905331882426
+     },
+     {
+      "ticker": "GAW",
+      "name": "Games Workshop",
+      "price": 14840,
+      "d1": -0.4694835680751174
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Five Christmas markets to rediscover in Belgium this winter",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Brussels Times",
+      "title": "Five Christmas markets to rediscover in Belgium this winter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGdLOThTMXlBTE50d1hKQ2F5LWJBUDBXakFxS21nNlVrUHdJd0dKNFJNNzI1anFfTmxISThiaEVhbG53Z2F2NksxVTBFWHM3d0JvOXN2UXZMYWhuaUU5YU84a1FuRGszWVNiWUlKV1U1YlFJUGx2azVmTXlZZGJ6NmQ3Q19OYms2dTBGMVRtN1JwRnlQY3JCRUV1WjFlX3VIMjJOZw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "China's central bank vows to maintain financial market stability",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "China's central bank vows to maintain financial market stability",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "How 'love thy neighbor' became a political rallying cry",
+    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "The nation’s cartoonists on the week in politics",
+    "summary": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics.",
+    "sources": [
+     {
+      "source": "Politico",
+      "title": "The nation’s cartoonists on the week in politics",
+      "link": "https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Camilla misses traditional service at Sandringham due to flu",
+    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Camilla misses traditional service at Sandringham due to flu",
+      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Ignore talk of a divided country, Archbishop of Canterbury to say",
+    "summary": "Dame Sarah Mullally will use her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Ignore talk of a divided country, Archbishop of Canterbury to say",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UK records its mildest Christmas Day morning on record",
+    "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "UK records its mildest Christmas Day morning on record",
+      "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Finland says downed unmanned object likely Russian missile",
+    "summary": "A Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Finland says downed unmanned object likely Russian missile",
+      "link": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+    "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned aro",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Kyiv, Moscow trade blame over ceasefire violations",
+      "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry",
+    "summary": "A once mighty and respected empire continues to crumble... The Russo brothers have defended 'Avengers: Doomsday' against widespread criticism – but one recent comment has angered fans further.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry",
+      "link": "https://www.euronews.com/2026/12/25/avengers-doomsday-backlash-directors-defend-kids-movies-making-marvel-fans-angry"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+    "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UAE urges Emiratis to be vigilant abroad during peak holiday travel season",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "UAE urges Emiratis to be vigilant abroad during peak holiday travel season",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/25/uae-urges-emiratis-to-be-vigilant-abroad-during-peak-holiday-travel-season/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+    "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Zaporizhzhia: IAEA reports about 20 days of emergency diesel autonomy",
+    "summary": "",
+    "sources": [
+     {
+      "source": "energynews.pro",
+      "title": "Zaporizhzhia: IAEA reports about 20 days of emergency diesel autonomy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpRZ3hmQ0VoYTFDN3FCMExsbnNQTUJEczY3Vi1lLThYUkRSbEF5cFlkdXFqc1hQYmtoV3dSY3JlRl9ia05XY3g5djVxbTQ4NTM5S3NKTmxqUk9qRkZvYXJZVDNTR1ZQZWZPVHRtTDRucm9mbW5Hb0p5dS0wMWlJTkZwVVVrWVlhWXZaTXpCdUtCY1pNdWc?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Vistra, Amazon partner with nuclear tech developer to explore new Pa. plant",
+    "summary": "",
+    "sources": [
+     {
+      "source": "90.5 WESA",
+      "title": "Vistra, Amazon partner with nuclear tech developer to explore new Pa. plant",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnVZdjlRR1RaZVB6aE1jU2VIT21NVDRuclB5dEVTOU1lVlpNVFBJSWZ3bHIzSVJ2VWZQV1ZrczgtZWJ5dHNKaUtJUHRiVDE4ejE5OHJVNGQ2LWoteC1PRWlDdWI2TmIzWnhWWFNZNFlXckVJT0c1a3Z6T0xKMHAzYnFSZ2llSnlzblFkWC1JRURTNHM?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Indonesia advances Russian-backed floating nuclear plant for 2032",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Howl.link",
+      "title": "Indonesia advances Russian-backed floating nuclear plant for 2032",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPR2ROUHlyTWw2a1BsWGJWZkRTY2lOUU90d0t2aWhBZGJYdjZ1aHBrNk8wUHFjWDgzVHQw?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "'AI ushers in a new era that will bear its signature, but 2026 was marked by warnings'",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Le Monde.fr",
+      "title": "'AI ushers in a new era that will bear its signature, but 2026 was marked by warnings'",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzU2QjZaSV9GM1Q0bVF6NEVEeWJfSUNXN0taMzdjNk5EaEVZSFA4TWc4OXBDX25qblNzVThKMURJTm9nZDJFdmYyeTRPVGd4QVNzcUxtbGJFWDQwOEdTLTVTRHNKQ3lpcDJ6dW1qN0NkR0Z5SGJpMG5CWjRKWl9GcTJMMkl0SWJVWDVNclNKa0V3cU9VeVJDSzZNZkdLT3QycnZUbUo1bVYxZlVURnA0YWdrbzRydXNDQ1lrVF9IZ0Y5T25VMlhzUVpkY0kwSEZ0LUN5MmpzempVQlFnNmFsTFZvOWplRkU?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Invezz",
+      "title": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1kyNC1JNUJ0eXdBVXFfUHJLRVlCZy00ZF95MXJ0VXFlYk9xOTRHNjdUbnQ2dnZmLXlaaDQzdldoa1pwY05EQ1o3YlR3ZTJaWlFzRG5nNlczTHl4UmJNR2kyZGVRX1pwTjk2WXdfaG11VEJaWjFiVk9zako0ejB1ZkNrVm1NOEQwaGo4cTVwS0h3OW5xdGtiS1diY3RkX2c5ZVo0eVhBYXBOb3M5T2xFVFBqMjE?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Google DeepMind benchmark: top AI agents still fail nearly a third of everyday tasks",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Arageek",
+      "title": "Google DeepMind benchmark: top AI agents still fail nearly a third of everyday tasks",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcE1DV2xwd2dqYzVlTDdyS0RvRUJ3bDNtMmRhSW9GclNtUUJzczYwYlF3SUt5MUlKdmRqTmx0MHc5d3RiSFg4cm0ySU9vTHV4ZFVueXVPRWpMaTlKTE54eWc5ci1WSkJoLWV2M1ZjSHhQd0xoTDhmM3p2WWZpYlNjZS1PZDNzVG44eXhaenltMVlOOEFWQmZjdmxfMWQzLWN3bHk1bVVlcmNqTEdZbWlF?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "summary": "This holiday season, give the gift of repairability.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 268,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
