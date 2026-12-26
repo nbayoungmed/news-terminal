@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-26",
+ "dateLabel": "Saturday, 26 December 2026",
+ "generatedAt": "2026-12-26T11:01:43.446Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQDuksh2qvrmnLnDmrgv\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7430.93017578125,
+    "asOf": "2026-12-24",
+    "d1": 0.7114001711992785,
+    "w1": 3.2561219873995135,
+    "m1": 3.191743708498985,
+    "ytd": 8.552044054944854,
+    "spark": [
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.040000915527344,
+    "asOf": "2026-12-24",
+    "d1": 0.16378553473759083,
+    "w1": 2.0393072243677834,
+    "m1": 1.606060136588279,
+    "ytd": 7.773646454721776,
+    "spark": [
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25187.150390625,
+    "asOf": "2026-12-24",
+    "d1": 0.6320256502857471,
+    "w1": 3.1407250599289847,
+    "m1": 6.124713740740704,
+    "ytd": 8.369163469370623,
+    "spark": [
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50539.1484375,
+    "asOf": "2026-12-24",
+    "d1": 0.8635363422288199,
+    "w1": 3.1963207359804233,
+    "m1": 1.0405093032785317,
+    "ytd": 5.15124832963568,
+    "spark": [
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10938,
+    "asOf": "2026-12-24",
+    "d1": 0.28053989290886044,
+    "w1": 3.2247124148124007,
+    "m1": 4.901740596222998,
+    "ytd": 10.135525402089373,
+    "spark": [
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6257.18994140625,
+    "asOf": "2026-12-24",
+    "d1": 0.2513809405791877,
+    "w1": 3.40275385638417,
+    "m1": 6.153744072782855,
+    "ytd": 7.952936732493115,
+    "spark": [
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6257.1899
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9829.78,
+    "asOf": "2026-12-24",
+    "d1": -0.09066238425808361,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3646.699951171875,
+    "asOf": "2026-12-24",
+    "d1": 0.776539345528265,
+    "w1": -2.3536695813706836,
+    "m1": 2.3807532820427126,
+    "ytd": -15.99594874256136,
+    "spark": [
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.42399978637695,
+    "asOf": "2026-12-24",
+    "d1": 2.3226677727120832,
+    "w1": -2.0728471421293095,
+    "m1": 4.08243752052529,
+    "ytd": -39.51008332350659,
+    "spark": [
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.80000305175781,
+    "asOf": "2026-12-24",
+    "d1": 0.16547327452176996,
+    "w1": 1.2714692650968573,
+    "m1": -0.6564534618210163,
+    "ytd": 49.219400704462075,
+    "spark": [
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.93000030517578,
+    "asOf": "2026-12-24",
+    "d1": -0.4428596460783139,
+    "w1": -0.711571360389993,
+    "m1": -1.3650246251368503,
+    "ytd": 40.943927004416864,
+    "spark": [
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.454999923706055,
+    "asOf": "2026-12-24",
+    "d1": 0.8131611643569012,
+    "w1": 0.8038426827723048,
+    "m1": 1.724936684030504,
+    "ytd": -3.1083514596383184,
+    "spark": [
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.444000005722046,
+    "asOf": "2026-12-24",
+    "d1": -2.7942415351814778,
+    "w1": -4.518993671365084,
+    "m1": 3.6412895926952507,
+    "ytd": -6.5653851291105125,
+    "spark": [
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.275022268295288,
+    "asOf": "2026-12-24",
+    "d1": -0.3710308999287783,
+    "w1": -0.08033249562954416,
+    "m1": -2.7578777381691304,
+    "ytd": -5.323859991020708,
+    "spark": [
+     1.3112,
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.067463755607605,
+    "asOf": "2026-12-24",
+    "d1": -0.26472708706756726,
+    "w1": 0.02775900492066063,
+    "m1": -2.6238234188435894,
+    "ytd": -9.13108058041008,
+    "spark": [
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.0279998779296875,
+    "asOf": "2026-12-24",
+    "d1": 0,
+    "w1": 1.146644159109551,
+    "m1": 2.528549702253882,
+    "ytd": 20.778278859586063,
+    "spark": [
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "price": 239.55,
+      "d1": 6.409914712153521,
+      "shariah": true
+     },
+     {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "price": 129.87,
+      "d1": 5.791788856304985,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 36.61,
+      "d1": 3.9761431411530777,
+      "shariah": false
+     },
+     {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "price": 440.53,
+      "d1": 3.915740806265177,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 101.72,
+      "d1": 3.5528860836811513,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 220.35,
+      "d1": -2.667962365828876,
+      "shariah": true
+     },
+     {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "price": 267.35,
+      "d1": -2.5621400976747477,
+      "shariah": true
+     },
+     {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "price": 160.61,
+      "d1": -2.41220075343298,
+      "shariah": true
+     },
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 212.42,
+      "d1": -2.3401222932278993,
+      "shariah": true
+     },
+     {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "price": 107.11,
+      "d1": -1.8240146654445417,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3835,
+      "d1": 4.867377631938748
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 293.3,
+      "d1": 2.5524475524475565
+     },
+     {
+      "ticker": "SGRO",
+      "name": "Segro",
+      "price": 968.4,
+      "d1": 1.893939393939394
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3658,
+      "d1": 1.7807456872565388
+     },
+     {
+      "ticker": "AMC",
+      "name": "Airtel Mobile Commerce",
+      "price": 229,
+      "d1": 1.7777777777777777
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BATS",
+      "name": "British American Tobacco",
+      "price": 4520,
+      "d1": -0.9857612267250823
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 222.7,
+      "d1": -0.8900756564307966
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3236,
+      "d1": -0.857843137254902
+     },
+     {
+      "ticker": "CPG",
+      "name": "Compass Group",
+      "price": 36.5,
+      "d1": -0.7072905331882426
+     },
+     {
+      "ticker": "GAW",
+      "name": "Games Workshop",
+      "price": 14840,
+      "d1": -0.4694835680751174
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day",
+    "summary": "",
+    "sources": [
+     {
+      "source": "qz.com",
+      "title": "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzcxQVRkdWIzNk5wQk5rbTJnUEZFRE54bURBbnp4ek9FVk9jMjVNM3dDUnJNUTZNZjFfVWVIRWpYV2FTV3JSbzN5c0x3RXVFang2RTh1MVVOdkp1ZGRqVkNVY2Y3M0VJellNZm90OW1rLWZpdlg3UHZyRldvVy1yRU9rdXlBbWlGNHA0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "META_TITLE_QUOTE",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "title": "META_TITLE_QUOTE",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Ahead of 2028, Vance navigates the VP trap",
+    "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "How one family went from auto shop owners to environmental campaigners",
+    "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "More than 12,000 assaults on school staff in five years",
+    "summary": "More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "More than 12,000 assaults on school staff in five years",
+      "link": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Heavy rain and strong winds to disrupt Boxing Day plans",
+    "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Dad and son rescued from beach mud on Christmas Day",
+    "summary": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Dad and son rescued from beach mud on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Congo: Ebola outbreak death toll tops 7,000",
+    "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Germany news: Avalanche warnings in place in Bavarian Alps",
+    "summary": "Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
+      "link": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Shots fired at German luxury spa: Man seriously injured – suspects at large",
+    "summary": "A Christmas visit to a popular spa in Bad Saarow, Brandenburg, ended in a major police operation after a young man from Berlin was shot several times and seriously injured. The suspects remain at large.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Shots fired at German luxury spa: Man seriously injured – suspects at large",
+      "link": "https://www.euronews.com/2026/12/26/shots-fired-at-german-luxury-spa-man-seriously-injured-suspects-on-the-run"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Why young green turtles are flocking to a man-made basin in Sharjah's Kalba",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Why young green turtles are flocking to a man-made basin in Sharjah's Kalba",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/26/why-young-green-turtles-are-flocking-to-a-man-made-basin-in-sharjahs-kalba/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Meet the man who announces new millionaires in the UAE every month",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Meet the man who announces new millionaires in the UAE every month",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/26/meet-the-man-who-announces-new-millionaires-in-the-uae-every-month/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+    "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "link": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Controversial nuclear power plant plans for Welsh valley face major hurdle",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Wales Online",
+      "title": "Controversial nuclear power plant plans for Welsh valley face major hurdle",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2tlRXppQjNKZF8xdlVMLUFtVkRWNlR6VTVYVU5iVE9McHE0Ym1NYWJCS0JPZndvTk5JNW9jc1FPVXJmNW9ka241YVFfMDlZUUFjNUtDdXdsQzI3dVVrVTluMXR5WEM3OTJaSTZ3cEhDWk9CdG91WnpuMXJVOXlUU1REemw5N251S3dyd0dSVDdkZFVHaV9YNjdR0gGfAUFVX3lxTFBBX3R1OU5PclQ4N0VDa3N2Qy1acm5Ya0dINWRLcHNLNF91eDR0UFdPaEZkYlBwZ0F4RzBHOW5VT2tPLVFWTGlydGhLMnUzOC1xQlVIN2F0dGJPdmx3TTNadGp4T2ViaS1kLXdNbFNkNFpiamtlbWVjTkNodVFXRW52VUI5cmFWM3F2WkhXWmFtbWNUdEpSWGVrOGtwakRCcw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Nigeria: go-ahead for first floating LNG plant worth $2.5 billion",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Africa News Agency",
+      "title": "Nigeria: go-ahead for first floating LNG plant worth $2.5 billion",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWC1tODdtZ1lCNFBDZ3RGVTZ5alFXbVkzd09BYVY3bFVuNWQ0TExVVHQ1cmhLTU9PMDlaQ0tLSkphYTJmY183Sm5aOC1PUUNVT1RhaWhlSXk5RGx3LUNjXzFhVkpoemdiOHJLSjZnd1FJRk5HZVU5NlVwRzVoNWFFZ1BqTE1fYWE1U2p4VmEtOEIyMGZTbnh0SUdDTQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "National Grid news",
+    "summary": "",
+    "sources": [
+     {
+      "source": "MLQ.ai",
+      "title": "National Grid news",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CeVdGT1hZdVhGRDBYdU9VOXFDRWNWeFUxNXRRaWx1WDNaZ3g2T19oRlY2NW5YU2lKX2ttaU5sSVZIdVI5c1Z6NTEyZnlRcVE?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Motley Fool",
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNalJGeXNHYXktcnJjaUdOT0t0VWNTUW93SjdRSVVhaWp0LVlmaUtQN1FIeXFqRkxuaXJHSVJueW5sSVpoVEcxX3UxdmxSUmVOYkc4cXh1SGVXRUJyVW9PR1kzdGJpVjNPMlYwRnhPS3JxRk03c1JuUlJxekEwWmVXRWZPXzlNdGxBWTZHSDBwQ0FyYmF1Z1d6UHhQQTBoSHp5ekVDcV8xT3RtbDJaUWRsOHlrVjRnRUR2U29VckY1bkRxUG5kTWlMZ1FRWTZjbUdRc3JsYVlnalB2bUpadkkwRFlnNE1PRjlkOTR2UTZ0bk8?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "10 defining moments for artificial intelligence in 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "LinkedIn",
+      "title": "10 defining moments for artificial intelligence in 2026",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkh2OHVSRlFKMEJBb1VwNXotMndVR0taVjhlZWdobzJsMWhHRTY4dWtRYXh5NnJ1SlBnczhfY1E1SXVOSTZObFBwbmhzUmx2bktJQ3ctMWs0T3FlVTZxdUpMYWpjMmdnN3pKRGFHbU9IQ21yRUgwTlhiM0swbzJTbFZjNnROUS0tVDlid0RQeERobFFCN0ZQbDUzUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Newswav",
+      "title": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist?",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajBfM3hPazdKUllQNHJRTWpSZVhCTG9PRnhob3VSTzJxcXlOTDNTTDk3X0xkbWtTSXgyYlBkajk1clJoZ2lIa25xa2pfOFhqNmNIN0tNVkNjQm14dFBsbHQ4SUZDMFFTV1U2WGZRMkpXbS1TbzU4QlBOWXhWUXljWFNwaktfbHhQRjRBT2ZVMWgtVGpyQU5mNGI5Q2dUQ3lzVFVFX2hrTTFyNTAzVWtDd0Q2aDZlNlU?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "German voice actors who fear being dubbed out of existence by AI",
+    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "A look back at the European unicorns of 2026",
+    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his fr",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 210,
+  "feeds": 45,
+  "feedsFailed": 10
+ }
+}
