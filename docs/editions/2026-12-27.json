@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-27",
+ "dateLabel": "Sunday, 27 December 2026",
+ "generatedAt": "2026-12-27T08:23:47.529Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRugBbFv4TsgQDi2YrFs\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7430.93017578125,
+    "asOf": "2026-12-24",
+    "d1": 0.7114001711992785,
+    "w1": 3.2561219873995135,
+    "m1": 3.191743708498985,
+    "ytd": 8.552044054944854,
+    "spark": [
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 55.040000915527344,
+    "asOf": "2026-12-24",
+    "d1": 0.16378553473759083,
+    "w1": 2.0393072243677834,
+    "m1": 1.606060136588279,
+    "ytd": 7.773646454721776,
+    "spark": [
+     54.17,
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25187.150390625,
+    "asOf": "2026-12-24",
+    "d1": 0.6320256502857471,
+    "w1": 3.1407250599289847,
+    "m1": 6.124713740740704,
+    "ytd": 8.369163469370623,
+    "spark": [
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50539.1484375,
+    "asOf": "2026-12-24",
+    "d1": 0.8635363422288199,
+    "w1": 3.1963207359804233,
+    "m1": 1.0405093032785317,
+    "ytd": 5.15124832963568,
+    "spark": [
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10938,
+    "asOf": "2026-12-24",
+    "d1": 0.28053989290886044,
+    "w1": 3.2247124148124007,
+    "m1": 4.901740596222998,
+    "ytd": 10.135525402089373,
+    "spark": [
+     10426.9004,
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6257.18994140625,
+    "asOf": "2026-12-24",
+    "d1": 0.2513809405791877,
+    "w1": 3.40275385638417,
+    "m1": 6.153744072782855,
+    "ytd": 7.952936732493115,
+    "spark": [
+     5894.46,
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6257.1899
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9812.56,
+    "asOf": "2026-12-27",
+    "d1": -0.17518194710360926,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3651.5,
+    "asOf": "2026-12-24",
+    "d1": 0.9091886767222249,
+    "w1": -2.22514045636109,
+    "m1": 2.5155141950309337,
+    "ytd": -15.885376566842204,
+    "spark": [
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3651.5
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.810001373291016,
+    "asOf": "2026-12-24",
+    "d1": 3.2536670263522436,
+    "w1": -1.1818411880595974,
+    "m1": 5.029448322314605,
+    "ytd": -38.9597060854574,
+    "spark": [
+     40.76,
+     40.052,
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.81
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 87.94000244140625,
+    "asOf": "2026-12-24",
+    "d1": -2.989519072097314,
+    "w1": -1.9183595253744155,
+    "m1": -3.785556922001796,
+    "ytd": 44.519317414290924,
+    "spark": [
+     91.4,
+     94.61,
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     87.94
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.62999725341797,
+    "asOf": "2026-12-24",
+    "d1": -0.8119124796113841,
+    "w1": -1.0796280944045586,
+    "m1": -1.7306590439053273,
+    "ytd": 40.42145563324907,
+    "spark": [
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.63
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.512499809265137,
+    "asOf": "2026-12-24",
+    "d1": 1.8758092506765034,
+    "w1": 1.8663925451446672,
+    "m1": 2.797195584056807,
+    "ytd": -2.0870391258855157,
+    "spark": [
+     5.3625,
+     5.3325,
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.5125
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 3.125999927520752,
+    "asOf": "2026-12-24",
+    "d1": -11.769688324400542,
+    "w1": -13.335186304581542,
+    "m1": -5.928378856956886,
+    "ytd": -15.192625194814688,
+    "spark": [
+     3.323,
+     3.269,
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.126
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2796396017074585,
+    "asOf": "2026-12-27",
+    "d1": 0.3621374721826475,
+    "w1": 0.0319822181848917,
+    "m1": -2.4146796230185243,
+    "ytd": -4.981002210832085,
+    "spark": [
+     1.3113,
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2796
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.067463755607605,
+    "asOf": "2026-12-24",
+    "d1": -0.26472708706756726,
+    "w1": 0.02775900492066063,
+    "m1": -2.6238234188435894,
+    "ytd": -9.13108058041008,
+    "spark": [
+     1.0962,
+     1.097,
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.0279998779296875,
+    "asOf": "2026-12-24",
+    "d1": 0,
+    "w1": 1.146644159109551,
+    "m1": 2.528549702253882,
+    "ytd": 20.778278859586063,
+    "spark": [
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "price": 239.55,
+      "d1": 6.409914712153521,
+      "shariah": true
+     },
+     {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "price": 129.87,
+      "d1": 5.791788856304985,
+      "shariah": true
+     },
+     {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "price": 36.61,
+      "d1": 3.9761431411530777,
+      "shariah": false
+     },
+     {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "price": 440.53,
+      "d1": 3.915740806265177,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 101.72,
+      "d1": 3.5528860836811513,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 220.35,
+      "d1": -2.667962365828876,
+      "shariah": true
+     },
+     {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "price": 267.35,
+      "d1": -2.5621400976747477,
+      "shariah": true
+     },
+     {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "price": 160.61,
+      "d1": -2.41220075343298,
+      "shariah": true
+     },
+     {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "price": 212.42,
+      "d1": -2.3401222932278993,
+      "shariah": true
+     },
+     {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "price": 107.11,
+      "d1": -1.8240146654445417,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3835,
+      "d1": 4.867377631938748
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 293.3,
+      "d1": 2.5524475524475565
+     },
+     {
+      "ticker": "SGRO",
+      "name": "Segro",
+      "price": 968.4,
+      "d1": 1.893939393939394
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3658,
+      "d1": 1.7807456872565388
+     },
+     {
+      "ticker": "AMC",
+      "name": "Airtel Mobile Commerce",
+      "price": 229,
+      "d1": 1.7777777777777777
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "BATS",
+      "name": "British American Tobacco",
+      "price": 4520,
+      "d1": -0.9857612267250823
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 222.7,
+      "d1": -0.8900756564307966
+     },
+     {
+      "ticker": "EXPN",
+      "name": "Experian",
+      "price": 3236,
+      "d1": -0.857843137254902
+     },
+     {
+      "ticker": "CPG",
+      "name": "Compass Group",
+      "price": 36.5,
+      "d1": -0.7072905331882426
+     },
+     {
+      "ticker": "GAW",
+      "name": "Games Workshop",
+      "price": 14840,
+      "d1": -0.4694835680751174
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+    "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+      "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "2 cheap dividend stocks with 5%+ yields to consider buying for 2027",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Yahoo Finance UK",
+      "title": "2 cheap dividend stocks with 5%+ yields to consider buying for 2027",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jOUVUTkxiSWVCZ19ydjFTTExLV0RMc3lxSFBXQ1NsYk5mVGlKTlU3TldaMG9ma1pYa2dUWUI4V2VfX1FKYlBkOUU1STNzNHpSaDl6Smhqc1hVdFAxWmRjVTlGOVdOTWtWaGhUS2ttLS1sSlBYNHByemtTZE4zd3M?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "The woman who went from bankruptcy to helping others with money woes",
+    "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "The woman who went from bankruptcy to helping others with money woes",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Rare The Hobbit book found in Oxfam sells for £5,200",
+    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "England faces more water restrictions this summer unless heavy rain falls",
+    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Heavy rain and strong winds sweep in on Boxing Day",
+    "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Heavy rain and strong winds sweep in on Boxing Day",
+      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+    "summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+      "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+    "summary": "Landscapes engulfed in flames, a looming global debt crisis, political intrigue and a centuries-old treasure shrouded in a deadly curse: if the latest interpretations of Nostradamus’ prophecies are anything to go by, 202",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+      "link": "https://www.euronews.com/2026/12/27/nostradamus-prophecies-for-2027-fire-financial-crash-and-political-turmoil"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+    "summary": "Before you freeze your fat: what does the US Food and Drug Administration say about 'CoolSculpting'?",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+      "link": "https://www.euronews.com/2026/12/27/fat-freezing-coolsculpting-can-cause-rare-complications-that-may-require-surgery"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Accor Reinforces Confidence in Saudi Arabia’s Hospitality Growth Through Strategic Expansion",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Breaking Travel News",
+      "title": "Accor Reinforces Confidence in Saudi Arabia’s Hospitality Growth Through Strategic Expansion",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVBZWkZGQXU4TEVXa29naGhhLWZVNmxRTjFpc1lNVk1kaWFLTFluME9BdmE5b0NGUUUxdGZ4Z2lPMU5aeWlWdzNmMkF5ZGU3TW1zcEgwZmhYTFZxR2hSU2pTb0ZkT0pkMjZmaHdWQWxVQUFQa2pzdXQtNXQ2NXRid3BQdkxERmV4c2dLczJJdldLclBaSm1iQjNTdFZ1ZUhjdENJalFoMHdQcWZPd1RENlZxeExqYU4tdG9mRjlONEttUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Middle East latest: Tanker struck by unknown projectile off Saudi Arabia",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Middle East latest: Tanker struck by unknown projectile off Saudi Arabia",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Saudi-Led Coalition Downs Two Houthi Drones In The West",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Kurdistan24",
+      "title": "Saudi-Led Coalition Downs Two Houthi Drones In The West",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1k1X25wd0Vpa2V4RlFJSTlzUWVNQkd2eUl2dDN0cFFGckl0QThvMUZWcE4zTGRtMlVNdjZVM3AxWG9ZZ2VIcXY0M3U2eTBnWnZ0RFpzdXRJT2JaaGs0WVZBVThOUTFRazJIUGFfZmk1c3FvNnJQQ051YmthQ1RNNDNNWXRaUnBqOTFQTGdFc3kzNmhWbmRNMHlBQ1I5SW5s?oc=5"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Rooppur nuclear power plant’s first unit in Pabna receives licence for trial operation",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Business Standard",
+      "title": "Rooppur nuclear power plant’s first unit in Pabna receives licence for trial operation",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUk05di02NEVaek8xNmo0QVRmTDItNG43UVZZbE1DWU0tdmRtczlTRFVGUDNubFowLUpXR184SFMyYmF5aWxsTThuSUJXcjVzYVB1XzhKaWR2Tk1uUmhYTFN6YlpnaW9HdTB0T21HZm13TTlFS2tlOHdPQ2xlWVQtbnYtbXhQQkI4X0xXMmpyMVpCdVpfeDJqeWZ6ejh3Rko4WEx6Q2JMeklyRi0ybjR6RmJOc2dsVHNl?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "ROK to start building nuclear-powered submine: president",
+    "summary": "",
+    "sources": [
+     {
+      "source": "巴士的報",
+      "title": "ROK to start building nuclear-powered submine: president",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU9GYWRWS3AxN0VzaVpwS1U5Q3lqWW9TRWE4UlFwRFpxR3dqX1p5M1VtdGtJQjBNZU1NdlJFR0xVUVFSNzJhVzBONE1rNllGV3AtZjR1VzA5OXdtU2dKUHR2dUNVSjNzeUFiVm1LSHM1eDExVzkySUwtVHFpNHdjaVdHUEZ3RFVFRmdVdGVVbmxFaVhFRmo4RTdZNEMzWU4ydHBEYzB3QzljbE0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Interconnector to be switched off for up to eight hours on Monday as works on second link progress",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Malta Independent Online",
+      "title": "Interconnector to be switched off for up to eight hours on Monday as works on second link progress",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbzlTVjF1eTFjVDZuQjkzSjFVVV82RGFoVV8weWxwRVRiT2drNEZsSlNyMnBXUnZfY0JieHFUNUEyM19mc3J6U2ZFaFNwc2YxYXBZemZ0enpiZTdtMTZJRjVDNHJPOWdtT3lvNkVZYkUtRFZ2d0xid3dZQnlia1QzdUlISnQ3Z3BXMXUxTjl4SDdqVS1iVXRIbVI4em84OU5mWE9XMkpvcldZRDlER0VFaUFWaVI3UHFicmpQTlRyNlUzMWtQZTNrc0czcW11a2w0bUVxdTZCUHNlTXNqdk1nZDhSVXBHWjlrcVpaSkx0bnVOTmUzbTdkS3AwWjh5Z1FY?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
+    "summary": "",
+    "sources": [
+     {
+      "source": "FinanceFeeds",
+      "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9kcGpZeXl0djBqS1I2RFVvdUVDNTcyRDJpZDY2Wm9IQU93TGlzcVFVS3lwM01WMXNOR3dlTGFCTEhJZVRtMkMzVWlmMXk4ME5qVk9DNFJvU3NoVU9KQWZYWENZSWJzTEw4enNOTGtoN3lRSF80dXptQXBLZ3B4ZWNkVURCVjExY2R4Qnd2dXoyd3lkT3N3Y296ZzhrZnlub0kyaE5ncGpLVjA1TDF0SVJDeEExcUpyM1E?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nasdaq",
+      "title": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlZOWDJtcUxOWi1qNGV5V1lBQjZrclppcEZaZjVXN2dYYzlzTi1VZnBaUGx0WkdlZ0VqRm15RFJGRV93SGpoSVhIcUJZRGl5SHdjcFdtaEVtTVBlMVdLVXNHbDdOUHJOZHJOZmZmRmZzSmJBaHAteE5LYkNkZHJKa19venU2RlNOSWVjN3R3OHJ2dFd6TkFvOGhQUTZ5Ql9saWZuNE5hdnJ1QVVHbTZxTzI1X09haTM5QmRqSkxzUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "AI-powered hackers breach over 50 Chinese payment firms",
+    "summary": "",
+    "sources": [
+     {
+      "source": "China Labour Bulletin",
+      "title": "AI-powered hackers breach over 50 Chinese payment firms",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "It’s a tough time for influencers",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "It’s a tough time for influencers",
+      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 238,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
