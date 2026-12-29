@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-29",
+ "dateLabel": "Tuesday, 29 December 2026",
+ "generatedAt": "2026-12-29T12:41:39.401Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiW2xYVNZATYn9RGeo8Qt\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7418.97021484375,
+    "asOf": "2026-12-28",
+    "d1": -0.16094836924292039,
+    "w1": 1.6112151547730091,
+    "m1": 3.2882872196027106,
+    "ytd": 8.377331310258564,
+    "spark": [
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302,
+     7418.9702
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.95000076293945,
+    "asOf": "2026-12-28",
+    "d1": -0.16351771637144116,
+    "w1": 0.4570383848502264,
+    "m1": 2.1565343514936752,
+    "ytd": 7.597417449188786,
+    "spark": [
+     53.79,
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04,
+     54.95
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 25090.630859375,
+    "asOf": "2026-12-28",
+    "d1": -0.38320941334405934,
+    "w1": 0.8134430658128059,
+    "m1": 6.380237381303138,
+    "ytd": 7.953882633793782,
+    "spark": [
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504,
+     25090.6309
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50481.921875,
+    "asOf": "2026-12-28",
+    "d1": -0.11323214630489883,
+    "w1": 1.8301558453735907,
+    "m1": 0.5957654161511377,
+    "ytd": 5.03218331428564,
+    "spark": [
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484,
+     50481.9219
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10940.8095703125,
+    "asOf": "2026-12-29",
+    "d1": 0.025686325767964893,
+    "w1": 2.396018365385626,
+    "m1": 3.124709186543388,
+    "ytd": 10.163815171930413,
+    "spark": [
+     10609.2998,
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938,
+     10940.8096
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6292.89013671875,
+    "asOf": "2026-12-29",
+    "d1": 0.035767425112535826,
+    "w1": 2.815092946388056,
+    "m1": 4.624470741963022,
+    "ytd": 8.568858729747017,
+    "spark": [
+     6014.7402,
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6290.6401,
+     6292.8901
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9748.17,
+    "asOf": "2026-12-29",
+    "d1": -0.010257283440539042,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3603.300048828125,
+    "asOf": "2026-12-29",
+    "d1": 0.005549420400645115,
+    "w1": -0.8966103135735584,
+    "m1": -0.9973636623292959,
+    "ytd": -16.995693078500114,
+    "spark": [
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7,
+     3603.1001,
+     3603.3
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.689998626708984,
+    "asOf": "2026-12-29",
+    "d1": 2.7362577539252744,
+    "w1": 1.8246855183534483,
+    "m1": -1.1050135339701326,
+    "ytd": -39.13081103025867,
+    "spark": [
+     43.167,
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424,
+     41.553,
+     42.69
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 88.0199966430664,
+    "asOf": "2026-12-29",
+    "d1": -2.3627341616861206,
+    "w1": -2.8584085088167037,
+    "m1": -7.774523898294354,
+    "ytd": 44.65077871859018,
+    "spark": [
+     95.44,
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8,
+     90.15,
+     88.02
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 79.91999816894531,
+    "asOf": "2026-12-29",
+    "d1": 0.03755010580305753,
+    "w1": -2.465223593208219,
+    "m1": -3.8035671551083055,
+    "ytd": 39.18495422761745,
+    "spark": [
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93,
+     79.89,
+     79.92
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.489500045776367,
+    "asOf": "2026-12-29",
+    "d1": 1.7516230803326989,
+    "w1": 1.3570930189048858,
+    "m1": -0.49846205544897715,
+    "ytd": -2.4955606715560967,
+    "spark": [
+     5.517,
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455,
+     5.395,
+     5.4895
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 2.759999990463257,
+    "asOf": "2026-12-29",
+    "d1": -7.59959822438421,
+    "w1": -21.12032199794629,
+    "m1": -20.939557713380704,
+    "ytd": -25.122086026672996,
+    "spark": [
+     3.491,
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444,
+     2.987,
+     2.76
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2786415815353394,
+    "asOf": "2026-12-29",
+    "d1": 0.003831949169893522,
+    "w1": 0.023014755834235942,
+    "m1": -2.4486021376679554,
+    "ytd": -5.055109698910446,
+    "spark": [
+     1.3107,
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2786,
+     1.2786
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.067008137702942,
+    "asOf": "2026-12-29",
+    "d1": -0.26461756310490403,
+    "w1": -0.09816387239120719,
+    "m1": -2.7528739940613356,
+    "ytd": -9.16986551005988,
+    "spark": [
+     1.0972,
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675,
+     1.0698,
+     1.067
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.035999774932861,
+    "asOf": "2026-12-28",
+    "d1": 0.15910694505561201,
+    "w1": 1.1448018142604857,
+    "m1": 3.8778820837193453,
+    "ytd": 20.970445489370302,
+    "spark": [
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028,
+     5.036
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "DLTR",
+      "name": "Dollar Tree",
+      "price": 153.58,
+      "d1": 4.256330188038836,
+      "shariah": false
+     },
+     {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "price": 185.93,
+      "d1": 3.84250209438704,
+      "shariah": true
+     },
+     {
+      "ticker": "DG",
+      "name": "Dollar General",
+      "price": 144.42,
+      "d1": 3.519460970539744,
+      "shariah": false
+     },
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 228.06,
+      "d1": 3.4989788972089895,
+      "shariah": true
+     },
+     {
+      "ticker": "HSY",
+      "name": "Hershey Company (The)",
+      "price": 180.25,
+      "d1": 3.1532562664530106,
+      "shariah": true
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "price": 234.82,
+      "d1": -6.394004624093127,
+      "shariah": false
+     },
+     {
+      "ticker": "EXE",
+      "name": "Expand Energy",
+      "price": 82.36,
+      "d1": -4.388205247271884,
+      "shariah": false
+     },
+     {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "price": 73.83,
+      "d1": -3.6664926931106496,
+      "shariah": false
+     },
+     {
+      "ticker": "EQT",
+      "name": "EQT Corporation",
+      "price": 46.99,
+      "d1": -3.6102564102564063,
+      "shariah": false
+     },
+     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 98.08,
+      "d1": -3.5784506488399535,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 249.6,
+      "d1": 2.631578947368424
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 571.672,
+      "d1": 1.775324906533733
+     },
+     {
+      "ticker": "CCC",
+      "name": "Computacenter",
+      "price": 5210,
+      "d1": 1.6585365853658538
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 297.82,
+      "d1": 1.541084214115234
+     },
+     {
+      "ticker": "INVP",
+      "name": "Investec",
+      "price": 572,
+      "d1": 1.0600706713780919
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "MKS",
+      "name": "Marks & Spencer",
+      "price": 421,
+      "d1": -1.9105312208760459
+     },
+     {
+      "ticker": "IAG",
+      "name": "International Airlines Group",
+      "price": 456.1,
+      "d1": -1.8506563374219853
+     },
+     {
+      "ticker": "EDV",
+      "name": "Endeavour Mining",
+      "price": 3594,
+      "d1": -1.7495899398578456
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 219.7,
+      "d1": -1.3471037269869781
+     },
+     {
+      "ticker": "PSON",
+      "name": "Pearson plc",
+      "price": 1320.5,
+      "d1": -1.2710280373831775
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Treasury yields rise as investors await Fed Minutes",
+    "summary": "",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "How weak U.S. Treasury auctions are leading global bond markets lower",
+    "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+    "summary": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+      "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+    "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+    "summary": "NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.",
+    "sources": [
+     {
+      "source": "NPR Politics",
+      "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Discounter retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Man in court charged with Christmas Day murder",
+    "summary": "Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Man in court charged with Christmas Day murder",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Hasina's failed return poses a dilemma for India",
+    "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Hasina's failed return poses a dilemma for India",
+      "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Turkey : Building collapses onto highway",
+    "summary": "🇹🇷 A controlled demolition went wrong in #Istanbul on December 28, 2026, when an 11-storey #building collapsed onto a #highway instead of falling to the side as planned. 🚧 No injuries were reported, but several nearby",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Turkey : Building collapses onto highway",
+      "link": "https://www.france24.com/en/turkey-building-collapses-onto-highway"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Fact check: Old videos falsely linked to US attack on Cuba",
+    "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Saudi Stocks Edge Lower As US-Iran Talks Stall",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Finimize",
+      "title": "Saudi Stocks Edge Lower As US-Iran Talks Stall",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1FRb3AxVkhpQnFBV00tUHB4eHZWczladU9KZ1o1WXY0S0VqeTZGdmxIVG5LOWY3Ny1vNTY0UUVjbjFjaWRLRjJmb1RRQV9LZjB6VnNzeWFTNW1za2RZNHJrMHFZcGh0U181R01qMTZVV2dCeENZZTRENHNzNGZodw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Top 43 concerts and events coming to the UAE, from Kanye West to Janet Jackson and Phantom of the Opera",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Top 43 concerts and events coming to the UAE, from Kanye West to Janet Jackson and Phantom of the Opera",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/29/concerts-events-uae-abu-dhabi-dubai/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Up to EUR 300 Million: Cadeler Secures Major Offshore Wind Contract and Expands Foundation Business - www.renewable-energy-industry.com",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Google News (UK grid)",
+      "title": "Up to EUR 300 Million: Cadeler Secures Major Offshore Wind Contract and Expands Foundation Business - www.renewable-energy-industry.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQTctanM0M1lOa2xjYy1pUU1CSFR0bW5uQjVVdEF5alpIbnVFUlVTZG5SS3dwM3Aya2YzaURfbUtSNjY3ZmR2NENydVJrb2VjYVBUWGd5NWxPOGt4dnBsc0dCQjlyb0dlbHF3UVFKMmhLSERfQjY0YV9ldW5OT1IwS0hnWmdFWFFNeUNDWGIxd3ZGbVp6eDd0bkJORzF0Skl0MER2YUJvY2lvcXExSUNqc3FQOHFfcnlyeEZNZWc0TEVtaGFDVnE3T0EwMkZPY0ZTVFRremR1TU9YaEN1dEszdVZhanRpVE5zcnhZSnB5T0lWRVRoNWRR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+    "summary": "Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export. One Afr",
+    "sources": [
+     {
+      "source": "OilPrice",
+      "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Russia Ready To Build Nuclear Power Plant In Kyrgyzstan",
+    "summary": "",
+    "sources": [
+     {
+      "source": "russia's pivot to asia",
+      "title": "Russia Ready To Build Nuclear Power Plant In Kyrgyzstan",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmFEY0IyXzhySC1VQm1aejRyS1E4TjYwZVdEdmVtdWhOeHh1MU9GTjcxODN6WjZISzAwMTMxUXh1bHdBOEZpZUlRX1RQZXFGbDdFUFhqaW8zXzFDb19nOXY0VTJUSlBMTXE1VjVZMDhqSkQ2ZW4xcTcycHBRT3dPWFZCbXdDUi1WamhSYlFfWkU?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic backpedals frantically amid “spyware” outcry",
+    "summary": "",
+    "sources": [
+     {
+      "source": "www.thestack.technology",
+      "title": "Anthropic backpedals frantically amid “spyware” outcry",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rQ0JVM3pzT2tOc3JYV0pRX3ktMC1JRWZyZ0hibWZmbkU0LUY5SHI5ZkJPczNackpRUi13VmwxamR4dzF5TDJMenlHdDBsMDBFYkVCcjd0ZU0yUHFTUy1iVHJuM09heHBoSVBiMUNzVnd3ZFpzb3ppNWZKX0h2RDJUY0RuOW9waUhGV2FR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Next Web",
+      "title": "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0ttRENvZFBDcTExbWRXY1VkVkxrNGQzTTlGbE9XUmI4LTg3eU54amZ3Yi1aOEtCQmN4Q0pTeDM1elktQUZEQlE0NWdyRnlsZTEyT0lHcW9nOE5XWXBqenRpSUxKamZPbFFQTEd2bGl6MndZUENWWlV6OENYN3J5UWtQaw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
+    "summary": "",
+    "sources": [
+     {
+      "source": "CyberSecurityNews",
+      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Film Technica: Our top picks for the best films of 2026",
+    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The movies we couldn’t stop talking about in 2026",
+    "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the s",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 281,
+  "feeds": 45,
+  "feedsFailed": 9
+ }
+}
