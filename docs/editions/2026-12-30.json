@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-30",
+ "dateLabel": "Wednesday, 30 December 2026",
+ "generatedAt": "2026-12-30T11:57:04.380Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiXsNLJus7ZprViNVRPAq\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7393.39990234375,
+    "asOf": "2026-12-29",
+    "d1": -0.344661209837982,
+    "w1": 0.6019700911828254,
+    "m1": 1.3142829231475397,
+    "ytd": 8.003796688974509,
+    "spark": [
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302,
+     7418.9702,
+     7393.3999
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.68000030517578,
+    "asOf": "2026-12-29",
+    "d1": -0.4913566042127725,
+    "w1": -0.5456515815902903,
+    "m1": 0.09152340487455875,
+    "ytd": 7.06873043258981,
+    "spark": [
+     54.63,
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04,
+     54.95,
+     54.68
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24936.330078125,
+    "asOf": "2026-12-29",
+    "d1": -0.6149737011986935,
+    "w1": -0.323573230283725,
+    "m1": 3.343749676226196,
+    "ytd": 7.289994646173048,
+    "spark": [
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504,
+     25090.6309,
+     24936.3301
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 50455.94140625,
+    "asOf": "2026-12-29",
+    "d1": -0.05146489631343893,
+    "w1": 1.3175010957931896,
+    "m1": -0.6282626649387597,
+    "ytd": 4.978128610047202,
+    "spark": [
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484,
+     50481.9219,
+     50455.9414
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10962.3798828125,
+    "asOf": "2026-12-30",
+    "d1": 0.15421755801470924,
+    "w1": 1.9424362562189057,
+    "m1": 2.4636415573410098,
+    "ytd": 10.381008232844177,
+    "spark": [
+     10698.7998,
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938,
+     10945.5,
+     10962.3799
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6311.580078125,
+    "asOf": "2026-12-30",
+    "d1": 0.2334520522239049,
+    "w1": 2.456394993996613,
+    "m1": 3.6520376351509882,
+    "ytd": 8.891309235654061,
+    "spark": [
+     6089.2002,
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6290.6401,
+     6296.8799,
+     6311.5801
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9734.01,
+    "asOf": "2026-12-30",
+    "d1": -0.14525803304620102,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3551,
+    "asOf": "2026-12-30",
+    "d1": -0.370348222678556,
+    "w1": -1.5607254197336524,
+    "m1": -3.1316505892028683,
+    "ytd": -18.200457945736456,
+    "spark": [
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7,
+     3603.1001,
+     3564.2,
+     3551
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 41.03499984741211,
+    "asOf": "2026-12-30",
+    "d1": -0.23825049020339767,
+    "w1": 0.14153953569558386,
+    "m1": -4.387435230673729,
+    "ytd": -41.490577642635316,
+    "spark": [
+     42.918,
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424,
+     41.553,
+     41.133,
+     41.035
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 85.19000244140625,
+    "asOf": "2026-12-30",
+    "d1": -4.677184935339667,
+    "w1": -9.275824220377862,
+    "m1": -10.945014446879286,
+    "ytd": 40.00000752282142,
+    "spark": [
+     95.66,
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8,
+     90.15,
+     89.37,
+     85.19
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 76.83000183105469,
+    "asOf": "2026-12-30",
+    "d1": -2.6605833852801695,
+    "w1": -8.904428305579607,
+    "m1": -6.759708242329195,
+    "ytd": 33.803560224784135,
+    "spark": [
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93,
+     79.89,
+     78.93,
+     76.83
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.504000186920166,
+    "asOf": "2026-12-30",
+    "d1": 2.342886006921321,
+    "w1": 2.1434530707656934,
+    "m1": 0.768954495661323,
+    "ytd": -2.2380093243259953,
+    "spark": [
+     5.462,
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455,
+     5.395,
+     5.378,
+     5.504
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 2.747999906539917,
+    "asOf": "2026-12-30",
+    "d1": -10.77922160357244,
+    "w1": -23.218778723976303,
+    "m1": -18.770322488799682,
+    "ytd": -25.4476444523213,
+    "spark": [
+     3.383,
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444,
+     2.987,
+     3.08,
+     2.748
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2705672979354858,
+    "asOf": "2026-12-30",
+    "d1": -0.5654033773627433,
+    "w1": -0.5667948434963335,
+    "m1": -2.9841878920508735,
+    "ytd": -5.6546615840661465,
+    "spark": [
+     1.3096,
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2786,
+     1.2778,
+     1.2706
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.060895323753357,
+    "asOf": "2026-12-30",
+    "d1": -0.6259399959198217,
+    "w1": -0.9123765960661497,
+    "m1": -2.9662695881561616,
+    "ytd": -9.690224908956386,
+    "spark": [
+     1.0933,
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675,
+     1.0698,
+     1.0676,
+     1.0609
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.064000129699707,
+    "asOf": "2026-12-29",
+    "d1": 0.5560038923397093,
+    "w1": 1.0778422824528122,
+    "m1": 2.5931981921147593,
+    "ytd": 21.643045874871884,
+    "spark": [
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028,
+     5.036,
+     5.064
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "price": 251,
+      "d1": 6.890384124009883,
+      "shariah": false
+     },
+     {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 242.5,
+      "d1": 4.991990301770794,
+      "shariah": true
+     },
+     {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "price": 122,
+      "d1": 4.015687611902117,
+      "shariah": false
+     },
+     {
+      "ticker": "VLO",
+      "name": "Valero Energy",
+      "price": 377.71,
+      "d1": 3.1797197257355116,
+      "shariah": false
+     },
+     {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "price": 261.85,
+      "d1": 3.1067884706253013,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "price": 712.35,
+      "d1": -4.543992710315435,
+      "shariah": true
+     },
+     {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "price": 107.67,
+      "d1": -3.9346895074946437,
+      "shariah": true
+     },
+     {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "price": 220.31,
+      "d1": -3.3982285363500835,
+      "shariah": true
+     },
+     {
+      "ticker": "UBER",
+      "name": "Uber",
+      "price": 58.86,
+      "d1": -3.286230693394676,
+      "shariah": true
+     },
+     {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
+      "price": 139.4,
+      "d1": -3.100236340886979,
+      "shariah": true
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "RKT",
+      "name": "Reckitt",
+      "price": 5202,
+      "d1": 2.200392927308448
+     },
+     {
+      "ticker": "INVP",
+      "name": "Investec",
+      "price": 572.81,
+      "d1": 1.1138570167696284
+     },
+     {
+      "ticker": "VOD",
+      "name": "Vodafone Group",
+      "price": 126.95,
+      "d1": 0.7939658594680429
+     },
+     {
+      "ticker": "BTRW",
+      "name": "Barratt Redrow",
+      "price": 300.1,
+      "d1": 0.7723304231027573
+     },
+     {
+      "ticker": "IMB",
+      "name": "Imperial Brands",
+      "price": 3814,
+      "d1": 0.7661822985468956
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "AMC",
+      "name": "Airtel Mobile Commerce",
+      "price": 227,
+      "d1": -1.7316017316017316
+     },
+     {
+      "ticker": "BAB",
+      "name": "Babcock International",
+      "price": 1239.675,
+      "d1": -0.9052757793765024
+     },
+     {
+      "ticker": "RR",
+      "name": "Rolls-Royce Holdings",
+      "price": 1489.6,
+      "d1": -0.8387698042870546
+     },
+     {
+      "ticker": "INF",
+      "name": "Informa",
+      "price": 917.2,
+      "d1": -0.6929406669553895
+     },
+     {
+      "ticker": "FRES",
+      "name": "Fresnillo plc",
+      "price": 2270.886,
+      "d1": -0.6611548556430461
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+    "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+      "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Which stock markets did best in 2026?",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Economist",
+      "title": "Which stock markets did best in 2026?",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlBqdmJtcDhrUVdRZHdCa1JYY1dHcm1vVldlY0MtdmI5cUxkQ1MzMzNoV2ZCUlF5NGk1MnFmY2NBbjRtM3VRbTZrNUhlbHdZTXcxUzRZZlRoclVuazg4dlZtREtfUEpaX3hDMDYyTS00a18zbDNmMExyN2NaSEYtTUFKQkVDaUg1aG1RWFNoSEVPaGZRYUd4SThKSQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "What reasons are US leaders giving for Cuba strike?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "What reasons are US leaders giving for Cuba strike?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Five moments that defined the U.S.-Cuba relationship",
+    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Stolen Christmas presents returned to family",
+    "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Stolen Christmas presents returned to family",
+      "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
+    "summary": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Man charged with murder of woman in Dulwich",
+    "summary": "Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Man charged with murder of woman in Dulwich",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Germany news: Most expect far-right AfD support to grow",
+    "summary": "Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks. Follow DW for the latest.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Germany news: Most expect far-right AfD support to grow",
+      "link": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+    "summary": "Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.",
+    "sources": [
+     {
+      "source": "DW",
+      "title": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+      "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "EGA restores Al Taweelah to full production below budget",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "EGA restores Al Taweelah to full production below budget",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/30/ega-restores-al-taweelah-complex-to-full-production-below-budget/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "What Dubai's rental index tells us about Abu Dhabi's new rent rules",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "What Dubai's rental index tells us about Abu Dhabi's new rent rules",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/30/what-dubais-rental-index-tells-us-about-abu-dhabis-new-rent-rules/"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "UAE pledges Dh20 million to boost Gaza aid efforts",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "UAE pledges Dh20 million to boost Gaza aid efforts",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/30/uae-pledges-dh20-million-to-boost-gaza-aid-efforts/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Ukraine's Nuclear Power Plants Scale Back Generation Following Massive Russian Attack",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Menafn",
+      "title": "Ukraine's Nuclear Power Plants Scale Back Generation Following Massive Russian Attack",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnVZSHlzdkhyR0hqb1VrRDc1QmJjeTZRU0xrczk1U1VHUXBwbTBvclg1LU5nWmFCTGhEV2R2MHNVTkpiQUlhYzN6U2NHeUFhOG82c3dZSlVFbjkzLXcxd2FWTmlaRUFlVzlLcUtqMnNRZGJyaFllMnBrRmQyUmFWLVVyVXB6R2pDVjZ4a0hSeS16aHZDY2hPWlNuN3IwQ2N1azh2RmV4QWNIR0RmbktjSUI0YlI?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Ofgem launches study into electricity generation profits and prices",
+    "summary": "",
+    "sources": [
+     {
+      "source": "theenergyst.com",
+      "title": "Ofgem launches study into electricity generation profits and prices",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkNkUXVKSWpwZERic01HbTR5WlRSVTZQaG5OdUN3VVRCMll5WmVZeVR4bW9BTkl4UGg0c0lkVjdYakplcnJ1SDlwUy1jYmZRUkhrMHZfeFg3cV9xU0Z5dUdRYzluVEdaY3Q2dzRNQVFQSjZCUC1xbE9LMGNQTXJCY1RHTjI1N2JlSTdyR1BxcnI5THEyRHkw?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Planning application submitted for Waterekke offshore wind farm",
+    "summary": "",
+    "sources": [
+     {
+      "source": "TGS 4C Offshore",
+      "title": "Planning application submitted for Waterekke offshore wind farm",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakFVbHExcUI0NFBOcVNWZzNBbWFCSXo2ckkzYTBsRUwzaFpVTlk5N0NqVkc3TGpZX2FQd0d3NEl3SUc5dXVIQmZRQzY5MENiY0Fyc1RCRWJ1VUp0ZVFkMEtUMzBWcWF6eUswVFhBd2F5Nnk4TU5Zd2RIRmYwYk9sN09fT1FYTXNHNUQwQmE2bmJWbU5uWXA4MldTOWpISU5UMldvUUFUdw?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The Decoder",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHpJRE9Qck1rdHdZcXB1N3NmSV9Mam1nWXRiMkgxRUN1cFB2NDB0Ql9CUzZhbjZ0QkpsZDROcVU2Tm1wVkF2RHNHMjlPNzA0dFNMZ014cFhCYkNOOHM5RE4xOW41ZUNZUnFGdFVGWDdYWDJpSkk3T3NITVloejNyMkRZWGQydi11elpaTHg1Z3lpaEhaLUhuSUhKdnRWMEk?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
+    "sources": [
+     {
+      "source": "The Verge AI",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "OpenAI Chair Says AI Could Replace Sales Development Workers",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Business Insider",
+      "title": "OpenAI Chair Says AI Could Replace Sales Development Workers",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2dNb3Zfa0ZYVXR2dFZrcXJodTAzTUd3T1dMMDBLb09KdVp3cFJoUTJxekE4dkZLMHNKeXFtYnRCYkhaOUk1MURVTGlZakxPcWZGQTZCVEZaWEp6bXNDbExicXFNdmdzYTlrbU8zZXkteVRtMnNXdElaVnMza0QzeUJmbU8?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "summary": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week sudd",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Politics overrules personal experience: partisanship and antidepressants",
+    "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Tech Life",
+    "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+    "sources": [
+     {
+      "source": "BBC Tech",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 283,
+  "feeds": 45,
+  "feedsFailed": 10
+ }
+}
