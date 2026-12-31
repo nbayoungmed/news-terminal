@@ -1,0 +1,1008 @@
+{
+ "date": "2026-12-31",
+ "dateLabel": "Thursday, 31 December 2026",
+ "generatedAt": "2026-12-31T12:25:32.743Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZoMBEyC3kf4swSmsvDi\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7331.43994140625,
+    "asOf": "2026-12-30",
+    "d1": -0.8380442253347928,
+    "w1": 0.18270004944818005,
+    "m1": -0.18094659841602254,
+    "ytd": 7.098677107680228,
+    "spark": [
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302,
+     7418.9702,
+     7393.3999,
+     7331.4399
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 54.220001220703125,
+    "asOf": "2026-12-30",
+    "d1": -0.8412565506681511,
+    "w1": -0.33088290464505293,
+    "m1": -1.4360973003717405,
+    "ytd": 6.168007724108423,
+    "spark": [
+     55.01,
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04,
+     54.95,
+     54.68,
+     54.22
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24729.8203125,
+    "asOf": "2026-12-30",
+    "d1": -0.8281481877165132,
+    "w1": -0.06530416634898566,
+    "m1": 1.0237641059585318,
+    "ytd": 6.401474499909621,
+    "spark": [
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504,
+     25090.6309,
+     24936.3301,
+     24729.8203
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 49962.51171875,
+    "asOf": "2026-12-30",
+    "d1": -0.977941692787202,
+    "w1": 0.36415582397827373,
+    "m1": -1.6945209296069634,
+    "ytd": 3.9515037220617804,
+    "spark": [
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484,
+     50481.9219,
+     50455.9414,
+     49962.5117
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10960.169921875,
+    "asOf": "2026-12-31",
+    "d1": 0.10567846951031659,
+    "w1": 1.461449136219998,
+    "m1": 2.477463925159915,
+    "ytd": 10.35875597384165,
+    "spark": [
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938,
+     10945.5,
+     10948.5996,
+     10960.1699
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6311.31982421875,
+    "asOf": "2026-12-31",
+    "d1": 0,
+    "w1": 2.2402295772982352,
+    "m1": 3.5986005802862957,
+    "ytd": 8.88681917322366,
+    "spark": [
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6290.6401,
+     6296.8799,
+     6311.3198,
+     6311.3198
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9781.99,
+    "asOf": "2026-12-31",
+    "d1": 0.16844946618414247,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3567,
+    "asOf": "2026-12-31",
+    "d1": 0.9452088923673999,
+    "w1": -1.4259685033908869,
+    "m1": -1.673235162468902,
+    "ytd": -17.831887775962247,
+    "spark": [
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7,
+     3603.1001,
+     3564.2,
+     3533.6001,
+     3567
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.244998931884766,
+    "asOf": "2026-12-31",
+    "d1": 4.893978141027869,
+    "w1": 1.890934672168433,
+    "m1": -1.292119723984844,
+    "ytd": -39.765310242886564,
+    "spark": [
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424,
+     41.553,
+     41.133,
+     40.274,
+     42.245
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 89.08000183105469,
+    "asOf": "2026-12-31",
+    "d1": 2.3555131339901587,
+    "w1": -1.7319356518444322,
+    "m1": -6.0238411534157015,
+    "ytd": 46.39277578443907,
+    "spark": [
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8,
+     90.15,
+     89.37,
+     87.03,
+     89.08
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.69000244140625,
+    "asOf": "2026-12-31",
+    "d1": 5.670510472033313,
+    "w1": -0.7380962816627143,
+    "m1": -6.619605344619763,
+    "ytd": 40.525957879681975,
+    "spark": [
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93,
+     79.89,
+     78.93,
+     76.36,
+     80.69
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.9670000076293945,
+    "asOf": "2026-12-31",
+    "d1": 9.838934805891943,
+    "w1": 10.275369725060319,
+    "m1": 8.412060410345044,
+    "ytd": 5.985788389667592,
+    "spark": [
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455,
+     5.395,
+     5.378,
+     5.4325,
+     5.967
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 2.7149999141693115,
+    "asOf": "2026-12-31",
+    "d1": -1.200873125652929,
+    "w1": -23.37002745346548,
+    "m1": -22.094691652934507,
+    "ytd": -26.342923654634593,
+    "spark": [
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444,
+     2.987,
+     3.08,
+     2.748,
+     2.715
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2716336250305176,
+    "asOf": "2026-12-31",
+    "d1": -0.12590018821830026,
+    "w1": -0.6358161068321588,
+    "m1": -2.491133260693105,
+    "ytd": -5.575481999634597,
+    "spark": [
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2786,
+     1.2778,
+     1.2732,
+     1.2716
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.0589854717254639,
+    "asOf": "2026-12-31",
+    "d1": -0.37064028310780667,
+    "w1": -1.0568701011761354,
+    "m1": -2.6930094927675454,
+    "ytd": -9.852802972252944,
+    "spark": [
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675,
+     1.0698,
+     1.0676,
+     1.0629,
+     1.059
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.056000232696533,
+    "asOf": "2026-12-30",
+    "d1": -0.15797584514770183,
+    "w1": 0.8980258409381292,
+    "m1": 2.70161238378002,
+    "ytd": 21.450879245087652,
+    "spark": [
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028,
+     5.036,
+     5.064,
+     5.056
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 254.05,
+      "d1": 4.76288659793815,
+      "shariah": true
+     },
+     {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "price": 34.86,
+      "d1": 4.590459045904594,
+      "shariah": false
+     },
+     {
+      "ticker": "ABT",
+      "name": "Abbott Laboratories",
+      "price": 111.44,
+      "d1": 4.169003552065801,
+      "shariah": true
+     },
+     {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "price": 202.44,
+      "d1": 3.7940935192781002,
+      "shariah": false
+     },
+     {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "price": 259.88,
+      "d1": 3.537848605577688,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "price": 8.13,
+      "d1": -6.336405529953905,
+      "shariah": false
+     },
+     {
+      "ticker": "LEN",
+      "name": "Lennar",
+      "price": 60.63,
+      "d1": -4.202875651761726,
+      "shariah": false
+     },
+     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "price": 14.61,
+      "d1": -4.007884362680691,
+      "shariah": false
+     },
+     {
+      "ticker": "FICO",
+      "name": "Fair Isaac",
+      "price": 604.73,
+      "d1": -3.96843041351712,
+      "shariah": true
+     },
+     {
+      "ticker": "FIS",
+      "name": "Fidelity National Information Services",
+      "price": 23.96,
+      "d1": -3.967935871743481,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 3091,
+      "d1": 6.51274982770503
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 518.981,
+      "d1": 5.644987277353689
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3351,
+      "d1": 4.686035613870666
+     },
+     {
+      "ticker": "RIO",
+      "name": "Rio Tinto",
+      "price": 6141,
+      "d1": 1.5880893300248138
+     },
+     {
+      "ticker": "BP",
+      "name": "BP",
+      "price": 584.7,
+      "d1": 1.563314226159458
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "III",
+      "name": "3i",
+      "price": 2638,
+      "d1": -2.1150278293135436
+     },
+     {
+      "ticker": "LAND",
+      "name": "Land Securities",
+      "price": 717.5,
+      "d1": -1.644962302947224
+     },
+     {
+      "ticker": "BRBY",
+      "name": "Burberry Group",
+      "price": 967.8,
+      "d1": -1.5062080195400027
+     },
+     {
+      "ticker": "RR",
+      "name": "Rolls-Royce Holdings",
+      "price": 1475.8,
+      "d1": -1.3898169183482532
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 217.336,
+      "d1": -1.3454380390376752
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    "sources": [
+     {
+      "source": "MarketWatch",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+    "sources": [
+     {
+      "source": "BBC Business",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Oil rises as Trump considers new strikes on Iran",
+    "summary": "US president is weighing military action but has yet to make a final decision",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+    "sources": [
+     {
+      "source": "Politico",
+      "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+      "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+    "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+    "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+    "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+    "summary": "'Hostile activity' ruled out after HMS Glasgow warship flooded",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+      "link": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Teen dies and passengers hurt in car and bus crash",
+    "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Teen dies and passengers hurt in car and bus crash",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
+    "summary": "Euronews Culture pays tribute to some of the world's most loved entertainers and cultural icons whose work, performances and character shaped the lives of millions.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
+      "link": "https://www.euronews.com/2026/12/31/rest-in-peace-our-tribute-to-the-biggest-stars-and-cultural-figures-we-lost-in-2026"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+    "summary": "As the sun rises over Kyiv, residents are waking up to something unusual: a morning without the sound of air raid sirens. This is the second of three holiday truces brokered by the US.",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+      "link": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Celebrating New Year twice: 37 flights set to take off in 2027 and land in 2026",
+    "summary": "Thanks to time zone differences and the International Date Line, passengers on 18 scheduled flights could ring in the New Year twice.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Celebrating New Year twice: 37 flights set to take off in 2027 and land in 2026",
+      "link": "https://www.euronews.com/2026/12/31/celebrating-new-year-twice-37-flights-set-to-take-off-in-2027-and-land-in-2026"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Iran says scientists assassinated: How Israel carried out killings in Iran",
+    "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Iran says scientists assassinated: How Israel carried out killings in Iran",
+      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "King Salman invites Kuwait and Oman to January 7 GCC summit",
+    "summary": "",
+    "sources": [
+     {
+      "source": "https://houseofsaud.com/",
+      "title": "King Salman invites Kuwait and Oman to January 7 GCC summit",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3llTXJ1dXFmMWRrR2JuU0JnaFg4WFRSWHRDUktDd2E3SUYwVTVBOE53aUN3amRwMUc3T3ZXWVpqWXZXLXo2NzAxNmZKSVZDOWVEQzJXVEFCNXc1Rjd6NldaNzQ5V0V6aEFUVS03RXBKcVNmV0M5TVg0RER5QWxacENn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Union leaders warn UK is a 'cable strike' away from energy blackouts",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National",
+      "title": "Union leaders warn UK is a 'cable strike' away from energy blackouts",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/31/union-leaders-warn-uk-is-a-cable-strike-away-from-energy-blackouts/"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+    "summary": "",
+    "sources": [
+     {
+      "source": "International Atomic Energy Agency",
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFZYSzdOUDhxeFhveURLak1uejFYMmNPQXE2QU1NUEtjb25BU2lwY1FqQXZfdzM5S1VCdTJCMVhrWUd3c01pN1BFRUF0SWdlRzFjcllUT3NmVTMxZVUxc2xUV1YtOTNmQTZ6TXZ0U2Fad3NYUlIxNnN1MllRZURjc09CVU0zd2hxQnhQQTlMS2w4emtUeG5KU2RUMGFBS3A0V2Rkb1ktT1B1VGJHVHpOTWR0SV8?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "America’s Nuclear Challenge Has Changed: From Ambition to Execution",
+    "summary": "",
+    "sources": [
+     {
+      "source": "The National Interest",
+      "title": "America’s Nuclear Challenge Has Changed: From Ambition to Execution",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkhvQXA0NDI2UEp4RjNMbUc1T2ZjN1lSeHJiMk5mS01BcUhoaGdhWC1GZnBkWElJVVIxZy1TeTFMU2k1SkUtUThfQW55UnIyblV3dmREOFU3R0ZnX195ZWFKWFpBUXo3Rm5fOUNWY3pLVGtqcnpHb0dHSnk0aEswYktIM294T1U1VlU0eXJvYUhacW0zV3UtSkJ3VGJfR0ZmY2x5R2JIVFFqMzRUZ0dIRnpR?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "China Energy and CNNC sign new strategic pact without announced project",
+    "summary": "",
+    "sources": [
+     {
+      "source": "energynews.pro",
+      "title": "China Energy and CNNC sign new strategic pact without announced project",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGp1YWw0QXRhTTFrNVNvZ3dZSzhHQ1ZkVFltZjA2VjRzaFBydE9DWWxvb1dpN0JMOF96UWpiY1YtLUdHZkU2MTJHeFJGOThYQk41MVFyRU41ejY4Q3ZkUWR4dXFadGViVkhYVElYWlZpUm5MZ2hGdFdZNV84bWhabXNhTzc2T0dOXy15Nmxmc2JLNzRndTRrdFhR?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems",
+    "summary": "",
+    "sources": [
+     {
+      "source": "https://internationalfinance.com/",
+      "title": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUExzSGd6WGlSNzBSTHdDdmtINnBJaUpBeUFJUFVZUWpmY1p2Z0pwSVh5Uy1qZnpFTTE2V3ZmVnp1OTYtb2pRR21jWnFXUUV0dnFaTWp2Z3J2RXByS1JuYVBLTmYyRm9WdUl6d0xoR3V1SGRMc3c3R3RzV2ZIUmZSZDlYSzREVE41YXBaSEo3QVFjYzdjWjgwTVhYeE1XZ2diOFBhclBSaUNQMnJxR2IxRFE0TXhUZi1zY2w0N2d0d1cyMnRyMkI2WFE5RTBGQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "2026’s biggest power play",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne",
+    "sources": [
+     {
+      "source": "The Verge AI",
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "How Artificial Intelligence Changes the Work of Software Engineers",
+    "summary": "",
+    "sources": [
+     {
+      "source": "infoq.com",
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "The best cars Ars Technica drove in 2026",
+    "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "The best cars Ars Technica drove in 2026",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+    "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "The EPA won’t pull the plug on its online archive just yet",
+    "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter i",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 312,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
