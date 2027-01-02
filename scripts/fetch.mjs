@@ -10,6 +10,9 @@ const MAX_PER_FEED = 15;
 const MAX_AGE_HOURS = 30;
 const DESC_CHARS = 220;
 
+// Archive and topic pages that Google News lists alongside real articles.
+const NOT_A_STORY = /\bpage:? \d+\b|\barchives for\b|^(\S+\s*){1,3}$|^UK news \+|\+ UK news$/i;
+
 function clean(text = "") {
   return text
     .replace(/<[^>]+>/g, " ")
@@ -72,7 +75,7 @@ export async function fetchAllFeeds(configPath) {
     for (const it of r.items) {
       // Same headline from a different outlet still counts as coverage.
       const key = `${outlet(it.source)}|${it.title.toLowerCase()}`;
-      if (seen.has(key)) continue;
+      if (seen.has(key) || NOT_A_STORY.test(it.title)) continue;
       seen.add(key);
       items.push({ id: `i${items.length}`, ...it });
     }
