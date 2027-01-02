@@ -1,0 +1,1008 @@
+{
+ "date": "2027-01-02",
+ "dateLabel": "Saturday, 2 January 2027",
+ "generatedAt": "2027-01-02T07:17:06.554Z",
+ "mode": "fallback",
+ "model": null,
+ "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidBSpsMN68j9GwpdujY9\"}",
+ "headlineOfDay": "",
+ "markets": {
+  "summary": "",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "price": 7265.60986328125,
+    "asOf": "2026-12-31",
+    "d1": -0.8979147159510533,
+    "w1": -1.529186101953902,
+    "m1": -1.871779913770966,
+    "ytd": null,
+    "spark": [
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54,
+     7257.0801,
+     7258.0698,
+     7046.5698,
+     7066.1699,
+     6984.5801,
+     6893.46,
+     6974.0801,
+     7196.6001,
+     7301.3301,
+     7349.1602,
+     7318.0698,
+     7378.4399,
+     7430.9302,
+     7418.9702,
+     7393.3999,
+     7331.4399,
+     7265.6099
+    ]
+   },
+   {
+    "symbol": "SPUS",
+    "label": "S&P 500 Shariah",
+    "sub": "via SPUS ETF",
+    "price": 53.709999084472656,
+    "asOf": "2026-12-31",
+    "d1": -0.9406162389309055,
+    "w1": -2.256599929481903,
+    "m1": -3.4166543877455546,
+    "ytd": null,
+    "spark": [
+     55.61,
+     55.4,
+     55.66,
+     54.4,
+     53.52,
+     53.85,
+     53.89,
+     52.12,
+     52.42,
+     51.75,
+     51.12,
+     51.93,
+     53.94,
+     54.7,
+     54.98,
+     54.4,
+     54.95,
+     55.04,
+     54.95,
+     54.68,
+     54.22,
+     53.71
+    ]
+   },
+   {
+    "symbol": "^IXIC",
+    "label": "Nasdaq",
+    "price": 24493.169921875,
+    "asOf": "2026-12-31",
+    "d1": -0.9569434295702589,
+    "w1": -2.1406842136312716,
+    "m1": -1.2374202862802859,
+    "ytd": null,
+    "spark": [
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0391,
+     24026.1094,
+     24063.3809,
+     23334.3398,
+     23587.9609,
+     23308.75,
+     23106.4297,
+     23448.5,
+     24420.1797,
+     24888.1797,
+     25017.2793,
+     24745.9805,
+     25028.9609,
+     25187.1504,
+     25090.6309,
+     24936.3301,
+     24729.8203,
+     24493.1699
+    ]
+   },
+   {
+    "symbol": "^DJI",
+    "label": "Dow Jones",
+    "price": 49520.78125,
+    "asOf": "2026-12-31",
+    "d1": -0.8841238231508421,
+    "w1": -1.1688705938153248,
+    "m1": -2.777142951800706,
+    "ytd": null,
+    "spark": [
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094,
+     50738.8008,
+     50735.1719,
+     49148.5898,
+     48993.8789,
+     48499.5508,
+     47713.5117,
+     47916.4219,
+     48973.7891,
+     49574.6289,
+     49799.8281,
+     49781.2305,
+     50106.4609,
+     50539.1484,
+     50481.9219,
+     50455.9414,
+     49962.5117,
+     49520.7813
+    ]
+   },
+   {
+    "symbol": "^FTSE",
+    "label": "FTSE 100",
+    "price": 10960.2998046875,
+    "asOf": "2026-12-31",
+    "d1": 0.1068647656315921,
+    "w1": 1.4626514988173,
+    "m1": 2.4786783279773297,
+    "ytd": 10.360063773420675,
+    "spark": [
+     10695.2002,
+     10785.4004,
+     10924.0996,
+     10926.5,
+     10976.2998,
+     10976.9004,
+     10951.7002,
+     10978.2002,
+     10877.2998,
+     10790.9004,
+     10757.7002,
+     10604.9004,
+     10496.5996,
+     10596.2998,
+     10684.7998,
+     10753.5,
+     10802.2998,
+     10907.4004,
+     10938,
+     10945.5,
+     10948.5996,
+     10960.2998
+    ]
+   },
+   {
+    "symbol": "^STOXX50E",
+    "label": "Euro Stoxx 50",
+    "price": 6300.81005859375,
+    "asOf": "2026-12-31",
+    "d1": -0.1665224694313595,
+    "w1": 2.0699766222538267,
+    "m1": 3.426085632303672,
+    "ytd": 8.705498153051149,
+    "spark": [
+     6092.0898,
+     6137.3599,
+     6210.5898,
+     6221.0098,
+     6201.54,
+     6188.3901,
+     6173.8701,
+     6210.2998,
+     6120.96,
+     6075.4302,
+     6075.1499,
+     6008.2998,
+     5948.7202,
+     6051.2798,
+     6120.5898,
+     6160.2598,
+     6173.0298,
+     6241.5,
+     6290.6401,
+     6296.8799,
+     6311.3198,
+     6300.8101
+    ]
+   },
+   {
+    "symbol": "^TASI.SR",
+    "label": "Tadawul (Saudi)",
+    "price": 9781.99,
+    "asOf": "2026-12-31",
+    "d1": 0.16844946618414247,
+    "w1": null,
+    "m1": null,
+    "ytd": null,
+    "spark": []
+   }
+  ],
+  "commodities": [
+   {
+    "symbol": "GC=F",
+    "label": "Gold",
+    "unit": "$/oz",
+    "price": 3596.699951171875,
+    "asOf": "2026-12-31",
+    "d1": 1.7857100908922203,
+    "w1": -0.6052104651895527,
+    "m1": -0.8545359433595359,
+    "ytd": null,
+    "spark": [
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3784.8,
+     3797.1001,
+     3801.8,
+     3745.8,
+     3743.7,
+     3689.6001,
+     3738.1001,
+     3638.8,
+     3734.6001,
+     3677.8999,
+     3635.8999,
+     3607.3,
+     3618.6001,
+     3646.7,
+     3603.1001,
+     3564.2,
+     3533.6001,
+     3596.7
+    ]
+   },
+   {
+    "symbol": "SI=F",
+    "label": "Silver",
+    "unit": "$/oz",
+    "price": 42.44200134277344,
+    "asOf": "2026-12-31",
+    "d1": 5.383133475480713,
+    "w1": 2.3660858210767897,
+    "m1": -0.8318122111490807,
+    "ytd": null,
+    "spark": [
+     42.798,
+     44.237,
+     45.926,
+     45.683,
+     44.634,
+     44.924,
+     45.467,
+     43.903,
+     43.292,
+     41.73,
+     42.938,
+     41.381,
+     43.322,
+     42.746,
+     41.925,
+     40.977,
+     41.461,
+     42.424,
+     41.553,
+     41.133,
+     40.274,
+     42.442
+    ]
+   },
+   {
+    "symbol": "BZ=F",
+    "label": "Brent crude",
+    "unit": "$/bbl",
+    "price": 90.33000183105469,
+    "asOf": "2026-12-31",
+    "d1": 3.7917994921801994,
+    "w1": -0.353005724696943,
+    "m1": -4.705136661457795,
+    "ytd": null,
+    "spark": [
+     94.79,
+     95.33,
+     92.94,
+     91.63,
+     89.89,
+     90.75,
+     89.7,
+     90.18,
+     84.77,
+     84.78,
+     83.17,
+     86.18,
+     89.66,
+     90.02,
+     90.61,
+     93.9,
+     90.65,
+     90.8,
+     90.15,
+     89.37,
+     87.03,
+     90.33
+    ]
+   },
+   {
+    "symbol": "CL=F",
+    "label": "WTI crude",
+    "unit": "$/bbl",
+    "price": 80.87000274658203,
+    "asOf": "2026-12-31",
+    "d1": 5.906236380541727,
+    "w1": -0.5166664586235573,
+    "m1": -6.411295776806712,
+    "ytd": null,
+    "spark": [
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.59,
+     82.29,
+     82.01,
+     81.91,
+     77.2,
+     77.52,
+     76.08,
+     78.34,
+     81.51,
+     81.25,
+     81.94,
+     84.34,
+     81.29,
+     80.93,
+     79.89,
+     78.93,
+     76.36,
+     80.87
+    ]
+   },
+   {
+    "symbol": "HG=F",
+    "label": "Copper",
+    "unit": "$/lb",
+    "price": 5.981500148773193,
+    "asOf": "2026-12-31",
+    "d1": 10.105849512735173,
+    "w1": 10.543344992976103,
+    "m1": 8.675507733225906,
+    "ytd": null,
+    "spark": [
+     5.504,
+     5.589,
+     5.618,
+     5.578,
+     5.469,
+     5.5025,
+     5.5785,
+     5.475,
+     5.389,
+     5.235,
+     5.2435,
+     5.2225,
+     5.4115,
+     5.383,
+     5.416,
+     5.3885,
+     5.411,
+     5.455,
+     5.395,
+     5.378,
+     5.4325,
+     5.9815
+    ]
+   },
+   {
+    "symbol": "NG=F",
+    "label": "US natural gas",
+    "unit": "$/MMBtu",
+    "price": 2.688999891281128,
+    "asOf": "2026-12-31",
+    "d1": -2.1470166399342285,
+    "w1": -24.103869480396213,
+    "m1": -22.84074685152351,
+    "ytd": null,
+    "spark": [
+     3.485,
+     3.552,
+     3.659,
+     3.584,
+     3.477,
+     3.607,
+     3.648,
+     3.974,
+     3.971,
+     3.939,
+     3.852,
+     3.897,
+     3.607,
+     3.571,
+     3.499,
+     3.579,
+     3.543,
+     3.444,
+     2.987,
+     3.08,
+     2.748,
+     2.689
+    ]
+   }
+  ],
+  "rates_fx": [
+   {
+    "symbol": "GBPUSD=X",
+    "label": "GBP/USD",
+    "price": 1.2700831890106201,
+    "asOf": "2026-12-31",
+    "d1": -0.24767142700518308,
+    "w1": -0.756965631949494,
+    "m1": -2.610020695152362,
+    "ytd": null,
+    "spark": [
+     1.3041,
+     1.3015,
+     1.3017,
+     1.2966,
+     1.2985,
+     1.2998,
+     1.3016,
+     1.305,
+     1.2908,
+     1.2917,
+     1.2849,
+     1.2841,
+     1.276,
+     1.2792,
+     1.2783,
+     1.2778,
+     1.2798,
+     1.275,
+     1.2786,
+     1.2778,
+     1.2732,
+     1.2701
+    ]
+   },
+   {
+    "symbol": "EURUSD=X",
+    "label": "EUR/USD",
+    "price": 1.059714913368225,
+    "asOf": "2026-12-31",
+    "d1": -0.3020144088540948,
+    "w1": -0.9887169100886883,
+    "m1": -2.6259832937281047,
+    "ytd": null,
+    "spark": [
+     1.0883,
+     1.0858,
+     1.0844,
+     1.0813,
+     1.0822,
+     1.0871,
+     1.0866,
+     1.0892,
+     1.0762,
+     1.0785,
+     1.0743,
+     1.076,
+     1.0672,
+     1.0731,
+     1.0681,
+     1.0707,
+     1.0703,
+     1.0675,
+     1.0698,
+     1.0676,
+     1.0629,
+     1.0597
+    ]
+   },
+   {
+    "symbol": "^TNX",
+    "label": "US 10Y yield",
+    "unit": "%",
+    "price": 5.199999809265137,
+    "asOf": "2026-12-31",
+    "d1": 2.8480927599127845,
+    "w1": 3.4208419950533355,
+    "m1": 2.888799194943375,
+    "ytd": 24.909912943717412,
+    "spark": [
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004,
+     5.004,
+     4.937,
+     4.929,
+     4.883,
+     4.859,
+     4.839,
+     4.895,
+     4.971,
+     4.979,
+     5.01,
+     5.011,
+     5.028,
+     5.028,
+     5.036,
+     5.064,
+     5.056,
+     5.2
+    ]
+   }
+  ],
+  "movers": {
+   "sp500": {
+    "gainers": [
+     {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan",
+      "price": 56.3,
+      "d1": 12.532480511692976,
+      "shariah": true
+     },
+     {
+      "ticker": "BG",
+      "name": "Bunge Global",
+      "price": 91.16,
+      "d1": 3.7323623122439704,
+      "shariah": false
+     },
+     {
+      "ticker": "CHRW",
+      "name": "C.H. Robinson",
+      "price": 150.23,
+      "d1": 3.3076605693852312,
+      "shariah": true
+     },
+     {
+      "ticker": "ALB",
+      "name": "Albemarle Corporation",
+      "price": 81.12,
+      "d1": 1.960784313725493,
+      "shariah": true
+     },
+     {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "price": 105.58,
+      "d1": 1.6169393647738137,
+      "shariah": false
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "price": 17.06,
+      "d1": -5.063995548135783,
+      "shariah": false
+     },
+     {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "price": 105.31,
+      "d1": -4.211388029834451,
+      "shariah": false
+     },
+     {
+      "ticker": "CARR",
+      "name": "Carrier Global",
+      "price": 47.41,
+      "d1": -4.028340080971664,
+      "shariah": true
+     },
+     {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "price": 29.02,
+      "d1": -4.0026463777704295,
+      "shariah": false
+     },
+     {
+      "ticker": "LUV",
+      "name": "Southwest Airlines",
+      "price": 42.09,
+      "d1": -3.8162705667275927,
+      "shariah": false
+     }
+    ],
+    "coverage": 503
+   },
+   "ftse100": {
+    "gainers": [
+     {
+      "ticker": "ANTO",
+      "name": "Antofagasta plc",
+      "price": 3083,
+      "d1": 6.237077877325982
+     },
+     {
+      "ticker": "GLEN",
+      "name": "Glencore",
+      "price": 517.9,
+      "d1": 5.424936386768444
+     },
+     {
+      "ticker": "AAL",
+      "name": "Anglo American plc",
+      "price": 3355,
+      "d1": 4.810996563573884
+     },
+     {
+      "ticker": "RIO",
+      "name": "Rio Tinto",
+      "price": 6138,
+      "d1": 1.5384615384615385
+     },
+     {
+      "ticker": "ITH",
+      "name": "Ithaca Energy",
+      "price": 252.6,
+      "d1": 1.283079390537285
+     }
+    ],
+    "losers": [
+     {
+      "ticker": "LAND",
+      "name": "Land Securities",
+      "price": 717,
+      "d1": -1.7135023989033584
+     },
+     {
+      "ticker": "BLND",
+      "name": "British Land",
+      "price": 436.2,
+      "d1": -1.5349887133182871
+     },
+     {
+      "ticker": "IAG",
+      "name": "International Airlines Group",
+      "price": 457.3,
+      "d1": -1.422720413882295
+     },
+     {
+      "ticker": "III",
+      "name": "3i",
+      "price": 2657,
+      "d1": -1.4100185528756959
+     },
+     {
+      "ticker": "BT.A",
+      "name": "BT Group",
+      "price": 217.5,
+      "d1": -1.2709940989559743
+     }
+    ],
+    "coverage": 100
+   },
+   "shariahListAvailable": true
+  },
+  "stories": [
+   {
+    "category": "markets",
+    "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "sources": [
+     {
+      "source": "CNBC",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Barron's",
+      "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Trump gambles against battle-hardened Iran",
+    "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+    "sources": [
+     {
+      "source": "FT",
+      "title": "Trump gambles against battle-hardened Iran",
+      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
+     }
+    ]
+   }
+  ],
+  "calendar": []
+ },
+ "world": {
+  "us": [
+   {
+    "category": "notable",
+    "headline": "What we know about US and Israel's latest strikes on Iran",
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "sources": [
+     {
+      "source": "NPR",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "uk": [
+   {
+    "category": "notable",
+    "headline": "Five-year-old boy dies in parents' arms after developing sepsis",
+    "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Storm Eric brings snow and ice for parts of the UK",
+    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office said.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+    "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "europe": [
+   {
+    "category": "notable",
+    "headline": "31 killed in Colombian military strike on drug-trafficking group",
+    "summary": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "31 killed in Colombian military strike on drug-trafficking group",
+      "link": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Swedish Army Museum to close for years, leaving fate of Polish war spoils unclear",
+    "summary": "From mid-March, Stockholm's Army Museum will stop showing artefacts taken from Poland in a 17th-century Swedish invasion. It is moving, but where and when it will reopen is unknown.",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "Swedish Army Museum to close for years, leaving fate of Polish war spoils unclear",
+      "link": "https://www.euronews.com/2027/01/02/swedish-army-museum-to-close-for-years-leaving-fate-of-polish-war-spoils-unclear"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "What is La Niña? All you need to know about El Niño’s cool counterpart in 2027",
+    "summary": "El Niño is expected to peak in January – but it's effects will be felt long after. Will a cooling La Niña follow?",
+    "sources": [
+     {
+      "source": "Euronews",
+      "title": "What is La Niña? All you need to know about El Niño’s cool counterpart in 2027",
+      "link": "https://www.euronews.com/2027/01/02/will-la-nina-strike-in-2027-everything-you-need-to-know-about-el-ninos-cool-counterpart"
+     }
+    ]
+   }
+  ],
+  "middle_east": [
+   {
+    "category": "notable",
+    "headline": "Trump wants all of Latin America to do as he says",
+    "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+    "sources": [
+     {
+      "source": "Al Jazeera",
+      "title": "Trump wants all of Latin America to do as he says",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "notable",
+    "headline": "Will Saudi Arabia strike back at Iran? Riyadh reserves the right to respond after seven missiles at Al Kharj",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nacionale",
+      "title": "Will Saudi Arabia strike back at Iran? Riyadh reserves the right to respond after seven missiles at Al Kharj",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3ZmdDlQTVNHT2FrYXE4ckZuN2dIa3pYYWFhcE5QcjJteU5QX051N1JOeklFRTBqMUstUEFMMnNKMFN2am9zM3I1VFgtZ3VfMkJFZ25adklUYnJQRW5VdFNGNzBfX0gwa2VOSklHaUhWMXhyU2VtT2dIZmhoZ2FlWk8zVks4YUk4V3RmY3pDZVBtTkk0aTZBbzM5UTg0RXVUUlFYWGlWMjhFdzNrZ3A1SzdycE9aV0lqZjhv?oc=5"
+     }
+    ]
+   }
+  ]
+ },
+ "energyTech": {
+  "energy": [
+   {
+    "category": "energy",
+    "headline": "Jinko ESS completes project delivery and grid connection in 30 days, demonstrating end-to-end execution capabilities - Energy-Storage.News",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Google News (UK grid)",
+      "title": "Jinko ESS completes project delivery and grid connection in 30 days, demonstrating end-to-end execution capabilities - Energy-Storage.News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUkZtQi1kbThjamhPMlNJank3azBiVnpqUUl1SFVvdFBrTXhMM25LMkhQVmc3UVBQcUJFeHdIVkFQOTZzeG1yalQyNzREQWZ3OE5sUWZTdGRaMTcydV9JS0t1M2FHSXhrdUxVb1JLMzBhMUdNemV4dGV0R2s0Q2szTUc0dURYWUl2QTFraTdNSkIyS24xOW52aUJjX2RzSzZkcnQ4MFozbGRub0FIeXNxNWd5T3YzN1JBVTNscmNaM1F1X084TVBRbUpJZlJ1VXNobXhsbzhsY1UwMDlrUkc3NkJqTk1SVXJ3alF3TVhaZHNnTkcxb2IwbQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Is there a new EV driveway charging fee? No, £19.61 is the cost of a home charge from 1 January",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Nacionale",
+      "title": "Is there a new EV driveway charging fee? No, £19.61 is the cost of a home charge from 1 January",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnBRdXRRd2RCcFJVcDlCclY2a0pKaFNuVHAzMEFWMVFodFIzaUdzNnJTVkVTTV9zZ014M09naURzcUdyOFljeGpITl95Y0FKVzV4enlUeGt1dE9yZmk3NURvVVF6U0xWUDJPZVY5WjJNUGtpNkswa3RLWlVOREZSMkhxZlVpcFpYTHNjclFlLUplNHA2NHpUc0w5WDZXaXVDemJzLQ?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "energy",
+    "headline": "Six developments to kick-start North Wales economy in 2027",
+    "summary": "",
+    "sources": [
+     {
+      "source": "North Wales Live",
+      "title": "Six developments to kick-start North Wales economy in 2027",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2owOFBlVlpfajdDdklxbnJSZGhNWlRMN0IxaDJ4ejRRYllKUnFqYllWUWt1SUlfZkd3Zk0wbE1KdnV6QmNHeEhZcENuOUY2c3ZwQWJqR3ZCLUdBY3FicDZ6d0JxbFdWVGh0VXhfV25MVzNNOWMyTDBHU09xRHhFY250X0JKUlRqb3hhRXMtRlRzV2pSbzhB?oc=5"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "category": "ai",
+    "headline": "This year, artificial intelligence is coming for you",
+    "summary": "",
+    "sources": [
+     {
+      "source": "New Statesman",
+      "title": "This year, artificial intelligence is coming for you",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzNVYWpVbjB1bGtWdnFmUENfVTNqdEF1YXQycllJcVBoWmJIN3hWRV90NW4tdGtrNHZhejBWRnBkV09TZERSTWZWWlBlZGl0Tzk3UFF3QjRJdms0b1dVVzdWU1MyYk5kbUVycXk1LThOUTlGVkV4QXVQMUJwc2gxRm9VdE1GcnV0elVXMFBGMXlRdmtVTDZYV1Fn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Escudo Digital",
+      "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Angry algebra aces: The reason mathematicians are upset with OpenAI",
+    "summary": "",
+    "sources": [
+     {
+      "source": "sundayindependent.co.za",
+      "title": "Angry algebra aces: The reason mathematicians are upset with OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEdBcGV0a1dOSW1DT1FlVzYzT1pvMnBYcUROUGVtVlR3YWgtVkdVclBEVnVRZmx3Y09mb2dFRnNwMmNaeDlhd1ZpS21ObTRPdGZtTFFMcldNdDRTdDN0dm5hWTh4ajhGR0pLTE45cEtrcWpPdUlHRWpSOG8zUnlfcU9Xa0JoN2pJSmZBTE96SXJfQWZsQklWUGZzN0hBalk3MzZ0U0huLUtrYS1tUW9jb3owc1VjTTVUQUdQTzBB?oc=5"
+     }
+    ]
+   }
+  ],
+  "tech": [
+   {
+    "category": "tech",
+    "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Google raises Pixel 11 prices by up to $350",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "Bacterial debris can reset cells' internal clocks",
+    "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+    "sources": [
+     {
+      "source": "Ars Technica",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "headlines": 258,
+  "feeds": 45,
+  "feedsFailed": 8
+ }
+}
