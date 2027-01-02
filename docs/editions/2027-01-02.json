@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "dateLabel": "Saturday, 2 January 2027",
- "generatedAt": "2027-01-02T07:59:01.947Z",
+ "generatedAt": "2027-01-02T08:00:19.371Z",
  "mode": "ranked",
  "model": null,
  "error": "401 invalid x-api-key",
@@ -693,23 +693,33 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Trump pins legacy on revival of Iran war",
-    "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+    "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
     "sources": [
      {
-      "source": "FT",
-      "title": "Trump pins legacy on revival of Iran war",
-      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
+      "source": "MarketWatch",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
      },
      {
-      "source": "Barron's",
-      "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5"
+      "source": "Reuters",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
      },
      {
-      "source": "BBC",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+      "source": "The National",
+      "title": "Oil prices expected to surge further after latest strikes on Iran",
+      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+     },
+     {
+      "source": "Global Banking & Finance Review",
+      "title": "Renewed Attacks on Iran Put Fresh Upward Pressure on Oil Prices",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmtOMjNhb2Q5cm91R21DRVdoM0UteFo4Y1lzVGFFaHhaOEZiTzY4SVNuYXFDVzhtMkFIN2kxaFhsRGpaZTFBakM2T3VBdlNTNWxsS2Rvb0ZpbnY2UkhCcUN6YzQtZUlwNVhTUE9Lakh1cFlXOTVQeGR0V3I0T1RxOXk1aGF0c3JmSmFJNWFzRkFxWjNjSmw4YnZKOElVMHc?oc=5"
+     },
+     {
+      "source": "Euronext Markets: Real-time Stock Market Data | live",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcERycTQ5M2RMNWtaV09sX3l1ZmlhV2hXdmt1eDBGRXlheC1hcS1ubjBQOTZ5cVozdUxYaEh3VGQwQXhJN0w2RTdkdnZ1bElCSVFueGlTNExZLVdyWi1hcnNYNnE1bnNtTlBuM3YtSDJwQUJpR3NRTWVDZ3VkcXRDYWRRTXhKSFRWWU1rT3pTeXhyWWxNNi1uYlhQaWM3Tk1WdUEw?oc=5"
      }
     ]
    },
@@ -736,29 +746,14 @@
     ]
    },
    {
-    "category": "markets",
-    "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-    "summary": "",
+    "category": "companies",
+    "headline": "Penguin Random House owner targets AI earnings boost",
+    "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
     "sources": [
      {
-      "source": "Reuters",
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
-     },
-     {
-      "source": "The National",
-      "title": "Oil prices expected to surge further after latest strikes on Iran",
-      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
-     },
-     {
-      "source": "Global Banking & Finance Review",
-      "title": "Renewed Attacks on Iran Put Fresh Upward Pressure on Oil Prices",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmtOMjNhb2Q5cm91R21DRVdoM0UteFo4Y1lzVGFFaHhaOEZiTzY4SVNuYXFDVzhtMkFIN2kxaFhsRGpaZTFBakM2T3VBdlNTNWxsS2Rvb0ZpbnY2UkhCcUN6YzQtZUlwNVhTUE9Lakh1cFlXOTVQeGR0V3I0T1RxOXk1aGF0c3JmSmFJNWFzRkFxWjNjSmw4YnZKOElVMHc?oc=5"
-     },
-     {
-      "source": "Euronext Markets: Real-time Stock Market Data | live",
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcERycTQ5M2RMNWtaV09sX3l1ZmlhV2hXdmt1eDBGRXlheC1hcS1ubjBQOTZ5cVozdUxYaEh3VGQwQXhJN0w2RTdkdnZ1bElCSVFueGlTNExZLVdyWi1hcnNYNnE1bnNtTlBuM3YtSDJwQUJpR3NRTWVDZ3VkcXRDYWRRTXhKSFRWWU1rT3pTeXhyWWxNNi1uYlhQaWM3Tk1WdUEw?oc=5"
+      "source": "FT",
+      "title": "Penguin Random House owner targets AI earnings boost",
+      "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1"
      }
     ]
    }
@@ -812,7 +807,7 @@
     ]
    },
    {
-    "category": "political",
+    "category": "notable",
     "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
     "sources": [
@@ -868,28 +863,6 @@
     ]
    },
    {
-    "category": "political",
-    "headline": "Second teen charged with 17-year-old's murder",
-    "summary": "Archie Cruxton was found with stab wounds following a single-car crash in south-east London.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Second teen charged with 17-year-old's murder",
-      "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "source": "DW",
-      "title": "Murder of 9-year-old Roma girl shocks Hungary",
-      "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf"
-     },
-     {
-      "source": "Sky News",
-      "title": "Teenager in court charged with murder of boy, 17, found stabbed",
-      "link": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
-     }
-    ]
-   },
-   {
     "category": "notable",
     "headline": "New Year's Day parade brings colour to London",
     "summary": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
@@ -898,6 +871,23 @@
       "source": "BBC",
       "title": "New Year's Day parade brings colour to London",
       "link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "category": "political",
+    "headline": "Lee Rigby killer in court over alleged attack on prison officer",
+    "summary": "One of the killers of soldier Lee Rigby has appeared in court charged with attacking a prison officer at a maximum security jail.",
+    "sources": [
+     {
+      "source": "Sky News",
+      "title": "Lee Rigby killer in court over alleged attack on prison officer",
+      "link": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057"
+     },
+     {
+      "source": "BBC",
+      "title": "Lee Rigby killer accused of prison officer attack",
+      "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -954,18 +944,23 @@
    },
    {
     "category": "notable",
-    "headline": "Council of the EU – Page 11",
-    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+    "headline": "Murder of 9-year-old Roma girl shocks Hungary",
+    "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
     "sources": [
      {
-      "source": "politico.eu",
-      "title": "Council of the EU – Page 11",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRFB4RE1WNlB3ZkxYRF8xak9vNUdMYUdkMjBESk1PZHNQbkJqVWctUlpnQTJRM1R2STJpeU5Xb2lsa3E4SHNjTjVLNlpLSDZkamRpZE1DaHRXSTlfdVlyRGVkQk5mRkJ2VXlCdWhKOA?oc=5"
+      "source": "DW",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf"
      },
      {
-      "source": "The Verge",
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+      "source": "BBC",
+      "title": "Second teen charged with 17-year-old's murder",
+      "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Teenager in court charged with murder of boy, 17, found stabbed",
+      "link": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
      }
     ]
    }
@@ -982,19 +977,14 @@
       "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
      },
      {
-      "source": "BBC",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "source": "CNBC",
       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
      },
      {
-      "source": "MarketWatch",
-      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+      "source": "BBC",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
      },
      {
       "source": "France24",
@@ -1018,8 +1008,8 @@
      },
      {
       "source": "The National",
-      "title": "Mojtaba Khamenei: Iran's supreme leader who has ruled from the shadows",
-      "link": "https://www.thenationalnews.com/news/mena/2027/01/02/mojtaba-khamenei-irans-supreme-leader-who-has-ruled-from-the-shadows/"
+      "title": "What we know so far about the renewed Iran war",
+      "link": "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/"
      },
      {
       "source": "The Guardian",
@@ -1044,6 +1034,11 @@
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
      },
      {
+      "source": "Euronews",
+      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+      "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+     },
+     {
       "source": "France24",
       "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
       "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
@@ -1054,6 +1049,11 @@
       "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
      },
      {
+      "source": "Arab News",
+      "title": "At least five killed in strikes on Iraq’s Popular Mobilization Forces",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3dybElOTTFTRkwzbVRDeXBwaTNySERVMEJaYkppWWhRbnhhTUlLMVhUUVpWYU15Qm5OaWtTNXNjM3p4WE1CWHpNUHJibGY1b2hGbFREX0NsMzg2WGZCc2VVaUUyOXNEcjZVWDRTVlhLS05HX2trVV9UZGxZOGo2WkhXMUtsUHNFS3lRSHM1R2pNc21GVnlhaWY1Ulh6a3VDak1oSkgxR1FHMnFQdkxna0NKNA?oc=5"
+     },
+     {
       "source": "The Guardian",
       "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5"
@@ -1062,23 +1062,18 @@
    },
    {
     "category": "notable",
-    "headline": "The Gulf's next LNG challenge is confidence, not capacity",
-    "summary": "",
+    "headline": "Unifil begins final year in Lebanon",
+    "summary": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL.",
     "sources": [
      {
-      "source": "The National",
-      "title": "The Gulf's next LNG challenge is confidence, not capacity",
-      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/the-gulfs-next-lng-challenge-is-confidence-not-capacity/"
+      "source": "France24",
+      "title": "Unifil begins final year in Lebanon",
+      "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon"
      },
      {
-      "source": "Arab News",
-      "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkxQdzlJQ2hTZ2JrbXR5YU0wYnh3MU9xUUc2RHU3MDN5ZTRWVjV6STBsdXQxNVRhRHRLUnRCMVZOM1JtcUUyeW55eU12aElSY3JxaG9pbUE1RmltWjFudzBoNUpDNWpWbHVrWDhqdWNJWmJ3LVdDWXB4dkNXeWRBQ2pMQUdwQzlMVVFpVm94VXFRNHgxUmkwcHh0aEFHVk03d1pqNHZtVE9VMi1oSnNZOWREZE9pNGUz?oc=5"
-     },
-     {
-      "source": "Energynews.pro",
-      "title": "European Union bans long-term Russian LNG, grants pipeline gas a reprieve",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVNsOWJQTU1feTZSWHFJOURadTRWRVRYdGlUQllBMmptQV9ab2V4REN5Tjl5dWphWG80SldwUlBrNERHM2dwUk5FMXZLemdUMDBXQ2hUQTdaQnItcmNabHNJZUlseUl0TVRoQ09ueElVYmRULVlmVHU0Q1FXSVUyNGh1aWpjUk5FZkZoRE02Q29qdmthU2liQmNoUQ?oc=5"
+      "source": "DW",
+      "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+      "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf"
      }
     ]
    }
@@ -1185,9 +1180,9 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
      },
      {
-      "source": "ET Enterprise AI",
-      "title": "Anthropic apologises over sharing Claude users' chat, location data: Report",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUXRsQzJoVTJFOUQyem1iYnlfLTFocTlsRnpXTGJtanpXYnV3eHY3OFA5cm1WYWE5Qmkzdy1sVmQ5Y2FUWGd1Skx5ZVpiaEkxTzBJcG5ZXzY3MWN6MWM2WFVhMHV1aWJfNjhZX0hUd1k2Wi15eXNycEpULXRJZmxKcU5qaXBGbFZmS0pzaE5lUGlPWldpUUJzY0JMRHk0SkpsNERfUHJ0RElCMUdZT1JXVWVReldKWmVXdHBwdkVvem0yeUQyVTVQcVFQX281ZmpCajJGeHhTSWEteDM3b1A40gHkAUFVX3lxTFAyWDVxU0pvcTUxX3ptN0k4VzhzYWYxQUV6WWNaUEhmcEJfZTg3OEs5M005aEQ3UzQ4R2F0aTdDVU84RzVQSkZrbjg3d3NXZnBFb0N3RGl3WlVFelhwdGU1LUFrUU1MdUQwZ0UtajRRcWtnSm14QUFLc2NZUng4MlN0TUwtdHdnSG9udmRLUkR2bHNzSmZZaWQxeDBsMm9Pd1RtSHdib0JjbzVIb0ZPeDYyUEhGTUh5QXU0T25LNnJtZkRtVkJWNUlaWXdIYVFLamx5SHFBd3Vxajh4T0lQbXVHcU9zMg?oc=5"
+      "source": "Bloomberg",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5"
      },
      {
       "source": "NDTV Profit",
@@ -1301,8 +1296,8 @@
   ]
  },
  "stats": {
-  "headlines": 324,
+  "headlines": 339,
   "feeds": 45,
-  "feedsFailed": 1
+  "feedsFailed": 0
  }
 }
