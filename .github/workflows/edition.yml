@@ -2,12 +2,11 @@ name: Morning edition
 
 on:
   schedule:
-    # GitHub often starts scheduled runs hours late (or drops them), so try
-    # three times at off-peak minutes. Later runs skip once today's edition
-    # exists, so only one run a day calls the API.
-    - cron: "17 4 * * *"
-    - cron: "13 5 * * *"
-    - cron: "11 6 * * *"
+    # GitHub starts scheduled runs anywhere from on time to nine hours late.
+    # So ask hourly from the evening before: the first run to actually start
+    # after 05:00 London builds the edition, and the rest skip in seconds.
+    - cron: "17 19-23 * * *"
+    - cron: "17 0-7 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -23,16 +22,26 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # latest commit, not the one from when a late run was queued
 
-      # Scheduled runs skip if today's (London date) edition is already built;
-      # manual runs always rebuild.
+      # Scheduled runs wait for 05:00 London and skip once a curated edition
+      # exists. A ranked (no-AI) one is retried, but only replaced by a curated
+      # one. Manual runs always rebuild.
       - name: Check for today's edition
         id: check
         run: |
           f="docs/editions/$(TZ=Europe/London date +%F).json"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "$f" ]; then
-            echo "$f already exists, skipping"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$(TZ=Europe/London date +%-H)" -lt 5 ]; then
+              echo "Too early, skipping"
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            elif [ -f "$f" ] && [ "$(jq -r .mode "$f")" = "ai" ]; then
+              echo "$f is already curated, skipping"
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            elif [ -f "$f" ]; then
+              echo "args=--upgrade" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - uses: actions/setup-node@v4
@@ -50,7 +59,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Optional repo variable to switch model, e.g. claude-sonnet-5-5
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-        run: node scripts/build-edition.mjs
+        run: node scripts/build-edition.mjs --pool pool.json ${{ steps.check.outputs.args }}
+
+      # Every headline that was fetched, for curating an edition by hand.
+      - uses: actions/upload-artifact@v4
+        if: steps.check.outputs.skip != 'true'
+        with:
+          name: pool
+          path: pool.json
+          retention-days: 7
 
       - name: Commit edition
         if: steps.check.outputs.skip != 'true'
@@ -62,5 +79,6 @@ jobs:
             echo "Nothing to commit"
           else
             git commit -m "Edition $(TZ=Europe/London date +%F)"
+            git pull --rebase --quiet
             git push
           fi

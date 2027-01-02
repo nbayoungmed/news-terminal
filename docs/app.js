@@ -7,10 +7,7 @@
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 
-  const state = { index: null, edition: null, tab: "markets" };
-  try {
-    state.tab = localStorage.getItem("tab") || "markets";
-  } catch {}
+  const state = { index: null, edition: null, tab: "today" };
 
   // ---------- formatting ----------
   const dir = (v) => (v == null || Number.isNaN(v) ? "flat" : v > 0 ? "up" : v < 0 ? "down" : "flat");
@@ -36,49 +33,70 @@
     return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="${colour}" stroke-width="1.4" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="${pts}"/></svg>`;
   }
 
+  // A yield's move is quoted in basis points, not as a percentage of itself.
+  const isYield = (a) => a.symbol === "^TNX";
+  const change = (a, key) => {
+    const v = a[key];
+    if (v == null) return null;
+    return isYield(a) ? (a.price - a.price / (1 + v / 100)) * 100 : v;
+  };
+  const changeText = (a, key) => {
+    const v = change(a, key);
+    if (v == null) return "—";
+    return isYield(a) ? `${v > 0 ? "+" : ""}${Math.round(v)}bp` : pctText(v);
+  };
+  const fmtChange = (a, key, cls = "") => `<span class="${dir(change(a, key))} ${cls}">${changeText(a, key)}</span>`;
+  const priceText = (a) => (isYield(a) ? `${fmtNum(a.price, 2)}%` : fmtNum(a.price));
+
   // ---------- building blocks ----------
   const TAGS = {
-    political: "POLITICAL", financial: "FINANCIAL", notable: "NOTABLE",
-    markets: "MARKETS", economy: "ECONOMY", companies: "COMPANIES",
-    energy: "ENERGY", ai: "AI", tech: "TECH",
+    political: "Politics", financial: "Finance", notable: "Notable",
+    markets: "Markets", economy: "Economy", companies: "Companies",
+    energy: "Energy", ai: "AI", tech: "Tech",
   };
+  const SECTIONS = { us: "United States", uk: "United Kingdom", europe: "Europe", middle_east: "Middle East", markets: "Markets", energy: "Energy and power", ai: "AI", tech: "Tech" };
 
-  function sourcesHtml(sources) {
-    const n = sources?.length || 0;
-    if (!n) return "";
-    const names = [...new Set(sources.map((s) => s.source))];
-    const shown = names.slice(0, 3).join(" · ") + (names.length > 3 ? ` +${names.length - 3}` : "");
-    return `<details><summary><b>${n} source${n === 1 ? "" : "s"}</b><span>${esc(shown)}</span></summary><ul>${sources
-      .map((src) => `<li><span class="src">${esc(src.source)}</span><a href="${esc(safeUrl(src.link))}" target="_blank" rel="noopener">${esc(src.title)}</a></li>`)
+  const outletNames = (s) => [...new Set((s.sources || []).map((x) => x.source))];
+
+  function sourcesHtml(s) {
+    const names = outletNames(s);
+    if (!names.length) return "";
+    const link = (src) => `href="${esc(safeUrl(src.link))}" target="_blank" rel="noopener"`;
+    if (names.length === 1) return `<div class="srcs"><a ${link(s.sources[0])}>${esc(names[0])}</a></div>`;
+    const shown = names.slice(0, 3).join(", ") + (names.length > 3 ? ` and ${names.length - 3} more` : "");
+    return `<details class="srcs"><summary>${esc(shown)}</summary><ul>${s.sources
+      .map((src) => `<li><a ${link(src)}><b>${esc(src.source)}</b> ${esc(src.title)}</a></li>`)
       .join("")}</ul></details>`;
   }
 
-  function storyHtml(s) {
+  // The headline opens the first source; the list under it has the rest.
+  const headlineHtml = (s) =>
+    s.sources?.length ? `<a href="${esc(safeUrl(s.sources[0].link))}" target="_blank" rel="noopener">${esc(s.headline)}</a>` : esc(s.headline);
+
+  function storyHtml(s, { label, level = 3 } = {}) {
+    const tag = label ?? (state.edition.mode === "fallback" ? "" : TAGS[s.category] || s.category);
     return `<article class="story">
-      <span class="tag ${esc(s.category)}">${TAGS[s.category] || esc(s.category).toUpperCase()}</span>
-      <h3>${esc(s.headline)}</h3>
+      ${tag ? `<div class="tag ${esc(s.category)}">${esc(tag)}</div>` : ""}
+      <h${level}>${headlineHtml(s)}</h${level}>
       ${s.summary ? `<p>${esc(s.summary)}</p>` : ""}
-      ${sourcesHtml(s.sources)}
+      ${sourcesHtml(s)}
     </article>`;
   }
 
-  const sourceCount = (stories) => (stories || []).reduce((n, s) => n + (s.sources?.length || 0), 0);
-  const plural = (n, word) => `${n} ${n === 1 ? word : word === "story" ? "stories" : word + "s"}`;
-
-  function panel(title, body, { meta = "", cls = "", ruled = false, foot = "" } = {}) {
+  function panel(title, body, { meta = "", cls = "", foot = "" } = {}) {
     return `<section class="panel ${cls}">
-      <h2 class="panel-head${ruled ? " ruled" : ""}"><span>${title}</span>${meta ? `<span class="dim">${meta}</span>` : ""}</h2>
+      <h2 class="panel-head"><span>${title}</span>${meta ? `<span class="dim">${meta}</span>` : ""}</h2>
       ${body}
       ${foot ? `<div class="panel-foot">${foot}</div>` : ""}
     </section>`;
   }
 
-  function storiesPanel(title, stories, opts = {}) {
-    const body = stories?.length
-      ? `<div class="panel-body">${stories.map(storyHtml).join("")}</div>`
-      : `<div class="panel-body"><div class="empty">Nothing significant this morning.</div></div>`;
-    const meta = stories?.length ? `${plural(stories.length, "story")} · ${plural(sourceCount(stories), "source")}` : "";
-    return panel(title, body, { ruled: true, meta, ...opts });
+  // One row per section: its name on the left, its stories side by side.
+  function storyRow(title, stories) {
+    return `<section class="row span-2">
+      <h2>${title}</h2>
+      ${stories?.length ? `<div class="row-stories">${stories.map((s) => storyHtml(s)).join("")}</div>` : '<p class="empty">Nothing significant this morning.</p>'}
+    </section>`;
   }
 
   function notesFoot(assets) {
@@ -93,21 +111,21 @@
     const rows = (assets || [])
       .map((a) => {
         if (a.error) return `<tr><td><span class="name">${esc(a.label)}</span></td><td colspan="6" class="dim">unavailable</td></tr>`;
-        const sub = [a.unit, a.sub].filter(Boolean).join(" · ");
+        const sub = [isYield(a) ? "" : a.unit, a.sub].filter(Boolean).join(", ");
         return `<tr>
           <td><span class="name">${esc(a.label)}</span>${sub ? `<span class="sub">${esc(sub)}</span>` : ""}</td>
-          <td>${fmtNum(a.price)}</td>
-          <td>${fmtPct(a.d1, "d1")}</td>
-          ${showW1 ? `<td class="hide-sm">${fmtPct(a.w1)}</td>` : ""}
-          <td>${fmtPct(a.m1)}</td>
-          <td class="hide-sm">${fmtPct(a.ytd)}</td>
+          <td>${priceText(a)}</td>
+          <td>${fmtChange(a, "d1", "d1")}</td>
+          ${showW1 ? `<td class="hide-sm">${fmtChange(a, "w1")}</td>` : ""}
+          <td>${fmtChange(a, "m1")}</td>
+          <td class="hide-sm">${fmtChange(a, "ytd")}</td>
           <td class="hide-sm">${sparkline(a.spark, { ref: a.m1 ?? undefined })}</td>
         </tr>`;
       })
       .join("");
-    return `<div class="scroll-x"><table class="mkt"><thead><tr><th>NAME</th><th>LAST</th><th>1D</th>${
+    return `<div class="scroll-x"><table class="mkt"><thead><tr><th>Name</th><th>Last</th><th>1D</th>${
       showW1 ? '<th class="hide-sm">1W</th>' : ""
-    }<th>1M</th><th class="hide-sm">YTD</th><th class="hide-sm">1M CHART</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }<th>1M</th><th class="hide-sm">YTD</th><th class="hide-sm">1M chart</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   }
 
   function tilesHtml(e) {
@@ -118,10 +136,10 @@
       .filter(Boolean)
       .map(
         (a) => `<div class="tile">
-          <div class="tile-top"><span class="tile-name">${esc(a.label)}</span><span class="tile-ytd">YTD ${fmtPct(a.ytd)}</span></div>
+          <div class="tile-top"><span class="tile-name">${esc(a.label)}</span>${a.ytd == null ? "" : `<span class="tile-ytd">YTD ${fmtPct(a.ytd)}</span>`}</div>
           <div class="tile-px"><span class="px">${fmtNum(a.price)}</span><span class="chg ${dir(a.d1)}">${arrow(a.d1)} ${pctText(a.d1)}</span></div>
           ${sparkline(a.spark, { cls: "", ref: a.d1 })}
-          <div class="tile-foot">1 MONTH${a.sub ? ` · ${esc(a.sub).toUpperCase()}` : ""}</div>
+          <div class="tile-foot">One month${a.sub ? `, ${esc(a.sub)}` : ""}</div>
         </div>`
       )
       .join("");
@@ -136,9 +154,8 @@
         const price = m.price == null ? "" : pence ? `${fmtNum(m.price, m.price >= 100 ? 0 : 1)}p` : `$${fmtNum(m.price, 2)}`;
         return `<div class="mover">
           <div class="mover-row"><span class="t">${esc(m.ticker)}${
-            m.shariah ? '<span class="shariah" title="In the S&amp;P 500 Shariah (SPUS holdings)">☪</span>' : ""
-          }</span><span class="d ${dir(m.d1)}">${pctText(m.d1)}</span></div>
-          <div class="mover-sub"><span>${esc(m.name)}</span><span>${price}</span></div>
+            m.shariah ? '<span class="shariah" title="Shariah-compliant (SPUS holding)">☪</span>' : ""
+          }</span><span class="n">${esc(m.name)}</span><span class="p">${price}</span><span class="d ${dir(m.d1)}">${pctText(m.d1)}</span></div>
           <div class="bar"><i class="${dir(m.d1)}" style="width:${w}%"></i></div>
           ${m.note ? `<div class="mover-note">${esc(m.note)}</div>` : ""}
         </div>`;
@@ -147,80 +164,119 @@
   }
 
   function moversPanel(title, idx, opts = {}) {
-    if (!idx) return panel(title, '<div class="panel-body"><div class="empty">Movers unavailable this morning.</div></div>', { ruled: true });
+    if (!idx) return panel(title, '<div class="panel-body"><div class="empty">Movers unavailable this morning.</div></div>');
     const max = Math.max(1, ...[...(idx.gainers || []), ...(idx.losers || [])].map((m) => Math.abs(m.d1 || 0)));
-    const meta = [opts.legend ? "☪ Shariah-compliant" : "", idx.coverage ? `${idx.coverage} stocks` : "", opts.pence ? "pence" : ""]
-      .filter(Boolean)
-      .join(" · ");
+    const meta = opts.legend ? "☪ Shariah-compliant" : "";
     return panel(
       title,
       `<div class="movers">
-        <div><h4>TOP GAINERS</h4>${moverList(idx.gainers, max, opts)}</div>
-        <div><h4>TOP LOSERS</h4>${moverList(idx.losers, max, opts)}</div>
+        <div><h3>Gainers</h3>${moverList(idx.gainers, max, opts)}</div>
+        <div><h3>Losers</h3>${moverList(idx.losers, max, opts)}</div>
       </div>`,
-      { ruled: true, meta }
+      { meta }
     );
   }
 
   function calendarHtml(cal) {
-    if (!cal?.length) return '<div class="panel-body"><div class="empty">No scheduled events flagged in this morning\'s coverage.</div></div>';
     return `<ul class="cal">${cal
       .map((c) => {
         const m = /^(\w{3})\w*\s+(\d{1,2})\b/.exec(c.when || "");
         const date = m
-          ? `<div class="cal-date"><small>${esc(m[1].toUpperCase())}</small><strong>${esc(m[2])}</strong></div>`
+          ? `<div class="cal-date"><small>${esc(m[1])}</small><strong>${esc(m[2])}</strong></div>`
           : `<div class="cal-date text">${esc(c.when)}</div>`;
         return `<li>${date}<div class="cal-event">${esc(c.event)}</div></li>`;
       })
       .join("")}</ul>`;
   }
 
-  function storySection(title, stories) {
-    if (!stories?.length) return "";
-    return `<section class="span-2">
-      <div class="section-head"><h2>${title}</h2><span>${plural(stories.length, "story")} · ${plural(sourceCount(stories), "source")}</span></div>
-      <div class="story-grid">${stories.map(storyHtml).join("")}</div>
-    </section>`;
+  // ---------- tabs ----------
+  const allStories = (e) => [
+    ...Object.entries(e.world || {}).flatMap(([k, v]) => v.map((s) => ({ ...s, section: k }))),
+    ...(e.markets.stories || []).map((s) => ({ ...s, section: "markets" })),
+    ...Object.entries(e.energyTech || {}).flatMap(([k, v]) => v.map((s) => ({ ...s, section: k }))),
+  ];
+
+  // The most widely covered stories, taking at most two from any one section.
+  function topStories(e, n) {
+    const taken = {};
+    const seen = new Set();
+    return allStories(e)
+      .map((s, i) => ({ s, i, n: outletNames(s).length }))
+      .sort((a, b) => b.n - a.n || a.i - b.i)
+      .filter(({ s }) => {
+        if (seen.has(s.headline) || (taken[s.section] || 0) >= 2) return false;
+        seen.add(s.headline);
+        taken[s.section] = (taken[s.section] || 0) + 1;
+        return true;
+      })
+      .slice(0, n)
+      .map(({ s }) => s);
   }
 
-  // ---------- tabs ----------
+  const closeDate = (e) => {
+    const asOf = e.markets.indices?.find((a) => a.asOf)?.asOf;
+    return asOf ? new Date(`${asOf}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) : "";
+  };
+
+  function glanceHtml(e) {
+    const m = e.markets;
+    const all = [...(m.indices || []), ...(m.commodities || []), ...(m.rates_fx || [])];
+    const rows = ["^GSPC", "SPUS", "^IXIC", "^FTSE", "^TASI.SR", "GC=F", "BZ=F", "GBPUSD=X", "^TNX"]
+      .map((sym) => all.find((a) => a.symbol === sym && !a.error))
+      .filter(Boolean)
+      .map((a) => `<tr><td>${esc(a.label)}</td><td class="sp">${sparkline(a.spark, { ref: a.m1 ?? undefined })}</td><td>${priceText(a)}</td><td>${fmtChange(a, "d1", "d1")}</td></tr>`)
+      .join("");
+    const close = closeDate(e);
+    return panel("Markets", `${m.summary ? `<p class="session">${esc(m.summary)}</p>` : ""}<table class="glance"><tbody>${rows}</tbody></table>
+      <button class="more" data-go="markets">All markets and movers</button>`, { meta: close ? `Close, ${esc(close)}` : "" });
+  }
+
+  function renderToday(e) {
+    const written = e.mode === "ai" && e.headlineOfDay;
+    const top = topStories(e, 9);
+    // Curated editions open with the editor's line; ranked ones with the top story itself.
+    const match = written ? null : top.find((s) => s.headline === e.headlineOfDay) || top[0];
+    const list = top.filter((s) => s !== match).slice(0, 8);
+    // Highlight figures like $1tn, £3.2bn, 2.4%, $118 in the headline.
+    const figures = (t) =>
+      esc(t).replace(/[$£€]?\d[\d,.]*(?:\s?(?:tn|bn|m|bps|%))?/g, (fig) => (/[$£€%]|tn|bn|bps|\d[,.]\d/.test(fig) ? `<span class="fig">${fig}</span>` : fig));
+    const lead = written
+      ? `<div class="lead"><h1>${figures(e.headlineOfDay)}</h1></div>`
+      : match
+        ? `<div class="lead"><h1>${headlineHtml(match)}</h1>${match.summary ? `<p>${esc(match.summary)}</p>` : ""}${sourcesHtml(match)}</div>`
+        : "";
+    const cal = e.markets.calendar;
+    return `<div class="front span-2">
+      <div class="front-main">
+        ${lead}
+        <div class="top-list">${list.map((s) => storyHtml(s, { label: SECTIONS[s.section], level: 2 })).join("")}</div>
+      </div>
+      <aside class="front-side">
+        ${glanceHtml(e)}
+        ${cal?.length ? panel("Coming up", calendarHtml(cal)) : ""}
+      </aside>
+    </div>`;
+  }
+
   function renderMarkets(e) {
     const m = e.markets;
+    const cal = m.calendar?.length;
     return [
       tilesHtml(e),
-      panel("INDICES", assetTable(m.indices), { meta: "prev. close", foot: notesFoot(m.indices) }),
-      panel("COMMODITIES", assetTable(m.commodities), { meta: "front month", foot: notesFoot(m.commodities) }),
-      moversPanel("S&amp;P 500 MOVERS", m.movers?.sp500, { legend: true }),
-      moversPanel("FTSE 100 MOVERS", m.movers?.ftse100, { pence: true }),
-      panel("RATES &amp; FX", assetTable(m.rates_fx, { cols: ["ytd", "spark"] }), { foot: notesFoot(m.rates_fx) }),
-      panel("ON THE CALENDAR", calendarHtml(m.calendar), { ruled: true }),
-      storySection("MARKET STORIES", m.stories),
+      m.summary ? `<p class="session wide span-2">${esc(m.summary)}</p>` : "",
+      m.stories?.length ? storyRow("Market stories", m.stories) : "",
+      panel("Indices", assetTable(m.indices), { meta: closeDate(e) ? `Close, ${esc(closeDate(e))}` : "", foot: notesFoot(m.indices) }),
+      panel("Commodities", assetTable(m.commodities), { meta: "Front-month futures", foot: notesFoot(m.commodities) }),
+      moversPanel("S&amp;P 500 movers", m.movers?.sp500, { legend: true }),
+      moversPanel("FTSE 100 movers", m.movers?.ftse100, { pence: true }),
+      panel("Rates and FX", assetTable(m.rates_fx, { cols: ["ytd", "spark"] }), { foot: notesFoot(m.rates_fx), cls: cal ? "" : "span-2" }),
+      cal ? panel("Coming up", calendarHtml(m.calendar)) : "",
     ].join("");
   }
 
-  const LEGEND = `<div class="legend span-2" aria-hidden="true">
-    <span><i style="background:var(--pol)"></i>POLITICAL</span>
-    <span><i style="background:var(--fin)"></i>FINANCIAL</span>
-    <span><i style="background:var(--note)"></i>NOTABLE</span>
-  </div>`;
-
-  function renderWorld(e) {
-    return [
-      LEGEND,
-      storiesPanel("UNITED STATES", e.world.us),
-      storiesPanel("UNITED KINGDOM", e.world.uk),
-      storiesPanel("EUROPE", e.world.europe),
-      storiesPanel("MIDDLE EAST", e.world.middle_east),
-    ].join("");
-  }
-
-  function renderEnergyTech(e) {
-    return [
-      storiesPanel("ENERGY &amp; POWER", e.energyTech.energy, { cls: "span-2" }),
-      storiesPanel("AI", e.energyTech.ai),
-      storiesPanel("TECH", e.energyTech.tech),
-    ].join("");
-  }
+  const rows = (group, keys) => keys.map((k) => storyRow(SECTIONS[k], group[k])).join("");
+  const renderWorld = (e) => rows(e.world, ["uk", "us", "europe", "middle_east"]);
+  const renderEnergyTech = (e) => rows(e.energyTech, ["energy", "ai", "tech"]);
 
   function renderTicker(e) {
     const short = {
@@ -232,64 +288,60 @@
     const items = Object.keys(short)
       .map((sym) => all.find((a) => a.symbol === sym && !a.error))
       .filter(Boolean)
-      .map((a) => `<span class="tick"><b>${short[a.symbol]}</b>${fmtNum(a.price)} ${fmtPct(a.d1)}</span>`)
+      .map((a) => `<span class="tick"><b>${short[a.symbol]}</b>${priceText(a)} ${fmtChange(a, "d1")}</span>`)
       .join("");
     // Two identical copies so the scroll can loop seamlessly (animation moves by -50%).
     $("#ticker").innerHTML = items ? `${items}<span class="ticker-copy" aria-hidden="true">${items}</span>` : "";
   }
 
-  const count = (lists) => lists.reduce((n, l) => n + (l?.length || 0), 0);
+  const londonToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+
+  function noticeText(e) {
+    const notes = [];
+    if (e.date === state.index.latest && e.date < londonToday()) notes.push("Today's edition isn't out yet. This is the most recent one.");
+    if (e.mode !== "ai") {
+      const err = e.error || "";
+      const why = /^401|authentication|No API key/i.test(err)
+        ? "The Claude API key isn't working"
+        : /credit|billing|^402/i.test(err)
+          ? "The Claude API account is out of credit"
+          : "Claude couldn't curate this edition";
+      notes.push(
+        e.mode === "ranked"
+          ? `${why}, so stories are ranked by how many outlets carry them.`
+          : `${why}, so these are the latest headlines, unranked.`
+      );
+    }
+    return notes.join(" ");
+  }
 
   function render() {
     const e = state.edition;
     if (!e) return;
-    $("#date-label").textContent = e.dateLabel;
+    const shortDate = new Date(`${e.date}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+    $("#date-label").textContent = shortDate;
+    $("#date-select").value = e.date;
     const t = new Date(e.generatedAt).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
-    $("#edition-info").textContent = `Edition ${t} UK${e.mode === "ai" ? "" : " · unranked"}`;
-    $("#status").innerHTML = e.stats ? `<span>${e.stats.headlines} headlines · ${e.stats.feeds} feeds</span>` : "";
-
-    const banner = $("#banner");
-    banner.hidden = e.mode === "ai";
-    banner.textContent = e.mode === "ai" ? "" : `AI curation unavailable (${e.error || "unknown error"}) — showing latest headlines unranked.`;
-
-    // Highlight figures like $1tn, £3.2bn, 2.4%, $118 in the headline.
-    $("#hod").innerHTML = esc(e.headlineOfDay || "").replace(
-      /[$£€]?\d[\d,.]*(?:\s?(?:tn|bn|m|bps|%))?/g,
-      (fig) => (/[$£€%]|tn|bn|bps|\d[,.]\d/.test(fig) ? `<span class="fig">${fig}</span>` : fig)
-    );
-    $(".lead-hod").hidden = !e.headlineOfDay;
-    const m = e.markets;
-    const asOf = m.indices?.find((a) => a.asOf)?.asOf;
-    const asOfLabel = asOf ? new Date(`${asOf}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }).toUpperCase() : "";
-    const session = $("#session");
-    session.hidden = !m.summary;
-    session.innerHTML = m.summary
-      ? `<h2 class="panel-head" style="padding:0 0 10px"><span>THE SESSION</span>${asOfLabel ? `<span class="dim">CLOSE ${esc(asOfLabel)}</span>` : ""}</h2><p>${esc(m.summary)}</p>`
-      : "";
-    $(".lead").classList.toggle("solo", !m.summary || !e.headlineOfDay);
+    $("#edition-info").textContent = `Built at ${t}`;
+    const ok = e.stats.feeds - (e.stats.feedsFailed || 0);
+    $("#status").textContent = `${e.stats.headlines} headlines from ${ok} feeds`;
+    const notice = noticeText(e);
+    $("#notice").hidden = !notice;
+    $("#notice").textContent = notice;
     renderTicker(e);
 
-    const counts = {
-      markets: "",
-      world: count(Object.values(e.world || {})),
-      energyTech: count(Object.values(e.energyTech || {})),
-    };
-    $$(".tabs button").forEach((b) => {
-      b.setAttribute("aria-selected", String(b.dataset.tab === state.tab));
-      b.querySelector(".count").textContent = counts[b.dataset.tab] || "";
-    });
-    $$(".bottombar button").forEach((b) => {
+    $$("[data-tab]").forEach((b) => {
       if (b.dataset.tab === state.tab) b.setAttribute("aria-current", "page");
       else b.removeAttribute("aria-current");
     });
-
-    const renderers = { markets: renderMarkets, world: renderWorld, energyTech: renderEnergyTech };
-    $("#content").innerHTML = (renderers[state.tab] || renderMarkets)(e);
+    const renderers = { today: renderToday, markets: renderMarkets, world: renderWorld, energyTech: renderEnergyTech };
+    $("#content").innerHTML = renderers[state.tab](e);
 
     const i = state.index.dates.indexOf(e.date);
     $("#prev").disabled = i < 0 || i >= state.index.dates.length - 1;
     $("#next").disabled = i <= 0;
-    $("#footer").textContent = `${e.stats.headlines} headlines scanned from ${e.stats.feeds} feeds${e.model ? ` · curated by ${e.model}` : ""} · market data delayed, previous close`;
+    const failed = e.stats.feedsFailed ? `, ${e.stats.feedsFailed} feeds unavailable` : "";
+    $("#footer").textContent = `${e.stats.headlines} headlines scanned${failed}. ${e.model ? `Curated by ${e.model}. ` : ""}Prices are delayed.`;
   }
 
   // ---------- data ----------
@@ -300,7 +352,15 @@
   }
 
   async function loadEdition(date) {
-    state.edition = await getJson(`editions/${date}.json`);
+    try {
+      state.edition = await getJson(`editions/${date}.json`);
+    } catch (err) {
+      if (!state.edition) throw err;
+      $("#date-select").value = state.edition.date;
+      $("#notice").hidden = false;
+      $("#notice").textContent = "That edition couldn't be loaded. Check your connection and try again.";
+      return;
+    }
     history.replaceState(null, "", date === state.index.latest ? location.pathname : `#${date}`);
     render();
   }
@@ -311,38 +371,65 @@
     if (i >= 0 && i < dates.length) loadEdition(dates[i]);
   }
 
-  function setTab(tab) {
-    state.tab = tab;
-    try {
-      localStorage.setItem("tab", tab);
-    } catch {}
-    render();
-    const tabs = $(".tabs");
-    const top = tabs && tabs.offsetParent ? tabs.getBoundingClientRect().top + window.scrollY - 8 : 0;
-    if (window.scrollY > top) window.scrollTo(0, top);
+  async function loadIndex() {
+    state.index = await getJson("editions/index.json");
+    $("#date-select").innerHTML = state.index.dates
+      .map((d) => `<option value="${esc(d)}">${new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</option>`)
+      .join("");
   }
 
+  // The installed app can stay open overnight, so look for a new edition on return.
+  async function refresh() {
+    if (document.visibilityState !== "visible" || !state.index || !state.edition) return;
+    const wasLatest = state.edition.date === state.index.latest;
+    try {
+      await loadIndex();
+      if (wasLatest) {
+        const before = state.edition.generatedAt;
+        const fresh = await getJson(`editions/${state.index.latest}.json`);
+        if (fresh.generatedAt !== before) {
+          state.edition = fresh;
+          render();
+          window.scrollTo(0, 0);
+        }
+      }
+      $("#date-select").value = state.edition.date;
+    } catch {}
+  }
+  document.addEventListener("visibilitychange", refresh);
+
+  function setTab(tab) {
+    if (!state.edition) return;
+    state.tab = tab;
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  $("#date-select").addEventListener("change", (ev) => loadEdition(ev.target.value));
+  $("#content").addEventListener("click", (ev) => {
+    const go = ev.target.closest("[data-go]");
+    if (go) setTab(go.dataset.go);
+  });
   $$("[data-tab]").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
   $("#prev").addEventListener("click", () => step(1));
   $("#next").addEventListener("click", () => step(-1));
   document.addEventListener("keydown", (ev) => {
     if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
     if (ev.target.closest?.("input, textarea, select")) return;
-    if (ev.key === "1") setTab("markets");
-    else if (ev.key === "2") setTab("world");
-    else if (ev.key === "3") setTab("energyTech");
+    const tab = { 1: "today", 2: "world", 3: "markets", 4: "energyTech" }[ev.key];
+    if (tab) setTab(tab);
     else if (ev.key === "ArrowLeft") step(1);
     else if (ev.key === "ArrowRight") step(-1);
   });
 
   (async () => {
     try {
-      state.index = await getJson("editions/index.json");
+      await loadIndex();
       const wanted = location.hash.slice(1);
       await loadEdition(state.index.dates.includes(wanted) ? wanted : state.index.latest);
     } catch (err) {
       $("#date-label").textContent = "No edition available";
-      $("#content").innerHTML = `<div class="empty span-2">Couldn't load today's edition (${esc(err.message)}).</div>`;
+      $("#content").innerHTML = `<div class="empty span-2">The edition couldn't be loaded. Check your connection and reload. (${esc(err.message)})</div>`;
     }
   })();
 

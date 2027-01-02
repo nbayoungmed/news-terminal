@@ -1,7 +1,8 @@
 // Network-first for everything (the files are tiny), falling back to the
 // cache when offline, so updates and new editions show up straight away.
-const CACHE = "newsterm-v2";
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
+const CACHE = "newsterm-v3";
+const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png",
+  ...["sans", "mono"].flatMap((f) => [400, 500, 600].map((w) => `fonts/plex-${f}-${w}.woff2`))];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -1,6 +1,5 @@
 // Turns the raw headline pool + market data into a morning edition.
-// curateWithClaude() asks Claude to pick and summarise the stories;
-// curateFallback() is a no-AI version used when the API is unavailable.
+// The no-AI version, used when the API is unavailable, is in rank.mjs.
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import * as z from "zod";
@@ -80,7 +79,7 @@ function marketText(snapshots, movers) {
   const lines = Object.values(snapshots)
     .flat()
     .filter((a) => !a.error)
-    .map((a) => `${a.symbol} ${a.label}: ${a.price.toFixed(2)} (1D ${f(a.d1)}, 1M ${f(a.m1)}, YTD ${f(a.ytd)})`);
+    .map((a) => `${a.symbol} ${a.label}: ${a.price.toFixed(2)}${a.unit === "%" ? "% (changes are relative, not percentage points)" : ""} (1D ${f(a.d1)}, 1M ${f(a.m1)}, YTD ${f(a.ytd)})`);
   const mv = (label, side) =>
     `${label}: ` + side.map((m) => `${m.ticker} ${m.name} ${f(m.d1)}`).join("; ");
   if (movers) {
@@ -111,27 +110,4 @@ export async function curateWithClaude({ items, snapshots, movers, dateLabel }) 
   if (response.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
   if (!response.parsed_output) throw new Error("Claude returned output that did not match the schema");
   return { draft: response.parsed_output, usage: response.usage, model: response.model };
-}
-
-// No-AI fallback: newest distinct headlines per section, using feed descriptions.
-export function curateFallback({ items }) {
-  const pick = (section, n, category) =>
-    items
-      .filter((it) => it.section === section)
-      .sort((a, b) => Date.parse(b.published || 0) - Date.parse(a.published || 0))
-      .slice(0, n)
-      .map((it) => ({ category, headline: it.title, summary: it.desc, item_ids: [it.id] }));
-  return {
-    draft: {
-      headline_of_day: "", // the app shows a banner explaining the fallback
-      markets: { summary: "", stories: pick("markets", 3, "markets"), asset_notes: [], mover_notes: [], calendar: [] },
-      world: {
-        us: pick("us", 3, "notable"),
-        uk: pick("uk", 3, "notable"),
-        europe: pick("europe", 3, "notable"),
-        middle_east: pick("middle_east", 3, "notable"),
-      },
-      energy_tech: { energy: pick("energy", 3, "energy"), ai: pick("ai", 3, "ai"), tech: pick("tech", 3, "tech") },
-    },
-  };
 }

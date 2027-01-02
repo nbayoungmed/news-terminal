@@ -1,9 +1,10 @@
 // Pulls the last ~30 hours of headlines from the RSS feeds in config/feeds.json.
 import fs from "node:fs";
 import Parser from "rss-parser";
+import { outlet } from "./rank.mjs";
 
 const UA = "Mozilla/5.0 (compatible; NewsTerminal/1.0; personal morning briefing)";
-const parser = new Parser({ timeout: 15000, headers: { "User-Agent": UA } });
+const parser = new Parser({ timeout: 15000, headers: { "User-Agent": UA }, customFields: { item: ["source"] } });
 
 const MAX_PER_FEED = 15;
 const MAX_AGE_HOURS = 30;
@@ -35,8 +36,11 @@ async function fetchFeed(section, feed) {
       let title = clean(it.title);
       let source = feed.source;
       if (feed.url.includes("news.google.com")) {
+        const named = clean(typeof it.source === "string" ? it.source : it.source?._);
         const m = title.match(/^(.*) - ([^-]+)$/);
-        if (m) [title, source] = [m[1].trim(), m[2].trim()];
+        if (named && title.endsWith(` - ${named}`)) [title, source] = [title.slice(0, -named.length - 3).trim(), named];
+        else if (m) [title, source] = [m[1].trim(), m[2].trim()];
+        source = source.replace(/^https?:\/\/(www\.)?|^www\.|\/$/g, "");
       }
       const desc = feed.url.includes("news.google.com") ? "" : clean(it.contentSnippet || it.content || it.summary);
       return {
@@ -66,7 +70,8 @@ export async function fetchAllFeeds(configPath) {
   const items = [];
   for (const r of results) {
     for (const it of r.items) {
-      const key = it.title.toLowerCase();
+      // Same headline from a different outlet still counts as coverage.
+      const key = `${outlet(it.source)}|${it.title.toLowerCase()}`;
       if (seen.has(key)) continue;
       seen.add(key);
       items.push({ id: `i${items.length}`, ...it });

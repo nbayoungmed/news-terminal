@@ -1,14 +1,16 @@
 // Builds today's edition: fetch feeds + markets -> curate -> write
 // docs/editions/<date>.json and update docs/editions/index.json.
-// Usage: node scripts/build-edition.mjs [--no-ai] [--pool <file>] [--draft <file>]
+// Usage: node scripts/build-edition.mjs [--no-ai] [--pool <file>] [--draft <file>] [--upgrade]
 //   --pool   reuse the headline pool saved in <file> (saved there if missing)
+//   --upgrade  only write if Claude curation works (retries a day that has a ranked edition)
 //   --draft  use a hand-written draft JSON instead of calling Claude (for testing)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchAllFeeds } from "./fetch.mjs";
 import { fetchSnapshots, fetchMovers } from "./markets.mjs";
-import { curateWithClaude, curateFallback, MODEL } from "./curate.mjs";
+import { curateWithClaude, MODEL } from "./curate.mjs";
+import { curateByCoverage } from "./rank.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const editionsDir = path.join(root, "docs", "editions");
@@ -84,9 +86,9 @@ async function main() {
   if (draftFile) {
     result = { draft: JSON.parse(fs.readFileSync(draftFile, "utf8")), model: "hand-written sample" };
   } else if (noAi) {
-    mode = "fallback";
+    mode = "ranked";
     error = "No API key configured";
-    result = curateFallback({ items });
+    result = curateByCoverage({ items, snapshots });
   } else {
     try {
       console.log(`Curating with ${MODEL}…`);
@@ -94,10 +96,23 @@ async function main() {
       const u = result.usage;
       console.log(`Tokens: ${u.input_tokens} in / ${u.output_tokens} out`);
     } catch (err) {
-      console.error("Claude curation failed, using fallback:", err.message);
-      mode = "fallback";
-      error = err.message;
-      result = curateFallback({ items });
+      console.error("Claude curation failed, ranking by coverage instead:", err.message);
+      // Shows on the run's summary page, so a dead key doesn't go unnoticed.
+      if (process.env.GITHUB_ACTIONS)
+        console.log(`::warning title=Claude curation failed::${err.message.replace(/\s+/g, " ").slice(0, 200)}`);
+      mode = "ranked";
+      error = err.status ? `${err.status} ${err.error?.error?.message || "API error"}` : err.message;
+      result = curateByCoverage({ items, snapshots });
+    }
+  }
+
+  // Never replace a curated edition with an unattended ranked one.
+  const outFile = path.join(editionsDir, `${londonDate}.json`);
+  if (mode !== "ai" && !process.argv.includes("--no-ai")) {
+    const existing = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")).mode : null;
+    if (existing === "ai" || (existing && process.argv.includes("--upgrade"))) {
+      console.log(`Keeping the existing ${existing} edition for ${londonDate}`);
+      process.exit(0);
     }
   }
 
@@ -130,7 +145,7 @@ async function main() {
   };
 
   fs.mkdirSync(editionsDir, { recursive: true });
-  fs.writeFileSync(path.join(editionsDir, `${londonDate}.json`), JSON.stringify(edition, null, 1));
+  fs.writeFileSync(outFile, JSON.stringify(edition, null, 1));
 
   // Rebuild the index from the files on disk, pruning old editions.
   const cutoff = new Date(now.getTime() - KEEP_DAYS * 86400000).toISOString().slice(0, 10);
