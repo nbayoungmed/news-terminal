@@ -1,13 +1,13 @@
 {
  "date": "2027-01-02",
  "dateLabel": "Saturday, 2 January 2027",
- "generatedAt": "2027-01-02T07:17:06.554Z",
- "mode": "fallback",
+ "generatedAt": "2027-01-02T07:59:01.947Z",
+ "mode": "ranked",
  "model": null,
- "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidBSpsMN68j9GwpdujY9\"}",
- "headlineOfDay": "",
+ "error": "401 invalid x-api-key",
+ "headlineOfDay": "US and Israel attack Iran again: What we know so far",
  "markets": {
-  "summary": "",
+  "summary": "The S&P 500 fell 0.9%, the Nasdaq fell 1.0% and the FTSE 100 rose 0.1%. Brent crude rose 3.8%, gold rose 1.8% and the pound against the dollar fell 0.2%.",
   "indices": [
    {
     "symbol": "^GSPC",
@@ -17,7 +17,7 @@
     "d1": -0.8979147159510533,
     "w1": -1.529186101953902,
     "m1": -1.871779913770966,
-    "ytd": null,
+    "ytd": 6.137022325341465,
     "spark": [
      7404.2002,
      7401.2598,
@@ -52,7 +52,7 @@
     "d1": -0.9406162389309055,
     "w1": -2.256599929481903,
     "m1": -3.4166543877455546,
-    "ytd": null,
+    "ytd": 5.1693742029060425,
     "spark": [
      55.61,
      55.4,
@@ -86,7 +86,7 @@
     "d1": -0.9569434295702589,
     "w1": -2.1406842136312716,
     "m1": -1.2374202862802859,
-    "ytd": null,
+    "ytd": 5.383272580716861,
     "spark": [
      24800.0508,
      24689.0098,
@@ -120,7 +120,7 @@
     "d1": -0.8841238231508421,
     "w1": -1.1688705938153248,
     "m1": -2.777142951800706,
-    "ytd": null,
+    "ytd": 3.0324437131314976,
     "spark": [
      50935.3281,
      51257.3203,
@@ -236,7 +236,7 @@
     "d1": 1.7857100908922203,
     "w1": -0.6052104651895527,
     "m1": -0.8545359433595359,
-    "ytd": null,
+    "ytd": -17.147730523105768,
     "spark": [
      3627.7,
      3679.5,
@@ -271,7 +271,7 @@
     "d1": 5.383133475480713,
     "w1": 2.3660858210767897,
     "m1": -0.8318122111490807,
-    "ytd": null,
+    "ytd": -39.48441595003984,
     "spark": [
      42.798,
      44.237,
@@ -306,7 +306,7 @@
     "d1": 3.7917994921801994,
     "w1": -0.353005724696943,
     "m1": -4.705136661457795,
-    "ytd": null,
+    "ytd": 48.44700755328885,
     "spark": [
      94.79,
      95.33,
@@ -341,7 +341,7 @@
     "d1": 5.906236380541727,
     "w1": -0.5166664586235573,
     "m1": -6.411295776806712,
-    "ytd": null,
+    "ytd": 40.83943804498287,
     "spark": [
      86.41,
      86.99,
@@ -376,7 +376,7 @@
     "d1": 10.105849512735173,
     "w1": 10.543344992976103,
     "m1": 8.675507733225906,
-    "ytd": null,
+    "ytd": 6.243339736897693,
     "spark": [
      5.504,
      5.589,
@@ -411,7 +411,7 @@
     "d1": -2.1470166399342285,
     "w1": -24.103869480396213,
     "m1": -22.84074685152351,
-    "ytd": null,
+    "ytd": -27.04829593139289,
     "spark": [
      3.485,
      3.552,
@@ -447,7 +447,7 @@
     "d1": -0.24767142700518308,
     "w1": -0.756965631949494,
     "m1": -2.610020695152362,
-    "ytd": null,
+    "ytd": -5.690608849843287,
     "spark": [
      1.3041,
      1.3015,
@@ -481,7 +481,7 @@
     "d1": -0.3020144088540948,
     "w1": -0.9887169100886883,
     "m1": -2.6259832937281047,
-    "ytd": null,
+    "ytd": -9.790708523135434,
     "spark": [
      1.0883,
      1.0858,
@@ -693,37 +693,72 @@
   "stories": [
    {
     "category": "markets",
-    "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "headline": "Trump pins legacy on revival of Iran war",
+    "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
     "sources": [
      {
-      "source": "CNBC",
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
-     }
-    ]
-   },
-   {
-    "category": "markets",
-    "headline": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
-    "summary": "",
-    "sources": [
+      "source": "FT",
+      "title": "Trump pins legacy on revival of Iran war",
+      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
+     },
      {
       "source": "Barron's",
       "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "category": "markets",
-    "headline": "Trump gambles against battle-hardened Iran",
-    "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+    "headline": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+    "summary": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.",
     "sources": [
      {
-      "source": "FT",
-      "title": "Trump gambles against battle-hardened Iran",
-      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
+      "source": "AFP.com",
+      "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1odmJ0bnFyQVNDOXJtUkZ6NnBsNW5kT0dyU0JfaVNlS1YtQjJEaWVGLWdKSmQ3dlRVRkxVMmowZXBYLUdBTWNXcEFhRQ?oc=5"
+     },
+     {
+      "source": "BBC",
+      "title": "'Christmas ruined' after woman's car locked in car park",
+      "link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Police Christmas cards prompt suspects to hand themselves in",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVFLQ3lmS1RGZksyclU1NVFWNWdfcUZ2WDJNWE50ellsV1BGUi1KSURFbV9rMDZfdkZqcGZ5SmlNQ1ptX1M5UWJFMWtNd1M5aUdGaXNrY05ETUktdDRDYks2MXNPUHQxeHBuNzVnTUxKNkpfV3ljVUV3Z2NUbG5xWGJ6YmZybksxcUhwRG5Xd0QwWWlwV2hncFRPVkV2WnZpcVFneWtWbzhwV3p5UFV1VUJ1S0lkbTAyejA0TEdNZ1d0X2xDZzFN?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "markets",
+    "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "summary": "",
+    "sources": [
+     {
+      "source": "Reuters",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
+     },
+     {
+      "source": "The National",
+      "title": "Oil prices expected to surge further after latest strikes on Iran",
+      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+     },
+     {
+      "source": "Global Banking & Finance Review",
+      "title": "Renewed Attacks on Iran Put Fresh Upward Pressure on Oil Prices",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmtOMjNhb2Q5cm91R21DRVdoM0UteFo4Y1lzVGFFaHhaOEZiTzY4SVNuYXFDVzhtMkFIN2kxaFhsRGpaZTFBakM2T3VBdlNTNWxsS2Rvb0ZpbnY2UkhCcUN6YzQtZUlwNVhTUE9Lakh1cFlXOTVQeGR0V3I0T1RxOXk1aGF0c3JmSmFJNWFzRkFxWjNjSmw4YnZKOElVMHc?oc=5"
+     },
+     {
+      "source": "Euronext Markets: Real-time Stock Market Data | live",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcERycTQ5M2RMNWtaV09sX3l1ZmlhV2hXdmt1eDBGRXlheC1hcS1ubjBQOTZ5cVozdUxYaEh3VGQwQXhJN0w2RTdkdnZ1bElCSVFueGlTNExZLVdyWi1hcnNYNnE1bnNtTlBuM3YtSDJwQUJpR3NRTWVDZ3VkcXRDYWRRTXhKSFRWWU1rT3pTeXhyWWxNNi1uYlhQaWM3Tk1WdUEw?oc=5"
      }
     ]
    }
@@ -734,18 +769,50 @@
   "us": [
    {
     "category": "notable",
-    "headline": "What we know about US and Israel's latest strikes on Iran",
-    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "headline": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
     "sources": [
      {
+      "source": "NPR",
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
+     },
+     {
+      "source": "DW",
+      "title": "Severe storm washes out New Year celebrations across California",
+      "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf"
+     },
+     {
       "source": "BBC",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Guardian",
+      "title": "California",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lWFNxRXJWdHFXQlZZb2g3YjBhZVEwTHRMN0JwUGx3NEY2NE0zWk1rSFlFTXU3U2hXSGphUF9vNW9DZE1iRWFGZnE5bHY4V2xkYVBpak5yd0xHZw?oc=5"
      }
     ]
    },
    {
-    "category": "notable",
+    "category": "political",
+    "headline": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+    "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
+    "sources": [
+     {
+      "source": "NPR Politics",
+      "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island"
+     },
+     {
+      "source": "FT",
+      "title": "Trump, Cuba and a recipe for global conflict",
+      "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "category": "political",
     "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
     "sources": [
@@ -753,18 +820,11 @@
       "source": "NPR",
       "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
       "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-    "sources": [
+     },
      {
-      "source": "BBC",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+      "source": "DW",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf"
      }
     ]
    }
@@ -772,113 +832,253 @@
   "uk": [
    {
     "category": "notable",
-    "headline": "Five-year-old boy dies in parents' arms after developing sepsis",
-    "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
-    "sources": [
-     {
-      "source": "BBC",
-      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "category": "notable",
     "headline": "Storm Eric brings snow and ice for parts of the UK",
-    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office said.",
+    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
     "sources": [
      {
       "source": "BBC",
       "title": "Storm Eric brings snow and ice for parts of the UK",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Weather warnings for ice - and temperatures could fall to -10C",
+      "link": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+     },
+     {
+      "source": "Al Jazeera",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+     },
+     {
+      "source": "DW",
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUw1LVU1SzBMNDU2OUx5Z00xVzZKRjFCQVNMY0hUcmJWeHBNU2RDS0Y2RlBWZzJYZ3QxMG9nREdEUnFwdWNmeGJTa014TmhqSnBRVjc5SGJ1X3MwZ0tNT0FzWVZoQmw3eXpWOWFLYXd1WE5FbE8zTjQ0MENQa0IxLUFjYk1MRm1FWTQ3Rk9IdlNDX0NvY0E4RFo2VENsVkJ1ejQyeHdHQzhMMnc4aWx3VFVR?oc=5"
+     },
+     {
+      "source": "The Hereford Times",
+      "title": "Nearly 3,000 homes and businesses hit by power cut during Storm Eric snow",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSklWWC1fLUJ6YkNPZUtUbjFMSjRNc0pXVVNwTnlzTUdxZHc4UDNJazUyWXlSR05sMlF3MS1FNHFCeE8zYUZFazhaNnMyVEVCTmhFWUJGMmxrVFZZbkJPRjYxUFNDSmJqbXp3elI5bDZNZkFrbW9TaVFBV2tEZ0pPQWVQUW94Y05Bd2lPeHpDS2RZcWxvOUk5SDVPVzNjUVMxUU1VeU5OXzE1dl93?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "political",
+    "headline": "Second teen charged with 17-year-old's murder",
+    "summary": "Archie Cruxton was found with stab wounds following a single-car crash in south-east London.",
+    "sources": [
+     {
+      "source": "BBC",
+      "title": "Second teen charged with 17-year-old's murder",
+      "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "DW",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "Sky News",
+      "title": "Teenager in court charged with murder of boy, 17, found stabbed",
+      "link": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-    "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "headline": "New Year's Day parade brings colour to London",
+    "summary": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
     "sources": [
      {
       "source": "BBC",
-      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+      "title": "New Year's Day parade brings colour to London",
+      "link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "europe": [
    {
-    "category": "notable",
-    "headline": "31 killed in Colombian military strike on drug-trafficking group",
-    "summary": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+    "category": "political",
+    "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "31 killed in Colombian military strike on drug-trafficking group",
-      "link": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
+      "source": "BBC",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "link": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGJOdm9nTE9ORnFvVmZTUkNLLWRqNzY2NkJ4QTljZFA4RTByakw2d1U4WnVpUHZBOFl4LTg4U19YaG9KN1VCcmZsRkpQQTZYTHVOV3V0TGtLR2NDZDg0VVR0SlNxb2U0T19qYmxrczYwYW1WNWVocHJ5WFNKYkhlMEFDRG5MNW9WNjA5bTAxZHhodw?oc=5"
+     },
+     {
+      "source": "DW",
+      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+      "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
+   {
+    "category": "political",
+    "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that…",
+    "sources": [
+     {
+      "source": "France24",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5"
+     },
+     {
+      "source": "POLITICO.eu",
+      "title": "Russia is breaking ceasefire, Ukraine says",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdEhXc2I5MkU3a01qcFZVcXJXTzVJbGNsaTUtQS05R3VPNE1YaDRORFZlRGNjak5SWC1CX2JQQXA4SkhtR1Z2OUhlUTJCNGNPbHNlZjdDMGhzYmFnX0FtbHdGeHBvYmg4Y3E4c3R2Q2ZTRHEwMVpOQWF3NW83LWM?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Swedish Army Museum to close for years, leaving fate of Polish war spoils unclear",
-    "summary": "From mid-March, Stockholm's Army Museum will stop showing artefacts taken from Poland in a 17th-century Swedish invasion. It is moving, but where and when it will reopen is unknown.",
+    "headline": "Council of the EU – Page 11",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
     "sources": [
      {
-      "source": "Euronews",
-      "title": "Swedish Army Museum to close for years, leaving fate of Polish war spoils unclear",
-      "link": "https://www.euronews.com/2027/01/02/swedish-army-museum-to-close-for-years-leaving-fate-of-polish-war-spoils-unclear"
-     }
-    ]
-   },
-   {
-    "category": "notable",
-    "headline": "What is La Niña? All you need to know about El Niño’s cool counterpart in 2027",
-    "summary": "El Niño is expected to peak in January – but it's effects will be felt long after. Will a cooling La Niña follow?",
-    "sources": [
+      "source": "politico.eu",
+      "title": "Council of the EU – Page 11",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRFB4RE1WNlB3ZkxYRF8xak9vNUdMYUdkMjBESk1PZHNQbkJqVWctUlpnQTJRM1R2STJpeU5Xb2lsa3E4SHNjTjVLNlpLSDZkamRpZE1DaHRXSTlfdVlyRGVkQk5mRkJ2VXlCdWhKOA?oc=5"
+     },
      {
-      "source": "Euronews",
-      "title": "What is La Niña? All you need to know about El Niño’s cool counterpart in 2027",
-      "link": "https://www.euronews.com/2027/01/02/will-la-nina-strike-in-2027-everything-you-need-to-know-about-el-ninos-cool-counterpart"
+      "source": "The Verge",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
      }
     ]
    }
   ],
   "middle_east": [
    {
-    "category": "notable",
-    "headline": "Trump wants all of Latin America to do as he says",
-    "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+    "category": "political",
+    "headline": "US and Israel attack Iran again: What we know so far",
+    "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
     "sources": [
      {
       "source": "Al Jazeera",
-      "title": "Trump wants all of Latin America to do as he says",
-      "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss"
+      "title": "US and Israel attack Iran again: What we know so far",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+     },
+     {
+      "source": "BBC",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "CNBC",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+     },
+     {
+      "source": "MarketWatch",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+     },
+     {
+      "source": "France24",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+     },
+     {
+      "source": "DW",
+      "title": "US, Israel launch new strikes on Iran",
+      "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "NPR",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+     },
+     {
+      "source": "FT",
+      "title": "US and Israel launch strikes on Iran as Middle East war reignites",
+      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+     },
+     {
+      "source": "The National",
+      "title": "Mojtaba Khamenei: Iran's supreme leader who has ruled from the shadows",
+      "link": "https://www.thenationalnews.com/news/mena/2027/01/02/mojtaba-khamenei-irans-supreme-leader-who-has-ruled-from-the-shadows/"
+     },
+     {
+      "source": "The Guardian",
+      "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5"
+     },
+     {
+      "source": "Arab News",
+      "title": "Iran ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes: state media",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQktKWmRrRDRMUlFyekpQWWhYcmZhbEY4Zk1XVkZPcEZMM2lrYWlqUUJsMHYzcWdSZmNTQUJwTWQxNXRhelVlZl9LZ0pLNmVpRjYwMVZRWmlxOThQeWo5dU1ubkNCb0ZEa1MtVzNYb2J5d2Y0T2hubk9lemVNS0Z2YjFLZFJFQ0Q5RGZjWkpQSGJMRXhRbnJTQmVreTU0OTJXRVcyU3JYLTh6QmhLZENJWHV0clVRLWo5MmVIYkFJWnBRZw?oc=5"
      }
     ]
    },
    {
-    "category": "notable",
-    "headline": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-    "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "category": "political",
+    "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "sources": [
      {
       "source": "BBC",
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "France24",
+      "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+      "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+     },
+     {
+      "source": "DW",
+      "title": "Family killed as Israeli strikes on Gaza continue",
+      "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "source": "The Guardian",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5"
      }
     ]
    },
    {
     "category": "notable",
-    "headline": "Will Saudi Arabia strike back at Iran? Riyadh reserves the right to respond after seven missiles at Al Kharj",
+    "headline": "The Gulf's next LNG challenge is confidence, not capacity",
     "summary": "",
     "sources": [
      {
-      "source": "Nacionale",
-      "title": "Will Saudi Arabia strike back at Iran? Riyadh reserves the right to respond after seven missiles at Al Kharj",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3ZmdDlQTVNHT2FrYXE4ckZuN2dIa3pYYWFhcE5QcjJteU5QX051N1JOeklFRTBqMUstUEFMMnNKMFN2am9zM3I1VFgtZ3VfMkJFZ25adklUYnJQRW5VdFNGNzBfX0gwa2VOSklHaUhWMXhyU2VtT2dIZmhoZ2FlWk8zVks4YUk4V3RmY3pDZVBtTkk0aTZBbzM5UTg0RXVUUlFYWGlWMjhFdzNrZ3A1SzdycE9aV0lqZjhv?oc=5"
+      "source": "The National",
+      "title": "The Gulf's next LNG challenge is confidence, not capacity",
+      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/the-gulfs-next-lng-challenge-is-confidence-not-capacity/"
+     },
+     {
+      "source": "Arab News",
+      "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkxQdzlJQ2hTZ2JrbXR5YU0wYnh3MU9xUUc2RHU3MDN5ZTRWVjV6STBsdXQxNVRhRHRLUnRCMVZOM1JtcUUyeW55eU12aElSY3JxaG9pbUE1RmltWjFudzBoNUpDNWpWbHVrWDhqdWNJWmJ3LVdDWXB4dkNXeWRBQ2pMQUdwQzlMVVFpVm94VXFRNHgxUmkwcHh0aEFHVk03d1pqNHZtVE9VMi1oSnNZOWREZE9pNGUz?oc=5"
+     },
+     {
+      "source": "Energynews.pro",
+      "title": "European Union bans long-term Russian LNG, grants pipeline gas a reprieve",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVNsOWJQTU1feTZSWHFJOURadTRWRVRYdGlUQllBMmptQV9ab2V4REN5Tjl5dWphWG80SldwUlBrNERHM2dwUk5FMXZLemdUMDBXQ2hUQTdaQnItcmNabHNJZUlseUl0TVRoQ09ueElVYmRULVlmVHU0Q1FXSVUyNGh1aWpjUk5FZkZoRE02Q29qdmthU2liQmNoUQ?oc=5"
      }
     ]
    }
@@ -888,37 +1088,87 @@
   "energy": [
    {
     "category": "energy",
-    "headline": "Jinko ESS completes project delivery and grid connection in 30 days, demonstrating end-to-end execution capabilities - Energy-Storage.News",
-    "summary": "",
+    "headline": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+    "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
     "sources": [
      {
-      "source": "Google News (UK grid)",
-      "title": "Jinko ESS completes project delivery and grid connection in 30 days, demonstrating end-to-end execution capabilities - Energy-Storage.News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUkZtQi1kbThjamhPMlNJank3azBiVnpqUUl1SFVvdFBrTXhMM25LMkhQVmc3UVBQcUJFeHdIVkFQOTZzeG1yalQyNzREQWZ3OE5sUWZTdGRaMTcydV9JS0t1M2FHSXhrdUxVb1JLMzBhMUdNemV4dGV0R2s0Q2szTUc0dURYWUl2QTFraTdNSkIyS24xOW52aUJjX2RzSzZkcnQ4MFozbGRub0FIeXNxNWd5T3YzN1JBVTNscmNaM1F1X084TVBRbUpJZlJ1VXNobXhsbzhsY1UwMDlrUkc3NkJqTk1SVXJ3alF3TVhaZHNnTkcxb2IwbQ?oc=5"
+      "source": "The Guardian",
+      "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlpfeWszZlBuT29hQ2ZBN194OTRsakp4SDVKbXJFQ2thblBtcVZ6RU1VQ2NleG9RMXJhRGV3Xy1aZ0RyeEl5U0V5TEtzSDhGNnZ1YlVRUVB2SlI5QlhOY212d19WWThTbWQ2Vjl5dU92QkViQ19qaE1NbGo0Z2VyektwSFl3ejlBb2ZTTzJyTjVPaWhXRWtzekJ5S2pMN2JhR2I3REhB?oc=5"
+     },
+     {
+      "source": "BBC Business",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "Sky News",
+      "title": "Five-minute task to do before 2027 to save money on energy bills",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTREcnRVbVRVaUl5SVpka3RKbnFYYkhockFucFJKRjBRdjlNNzl4OW16bVdJbW9vRi01Tl9yMGhhN0cyRk96aWVqUnpDM3VqcXNsMVdZbjZ1c0p4ekdRN05MUnFhZ0dONFRlQU5YVDA1OUFMY2FDS2J6bWwxNnpjTW1tZWlfWEU3clF4RDNacm42WjJyMDQ4MFFqNDRrVGE5b3c?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Is there a new EV driveway charging fee? No, £19.61 is the cost of a home charge from 1 January",
+    "headline": "Study finds denser lightning activity at China’s offshore wind farms",
     "summary": "",
     "sources": [
      {
-      "source": "Nacionale",
-      "title": "Is there a new EV driveway charging fee? No, £19.61 is the cost of a home charge from 1 January",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnBRdXRRd2RCcFJVcDlCclY2a0pKaFNuVHAzMEFWMVFodFIzaUdzNnJTVkVTTV9zZ014M09naURzcUdyOFljeGpITl95Y0FKVzV4enlUeGt1dE9yZmk3NURvVVF6U0xWUDJPZVY5WjJNUGtpNkswa3RLWlVOREZSMkhxZlVpcFpYTHNjclFlLUplNHA2NHpUc0w5WDZXaXVDemJzLQ?oc=5"
+      "source": "dukagjini.com",
+      "title": "Study finds denser lightning activity at China’s offshore wind farms",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeElIcjQwenJTV1lpOTh1ZHUyUlJ6QVo1eHhqRVN1czYxUzU1UGhPZHpLQUFnV1gxMXZ5VXdsN09rRnNpVjNja29mWS1ULTdxcklYM1hXSmxTYkc0SjU4ZXRfQ0tEei0ydXJESndwRDAwckt6QWJSOWRiaXp0cWNxRUdVN080aU0wVHpvZTdjaF9GUVo3TndQTFBtSQ?oc=5"
+     },
+     {
+      "source": "Around Prague",
+      "title": "Lightning Hits China's Offshore Wind Farms Harder Than the Sea Around Them",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVh5c0w0bVFPYTBjUmNLZ1h6QTN2d3pPR1FMREs1OXlveTNfLXhkQkpMd1VuQjJhVTdEcGVjaEJXTTZka3VNVmNEc19mY2ZreTJyQVl2TW5SWjZ2OHBJTVhPSThKODBCNlBNVkRwX1BUejg3NzZMRl9qaXAyNlc2N2lwdEVqRGRIVkE2a0N1cVpld1RZZV81eGlvTG5Nb180TncwaGcyaDhwN0Q0RlhtY09qMTM?oc=5"
+     },
+     {
+      "source": "ScienceAlert",
+      "title": "Something Strange Is Happening to Lightning Around China's Offshore Wind Farms",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU9QUjU5LXMteWtUTThGcU5TVklnY2N4QzRLMkFCaUR0anJvWF84eGFRb3lmdWlsUTlDVk5qeFpFeVJjNFhDRkZVOU5UcXNfVkUyN1dUT2VUcmFoclE0Ym84N1ZhSmNCTXk3OGpUNFlyYTE1MVBsMEpZMzhnbkFHcm5JbUgtUDlPVXF0VkJqZV9CV1MzeGpyVEVQY3p6eHNYN211dW94OWZrZw?oc=5"
+     },
+     {
+      "source": "EnergyNow.com",
+      "title": "Trump Refunds to Cancel Offshore Wind Projects Total $4 Billion",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFlTVkxhXzFMSEU0WFNCcGZrZzlYdGc2UmV4SzE1OTNzczA0UTVtQjFiS0F5NWh5bXdDMXU1X1JWblppenpiN1BKa2tyeGNTQzFRb1c3cXBVc3kwZDBQa2hNY2RUUlpwSnIyMmZfYzN1dFJBeE9RaE96S29TZzlwR21WbnVHaTBZSDZDQ3VMakVRN014TlUwQw?oc=5"
+     },
+     {
+      "source": "Windtech International",
+      "title": "Philippines seeks to advance offshore wind development",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNlYS1la282NjhDejdNOXFqbXJuRUhjRTdUUnloTW5oODBKd1l4SllBQTZFUzVGRTZmYVd5d1NrM1V6eVFoMnFiYzRMR3V2Wmw4RWhGZnlReU42WWdPbjk2M1c4dXd6eTVJbnZpdHpKdkFWSDUxTHZucHV4OE9fWTRHUWRUNjF2em5jMG1KdDgzT1VoeVJBdWpRNUwtOXp3Rkk2SnhzR1RNNjQ?oc=5"
+     },
+     {
+      "source": "Offshore Wind",
+      "title": "Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3BYS3hKTi1MRkdlQnMxRmc4Q3pkSFY3THJ1cjJubG9ZOFBZTlpuRlV1dDAwUEZtRUtNeXYtck5wNWJ1eDJiWGlwRGZqRmUwb1NyUjJhVEgwcTN4OGpCVzRRRTEyWDc5aHQtUTFEUlJEcmhqY0pNM2FsMUI4bW0tb2hMT0M0UUsxUE5tZ2ZQallpOEJzX2ZhdGZIMEtlVXE1UUhzU3g2QlB3R1kzRjc4Rm4wNFpZNVNCOVk1RnlPZWZGME9ocG8xWm5LVlgtcUVCVGlEX2hR?oc=5"
      }
     ]
    },
    {
     "category": "energy",
-    "headline": "Six developments to kick-start North Wales economy in 2027",
+    "headline": "Nuclear plant could be built in south Wales without UK government signoff",
     "summary": "",
     "sources": [
      {
-      "source": "North Wales Live",
-      "title": "Six developments to kick-start North Wales economy in 2027",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2owOFBlVlpfajdDdklxbnJSZGhNWlRMN0IxaDJ4ejRRYllKUnFqYllWUWt1SUlfZkd3Zk0wbE1KdnV6QmNHeEhZcENuOUY2c3ZwQWJqR3ZCLUdBY3FicDZ6d0JxbFdWVGh0VXhfV25MVzNNOWMyTDBHU09xRHhFY250X0JKUlRqb3hhRXMtRlRzV2pSbzhB?oc=5"
+      "source": "The Guardian",
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDlOUmd3aFl2MlVFek9LdndkTHNDQnI3ZWRWdTFnV2pENGVleWFCVEtfY0FoWGM5NnpMU05QUVVNc3ZERzNheWJwdVY4RnA5eWt0cGpWTjU5U01wMWRjUUJ6MVBxaE5zWGR6alRaRXlTcG0weWJlaHBKczFCU1pXbjd4NTdMMm9zWDJZWURmRWhOZG42OVNpWXhoVGFSQk9sX2hiWWxtYWZ4RWl2RWREREYzS0k2cFZWMnVDY2NKX1k0VTA?oc=5"
+     },
+     {
+      "source": "IntelliNews",
+      "title": "Poland should sell nuclear plant, airport bonds to ordinary savers, ING Bank Śląski chief says",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1p0a2NISlhabGNVeWxBQi1DcTA5Y1N4bkdvSENMaDZldkNGV1NuTHVCdkhFTEt2T2toVkJJblVkVnJDQmZDMDd1V0V2RkpfaU1aZmxQc0ZCazNSUjVaVS0xTGhVY05kSmh0YzJ2cDdJMDFwNU41ckJvc0xtc2w2M0oxQk1wYzFSNUFqNlR4d2lFeVM1bVh6c21LX2kzeVMzMW1BRjlkbzdqZ0QtNzdjcnBzdUxkSG9lZFplMExR?oc=5"
+     },
+     {
+      "source": "EnergyNow.com",
+      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5"
+     },
+     {
+      "source": "The Indian Express",
+      "title": "12 bunker busters later, why is Iran’s Fordow nuclear plant a target again?",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSzd1ZVZOamt6YWlocm5tajg0YzMtVXFqTmY2TkU2VXh6UjZxdXNGX0tJV0RETDhMWGktbE9YQjZ5VFdNQ2hxLUpQS05Tdnh1VUxpYV94elhDVXUwQnhIZXpURDJ5WmdSOVMtRlgzT2t2aFNLaGYwTkhLc1p2b01mSElRQnozaW0tVXBsaGYxUVE1MW9wQkxpYVJCZnhycXFVb2hPcUJMRjdVUnJiS0VnVjlEdDN5WFQwODRaaG5OVdIBxgFBVV95cUxOVVF0cFU0cm5BT1loYl93ZzFhZ21jM3ZlV3RSQ2xZSVZpWkxzRUNFS1Blay14STRWMzBLa2Z0dFliNjZGQkg1MGFqS1pjMENPV3R0NUE1VTg0VTNNSkxIM1ZsemxtbWtvOW5YSUNManRETnBJQXBpZU5DNzJMVVNJVHpfZ1dkNGc0M0VGcjliWHEwZGN0V1BXZzN6TkZjMURJU0kzbE1tb1BVT01oeGNuUmRMaFh5bUJZVndZZ2VhWUx0NS1RTlE?oc=5"
      }
     ]
    }
@@ -926,42 +1176,111 @@
   "ai": [
    {
     "category": "ai",
-    "headline": "This year, artificial intelligence is coming for you",
-    "summary": "",
+    "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
     "sources": [
      {
-      "source": "New Statesman",
-      "title": "This year, artificial intelligence is coming for you",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzNVYWpVbjB1bGtWdnFmUENfVTNqdEF1YXQycllJcVBoWmJIN3hWRV90NW4tdGtrNHZhejBWRnBkV09TZERSTWZWWlBlZGl0Tzk3UFF3QjRJdms0b1dVVzdWU1MyYk5kbUVycXk1LThOUTlGVkV4QXVQMUJwc2gxRm9VdE1GcnV0elVXMFBGMXlRdmtVTDZYV1Fn?oc=5"
+      "source": "The Verge AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+     },
+     {
+      "source": "ET Enterprise AI",
+      "title": "Anthropic apologises over sharing Claude users' chat, location data: Report",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUXRsQzJoVTJFOUQyem1iYnlfLTFocTlsRnpXTGJtanpXYnV3eHY3OFA5cm1WYWE5Qmkzdy1sVmQ5Y2FUWGd1Skx5ZVpiaEkxTzBJcG5ZXzY3MWN6MWM2WFVhMHV1aWJfNjhZX0hUd1k2Wi15eXNycEpULXRJZmxKcU5qaXBGbFZmS0pzaE5lUGlPWldpUUJzY0JMRHk0SkpsNERfUHJ0RElCMUdZT1JXVWVReldKWmVXdHBwdkVvem0yeUQyVTVQcVFQX281ZmpCajJGeHhTSWEteDM3b1A40gHkAUFVX3lxTFAyWDVxU0pvcTUxX3ptN0k4VzhzYWYxQUV6WWNaUEhmcEJfZTg3OEs5M005aEQ3UzQ4R2F0aTdDVU84RzVQSkZrbjg3d3NXZnBFb0N3RGl3WlVFelhwdGU1LUFrUU1MdUQwZ0UtajRRcWtnSm14QUFLc2NZUng4MlN0TUwtdHdnSG9udmRLUkR2bHNzSmZZaWQxeDBsMm9Pd1RtSHdib0JjbzVIb0ZPeDYyUEhGTUh5QXU0T25LNnJtZkRtVkJWNUlaWXdIYVFLamx5SHFBd3Vxajh4T0lQbXVHcU9zMg?oc=5"
+     },
+     {
+      "source": "NDTV Profit",
+      "title": "Anthropic Apologises For Sharing Claude Chat, Location Data",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnFRYS1Gc1hHQlpyc1BEU3M4UXhaOEozWTFoTGZ5NGNLelpxTy1scWN6YmJtdDN2RVVPREN3YlRtNXhxUThNQkt2Vm43YlIwc3p0QWl3WTVVX09sUmttZExDWnVBUDNQX01GWlEyOGlKWXZ4U19EU09Bdk9KUklTUlFsbkNaTXlIR2p6UVNGX2kxSWhTeHRUWHZvbGtYRlJSTjRNSDdSM1g?oc=5"
+     },
+     {
+      "source": "Forbes",
+      "title": "Anthropic Hides Device Scanner In Claude Desktop",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5"
+     },
+     {
+      "source": "BankInfoSecurity",
+      "title": "Anthropic Faces Spyware Allegations Over Claude Desktop",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUdZSjU4cnFWaUFVakQ0TjJNLXlxajlOemVadGxFXzItb0VBd3lKUUZGWHoxc0lMeXg0NlZ4OTQzakZ2TThzcFlSbDN1X0dJV01wcEFRRDFMM3hpYTByRGlBb3VyeGhxSXJETXVQS0k5QlFMYWRwMGk3dkwyaktVY0J6Mksyd1FnSTZKR0N0Q01rZU5nbU9Ic2pCQ1I?oc=5"
+     },
+     {
+      "source": "Engadget",
+      "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5"
+     },
+     {
+      "source": "Gizmodo",
+      "title": "Anthropic Apologizes for Sending Claude Chat Information to Sift",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVA3NzBOSkJRa05Zb1RQQ01NUlpYNjR5aURrbDBibGVhT3VDbm9uT1pKR3BzWi1TR2V1VFlEVWU3R213S1ZFNDJRcW9yRlV4V29id0J6U1BlTHpaNV85NEtYanN1dkRsUno4dHVLTXk3b1lwZkJpOUExZjlyVFdNaHh6aWxEbnJ0NHZfZzRLU2pFZ3JSa0d0dExkdDdMQ3lRc3JsWjFPNFA5Z1VGWUNvU1l0SkNDQk5wcURn?oc=5"
+     }
+    ]
+   },
+   {
+    "category": "ai",
+    "headline": "Meet the new tech laws of 2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+    "sources": [
+     {
+      "source": "The Verge AI",
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+     },
+     {
+      "source": "FT",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1"
      }
     ]
    },
    {
     "category": "ai",
     "headline": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
-    "summary": "",
+    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
     "sources": [
      {
       "source": "Escudo Digital",
       "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5"
-     }
-    ]
-   },
-   {
-    "category": "ai",
-    "headline": "Angry algebra aces: The reason mathematicians are upset with OpenAI",
-    "summary": "",
-    "sources": [
+     },
      {
-      "source": "sundayindependent.co.za",
-      "title": "Angry algebra aces: The reason mathematicians are upset with OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEdBcGV0a1dOSW1DT1FlVzYzT1pvMnBYcUROUGVtVlR3YWgtVkdVclBEVnVRZmx3Y09mb2dFRnNwMmNaeDlhd1ZpS21ObTRPdGZtTFFMcldNdDRTdDN0dm5hWTh4ajhGR0pLTE45cEtrcWpPdUlHRWpSOG8zUnlfcU9Xa0JoN2pJSmZBTE96SXJfQWZsQklWUGZzN0hBalk3MzZ0U0huLUtrYS1tUW9jb3owc1VjTTVUQUdQTzBB?oc=5"
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
      }
     ]
    }
   ],
   "tech": [
+   {
+    "category": "tech",
+    "headline": "SPACs are back, and robot makers are lining up to use them",
+    "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "sources": [
+     {
+      "source": "TechCrunch",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+     }
+    ]
+   },
+   {
+    "category": "tech",
+    "headline": "What to expect at CES 2027",
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
+    "sources": [
+     {
+      "source": "The Verge",
+      "title": "What to expect at CES 2027",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+     },
+     {
+      "source": "DW",
+      "title": "Europe's crucial elections: What to expect in 2027",
+      "link": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-rdf"
+     }
+    ]
+   },
    {
     "category": "tech",
     "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
@@ -971,38 +1290,19 @@
       "source": "Ars Technica",
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Google raises Pixel 11 prices by up to $350",
-    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the",
-    "sources": [
+     },
      {
-      "source": "The Verge",
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
-     }
-    ]
-   },
-   {
-    "category": "tech",
-    "headline": "Bacterial debris can reset cells' internal clocks",
-    "summary": "Different cells respond differently, and we don't know what mediates the effect.",
-    "sources": [
-     {
-      "source": "Ars Technica",
-      "title": "Bacterial debris can reset cells' internal clocks",
-      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+      "source": "The Motley Fool",
+      "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0JOSlpaUm5xeU9KdmQ0cHVrS0Zza1IzOUozQS1KX1R1V3NMVjRuMGRiRHd2NUxTa0hDUjEtdmV1N2d6YUE3eXRlVVVxWFplMlBmUm1qM1FQQmJIc19iMHpYN0pGcEJyY1YtelY5a1VZWDlvUDZ3Qm8zMU9YMkpTV0JmaVNZMjdWNDdjaW91MVN3bnNWQVJSbmpFVE0xT1c3MS00X1VERQ?oc=5"
      }
     ]
    }
   ]
  },
  "stats": {
-  "headlines": 258,
+  "headlines": 324,
   "feeds": 45,
-  "feedsFailed": 8
+  "feedsFailed": 1
  }
 }
