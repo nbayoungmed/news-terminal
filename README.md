@@ -5,14 +5,16 @@ A personal morning news briefing. Every morning a GitHub Actions job pulls
 summarise the stories, and publishes the edition to a small terminal-style
 web app (installable on iPhone via Share → Add to Home Screen).
 
-## Tabs
+## Sections
 
-- **Markets** — indices (incl. S&P 500 Shariah via the SPUS ETF), commodities,
-  rates & FX with 1D/1W/1M/YTD moves; S&P 500 and FTSE 100 top/bottom 5 movers
-  (☪ marks SPUS holdings); up to 3 market stories; today's scheduled events.
+- **Today** — the lead story, the eight most widely covered stories from every
+  section, a markets summary and the day's calendar.
 - **World** — US, UK, Europe, Middle East: one political, one financial and one
   notable story each (slots are left empty on quiet days).
-- **Energy · AI · Tech** — 2–3 stories each, energy weighted to UK grid/power.
+- **Markets** — indices (incl. S&P 500 Shariah via the SPUS ETF), commodities,
+  rates & FX with 1D/1W/1M/YTD moves; market stories; S&P 500 and FTSE 100
+  top/bottom 5 movers (☪ marks SPUS holdings).
+- **Energy, AI and tech** — 2–3 stories each, energy weighted to UK grid/power.
 
 ## How it runs
 
@@ -22,12 +24,16 @@ web app (installable on iPhone via Share → Add to Home Screen).
 | Fetch headlines | `scripts/fetch.mjs` |
 | Market data + movers | `scripts/markets.mjs` (Yahoo Finance, Wikipedia constituents, SPUS holdings) |
 | Curation prompt + schema | `scripts/curate.mjs` |
+| No-AI story ranking | `scripts/rank.mjs` |
 | Build + write edition | `scripts/build-edition.mjs` → `docs/editions/YYYY-MM-DD.json` |
 | Web app | `docs/` (static; served by GitHub Pages or Vercel) |
-| Schedule | `.github/workflows/edition.yml` — 05:30 UTC daily, plus a manual "Run workflow" button |
+| Schedule | `.github/workflows/edition.yml` — tries hourly overnight because GitHub starts runs hours late; the first to start after 05:00 London builds. Plus a manual "Run workflow" button |
 
-If the Claude call fails (no key, out of credit, outage), the edition is still
-published with the latest headlines unranked and a banner saying so.
+If the Claude call fails (bad key, out of credit, outage), the edition is built
+without AI: headlines covering the same story are grouped, ranked by how many
+outlets carry them, and soft news is filtered out. The app says so at the top,
+the run gets a warning, and later runs that morning retry Claude. An unattended
+run never replaces a curated edition with a ranked one.
 
 ## Settings
 
@@ -40,7 +46,7 @@ published with the latest headlines unranked and a banner saying so.
 
 ```
 npm install
-npm run build:no-ai          # edition without Claude (unranked)
+npm run build:no-ai          # edition without Claude (ranked by coverage)
 ANTHROPIC_API_KEY=... npm run build
 npm run serve                # http://localhost:8080
 ```

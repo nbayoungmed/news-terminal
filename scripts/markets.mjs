@@ -47,7 +47,8 @@ async function getText(url) {
 const pct = (a, b) => (a != null && b ? ((a - b) / b) * 100 : null);
 
 async function snapshot(asset) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(asset.symbol)}?range=1y&interval=1d`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(asset.symbol)}?range=2y&interval=1d`;
+  // Two years, so the previous year's final close is always there for YTD.
   const data = await getJson(url);
   const r = data.chart?.result?.[0];
   const ts = r?.timestamp || [];

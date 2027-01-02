@@ -12,9 +12,8 @@
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="icon" href="icons/icon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="preload" href="fonts/plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,7 +25,11 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
         <div class="edition-meta">
-          <div id="date-label">Loading…</div>
+          <label class="date-pick">
+            <span id="date-label">Loading…</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            <select id="date-select" aria-label="Choose an edition"></select>
+          </label>
           <div id="edition-info"></div>
         </div>
         <button id="next" class="nav" title="Next edition (→)" aria-label="Next edition">
@@ -38,42 +41,37 @@
   </header>
 
   <div class="ticker-bar"><div id="ticker" class="ticker" aria-label="Market summary"></div></div>
-  <div id="banner" class="banner" hidden></div>
 
   <div class="wrap">
-    <section class="lead">
-      <div class="lead-hod">
-        <div class="kicker">HEADLINE OF THE DAY</div>
-        <h1 id="hod"></h1>
-      </div>
-      <div class="lead-session" id="session" hidden></div>
-    </section>
-
-    <nav class="tabs" role="tablist" aria-label="Sections">
-      <button role="tab" data-tab="markets"><kbd>1</kbd>Markets<span class="count"></span></button>
-      <button role="tab" data-tab="world"><kbd>2</kbd>World<span class="count"></span></button>
-      <button role="tab" data-tab="energyTech"><kbd>3</kbd>Energy · AI · Tech<span class="count"></span></button>
+    <nav class="tabs" aria-label="Sections">
+      <button data-tab="today"><kbd>1</kbd>Today</button>
+      <button data-tab="world"><kbd>2</kbd>World</button>
+      <button data-tab="markets"><kbd>3</kbd>Markets</button>
+      <button data-tab="energyTech"><kbd>4</kbd>Energy, AI and tech</button>
     </nav>
-
+    <div id="notice" class="notice" role="status" hidden></div>
     <main id="content"></main>
   </div>
 
   <footer class="footer">
     <div class="wrap footer-inner">
       <span id="footer"></span>
-      <span class="keys"><kbd>←</kbd> <kbd>→</kbd> editions · <kbd>1</kbd>–<kbd>3</kbd> tabs</span>
+      <span class="keys"><kbd>←</kbd> <kbd>→</kbd> editions &nbsp; <kbd>1</kbd>–<kbd>4</kbd> sections</span>
     </div>
   </footer>
 
   <nav class="bottombar" aria-label="Sections">
-    <button data-tab="markets">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Markets
+    <button data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 16h4"/></svg>Today
     </button>
     <button data-tab="world">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg>World
     </button>
+    <button data-tab="markets">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Markets
+    </button>
     <button data-tab="energyTech">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Energy · Tech
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Energy, tech
     </button>
   </nav>
 
