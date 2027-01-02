@@ -121,6 +121,7 @@ function quality(it) {
   if (SOFT.test(it.title)) q -= 2.5;
   if (PROMO.test(it.title)) q -= 2;
   if (it.title.length > 130) q -= 0.5;
+  if (/\bpage \d+$/i.test(it.title)) q -= 5; // an index page, not a story
   return q;
 }
 
@@ -174,7 +175,7 @@ export function rankStories(items, now = Date.now()) {
       options.push({
         story, section, own,
         score: story.score + share * 1.5 + (inTitle ? 1.5 : 0),
-        category: category(section, text),
+        category: category(section, titles),
       });
     }
   }

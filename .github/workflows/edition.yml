@@ -62,12 +62,9 @@ jobs:
         run: node scripts/build-edition.mjs --pool pool.json ${{ steps.check.outputs.args }}
 
       # Every headline that was fetched, for curating an edition by hand.
-      - uses: actions/upload-artifact@v4
+      - name: List headlines
         if: steps.check.outputs.skip != 'true'
-        with:
-          name: pool
-          path: pool.json
-          retention-days: 7
+        run: jq -c '.items[] | [.id, .section, .source, .title, .desc, .link, .published]' pool.json
 
       - name: Commit edition
         if: steps.check.outputs.skip != 'true'
